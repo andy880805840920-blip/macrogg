@@ -23,7 +23,6 @@
   "active": false
  },
  "seen": {
-  "682a24c1e8bf": "2026-11-07",
   "d41180103d43": "2026-11-08",
   "97a84fd09eb3": "2026-11-08",
   "665276aac072": "2026-11-08",
@@ -31,39 +30,23 @@
   "3aa19a67e179": "2026-11-08",
   "a47637324d4d": "2026-11-08",
   "44e5fb0e2926": "2026-11-08",
-  "87760b881dff": "2026-11-07",
-  "eda48ef44926": "2026-11-07",
   "e91c2acd265a": "2026-11-08",
   "a68f3bb13c48": "2026-11-08",
   "484e85577ae1": "2026-11-08",
-  "8363ea7b92f1": "2026-11-07",
-  "12970c1f93f8": "2026-11-07",
   "68426a3455e0": "2026-11-08",
-  "d17a69c7cf68": "2026-11-07",
-  "75a210cdf9ee": "2026-11-07",
   "8af39838f101": "2026-11-08",
   "ba13855d744d": "2026-11-08",
-  "780399eda9cc": "2026-11-07",
   "b77198a828d9": "2026-11-08",
   "ecebc116f9c9": "2026-11-08",
   "45f8bf022968": "2026-11-08",
   "c15a14f65e37": "2026-11-08",
-  "b54a4edee75c": "2026-11-07",
-  "40c5cb60a94e": "2026-11-07",
-  "4b6691530bb7": "2026-11-07",
-  "21c1c69b66d4": "2026-11-07",
   "14d9c939255d": "2026-11-08",
   "051492c092d9": "2026-11-08",
   "8b255cfca50c": "2026-11-08",
   "e10adfa7ad71": "2026-11-08",
   "2c55eb13cab7": "2026-11-08",
-  "1b5b5787e0ed": "2026-11-07",
-  "53f0965ca81a": "2026-11-07",
-  "dcb0c63e1727": "2026-11-07",
-  "3298ec8c922e": "2026-11-07",
   "72af5d47dd54": "2026-11-08",
   "a8db93f2eef6": "2026-11-08",
-  "eb01a1d6d0c4": "2026-11-07",
   "52ac18ea9baa": "2026-11-08",
   "d89c7a50148a": "2026-11-08",
   "afa6bd5042bc": "2026-11-08",
@@ -97,18 +80,11 @@
   "03c062579087": "2026-11-09",
   "6c2d2df0b7fb": "2026-11-09",
   "4cf4049c0ffe": "2026-11-08",
-  "312f0b14139d": "2026-11-07",
-  "3ddcde9ec45b": "2026-11-07",
-  "1c76cbd06f22": "2026-11-07",
-  "b88037572312": "2026-11-07",
-  "531c380c3558": "2026-11-07",
   "af0876646ff9": "2026-11-09",
   "c9311ef03e44": "2026-11-09",
   "c5a5000048ec": "2026-11-09",
   "68df5453b4d5": "2026-11-08",
   "56af79c1d187": "2026-11-08",
-  "b36a0ffef0a2": "2026-11-07",
-  "dfe001d9eedc": "2026-11-07",
   "f759fc3eec35": "2026-11-09",
   "403a936b3dc8": "2026-11-09",
   "1ce4c8bc8cb2": "2026-11-09",
@@ -120,26 +96,18 @@
   "bb73d4321e18": "2026-11-09",
   "b0621f67f2e8": "2026-11-09",
   "865f8d7e5589": "2026-11-09",
-  "abfa2ca2e355": "2026-11-07",
   "ca01edd6f8a9": "2026-11-09",
   "7a7601528520": "2026-11-09",
   "4cf8d064fd23": "2026-11-09",
   "590483270226": "2026-11-09",
   "4a38f5d89dd3": "2026-11-08",
   "ce636040dbda": "2026-11-08",
-  "b8d5af06b3e2": "2026-11-07",
-  "555d6c9bd5d3": "2026-11-07",
-  "6eb9e3ec895f": "2026-11-07",
-  "1e5b01fff751": "2026-11-07",
-  "69868400a4e7": "2026-11-07",
-  "79426cbc2a60": "2026-11-07",
   "c6b686a0ca01": "2026-11-09",
   "838f64caadce": "2026-11-09",
   "bc8239bed7de": "2026-11-09",
   "730c493ca4a3": "2026-11-08",
   "83367536f027": "2026-11-08",
   "5ad0c4820f7d": "2026-11-08",
-  "6a451a80ccc4": "2026-11-07",
   "623cbdcc6b4a": "2026-11-08",
   "fa5a2b1bc8c4": "2026-11-08",
   "18cea45cd4e7": "2026-11-09",
@@ -153,8 +121,6 @@
   "a62f939b84eb": "2026-11-08",
   "9ad79c057ef5": "2026-11-08",
   "a32f428903af": "2026-11-08",
-  "5c833eb5f7c2": "2026-11-07",
-  "8fc03ebcccd0": "2026-11-07",
   "4e96822da19d": "2026-11-10",
   "5389ee924fe4": "2026-11-09",
   "e7b4e5fe749c": "2026-11-10",
@@ -221,7 +187,6 @@
   "d01969bab8f3": "2026-11-10",
   "dd203c08a3a5": "2026-11-09",
   "0e5c2a6faf7c": "2026-11-08",
-  "60ed19e91c32": "2026-11-07",
   "81d18987a569": "2026-11-10",
   "922be8f41ae7": "2026-11-10",
   "3ab9f61c2363": "2026-11-10",
@@ -411,8 +376,6 @@
   "53abf3834e28": "2026-11-09",
   "a99f80d5b4f3": "2026-11-09",
   "39dd09bcce8f": "2026-11-09",
-  "186826e33fa6": "2026-11-07",
-  "7ae9ecfe083c": "2026-11-07",
   "fcd5678f3370": "2026-11-10",
   "66aa61874bdb": "2026-11-10",
   "ac1c6658285b": "2026-11-10",
@@ -425,7 +388,6 @@
   "adf4470abc65": "2026-11-09",
   "af9caf2b9657": "2026-11-09",
   "3a2e25d21cc9": "2026-11-09",
-  "b74116e45cb5": "2026-11-07",
   "8cbf5108cef3": "2026-11-09",
   "ca59237be4b0": "2026-11-08",
   "4228ddefece1": "2026-11-09",
@@ -457,11 +419,6 @@
   "d68539b2c0ac": "2026-11-10",
   "56c39ca91d71": "2026-11-09",
   "ae488fba60cd": "2026-11-08",
-  "e0ea4aea1817": "2026-11-07",
-  "8dabd160417a": "2026-11-07",
-  "f36c245f4947": "2026-11-07",
-  "94bd59ad52b7": "2026-11-07",
-  "0db7ca274e1f": "2026-11-07",
   "139b5ec1a915": "2026-11-10",
   "dccbf8d98a3f": "2026-11-09",
   "27180cc83a7f": "2026-11-09",
@@ -506,10 +463,6 @@
   "9ecdc8ab4169": "2026-11-09",
   "e41c2d756383": "2026-11-09",
   "ae0b39a8a3b5": "2026-11-08",
-  "f0c296049e02": "2026-11-07",
-  "036a5f1e4af9": "2026-11-07",
-  "8837f3d8db89": "2026-11-07",
-  "b2363bfbf33e": "2026-11-07",
   "0642a9c8ce05": "2026-11-10",
   "fc54ab6fb004": "2026-11-09",
   "17c42a103254": "2026-11-10",
@@ -534,8 +487,6 @@
   "aaa070227ad1": "2026-11-09",
   "275f3c884af6": "2026-11-08",
   "0e6911ddce21": "2026-11-08",
-  "393c534d0586": "2026-11-07",
-  "378cad078514": "2026-11-07",
   "db34f14dacf7": "2026-11-10",
   "cc8224a8935a": "2026-11-10",
   "bb4e25778d47": "2026-11-09",
@@ -546,16 +497,7 @@
   "8f796725a670": "2026-11-09",
   "7989c9dcd50c": "2026-11-08",
   "c86fad9a3a8d": "2026-11-08",
-  "ba053a6fef49": "2026-11-07",
-  "ddc0fab8c381": "2026-11-07",
-  "438821d200f2": "2026-11-07",
-  "1ed77fed7acb": "2026-11-07",
-  "f8a046042bfa": "2026-11-07",
-  "7ea24433766e": "2026-11-07",
   "fea2f8a45228": "2026-11-10",
-  "9271a6ac233d": "2026-11-07",
-  "317aee2a70da": "2026-11-07",
-  "3ea0a938eb25": "2026-11-07",
   "d5692c54801f": "2026-11-09",
   "cbea46825440": "2026-11-09",
   "af7eb3b72bd2": "2026-11-09",
@@ -585,16 +527,10 @@
   "1a1525be8666": "2026-11-09",
   "e6ff480d744d": "2026-11-09",
   "8a56ba8044df": "2026-11-09",
-  "60f18cc657a7": "2026-11-07",
-  "9cbd1596dd9b": "2026-11-07",
-  "df66812e3623": "2026-11-07",
   "f8c9a726b514": "2026-11-09",
   "916f519925db": "2026-11-08",
   "3638b58a9f0d": "2026-11-08",
   "dc2bb0ffb9dd": "2026-11-08",
-  "9cb1e2a5d09b": "2026-11-07",
-  "de3feb715ae3": "2026-11-07",
-  "ec2435d3d99b": "2026-11-07",
   "fac6413cbcdf": "2026-11-09",
   "ed0a7047a9cf": "2026-11-09",
   "8ccc019872cd": "2026-11-09",
@@ -716,7 +652,6 @@
   "97b3070fc887": "2026-11-09",
   "a4b46a5d7812": "2026-11-09",
   "82524a43347a": "2026-11-09",
-  "34da93f7f496": "2026-11-07",
   "04811d9fcc5f": "2026-11-10",
   "b6996540e258": "2026-11-10",
   "213db565106f": "2026-11-10",
@@ -768,7 +703,6 @@
   "f1b494bc3288": "2026-11-11",
   "677558e5e924": "2026-11-11",
   "643a33d04f4c": "2026-11-10",
-  "45c46fb2b40e": "2026-11-07",
   "433d1a3a5220": "2026-11-10",
   "f3da195fac2c": "2026-11-10",
   "b98ba6acbe93": "2026-11-11",
@@ -825,7 +759,6 @@
   "5367e0863173": "2026-11-10",
   "96f5d23b8aaa": "2026-11-10",
   "185e2d0fbefb": "2026-11-10",
-  "f4983253f0f7": "2026-11-07",
   "c1bef28eb1d3": "2026-11-11",
   "30ab6e7c28d4": "2026-11-11",
   "fb047b60c54f": "2026-11-11",
@@ -1081,7 +1014,6 @@
   "9cc3ae8988f2": "2026-11-12",
   "cf9d29f43aa7": "2026-11-12",
   "81cddd4b40f2": "2026-11-11",
-  "08052fa561b3": "2026-11-07",
   "7f07bce5edf0": "2026-11-12",
   "db0f46cda005": "2026-11-12",
   "840f67ae31c6": "2026-11-12",
@@ -1222,8 +1154,6 @@
   "cf6b428160f7": "2026-11-11",
   "4c14918c48f8": "2026-11-11",
   "768f95c02a1e": "2026-11-09",
-  "5a9604d049d9": "2026-11-07",
-  "1554a4311c3b": "2026-11-07",
   "a4fa232f43ea": "2026-11-12",
   "08c1263b1ae0": "2026-11-12",
   "b0869093cbdf": "2026-11-12",
@@ -2200,7 +2130,6 @@
   "2c34cab3e545": "2026-11-09",
   "2a3bf97ece05": "2026-11-09",
   "55bd3abca9f3": "2026-11-09",
-  "27f7d61e7cec": "2026-11-07",
   "3cc9169e5465": "2026-11-16",
   "8a30e2ce788b": "2026-11-12",
   "d1669678e618": "2026-11-16",
@@ -2394,7 +2323,6 @@
   "37e130e5e121": "2026-11-16",
   "5cd04b506da7": "2026-11-16",
   "9021a0197315": "2026-11-13",
-  "fbe3ca883a00": "2026-11-07",
   "5cb6310189e3": "2026-11-17",
   "912367f9c043": "2026-11-17",
   "2430d40ba0f5": "2026-11-17",
@@ -3685,7 +3613,6 @@
   "817a39b72928": "2026-11-10",
   "625858cee9c6": "2026-11-10",
   "b15fab679727": "2026-11-08",
-  "48c237e744a5": "2026-11-07",
   "c45c2faa4f53": "2026-11-19",
   "63171dabbbf8": "2026-11-19",
   "8936f3c953dd": "2026-11-19",
@@ -3732,7 +3659,6 @@
   "17a086b98f48": "2026-11-20",
   "424076236a51": "2026-11-20",
   "8edad47bfb28": "2026-11-19",
-  "7bb6a53435b2": "2026-11-07",
   "4d6c2aa119c8": "2026-11-20",
   "d4bcb18483d1": "2026-11-20",
   "d238639a4591": "2026-11-20",
@@ -5708,9 +5634,173 @@
   "4103f4f05cce": "2026-11-27",
   "5c3a9e90725b": "2026-11-27",
   "18ff3cae6bce": "2026-11-27",
-  "d2221f3c0f58": "2026-11-27"
+  "d2221f3c0f58": "2026-11-27",
+  "02d699d55545": "2026-11-21",
+  "77566933d033": "2026-11-20",
+  "bc47faeca118": "2026-11-28",
+  "b2a22e92ca46": "2026-11-27",
+  "55b936cc7329": "2026-11-26",
+  "c96f06d841ec": "2026-11-25",
+  "0f857c26ebc3": "2026-11-19",
+  "418afad2a8c3": "2026-11-28",
+  "19d3de47bf69": "2026-11-28",
+  "ea7093b9e0ba": "2026-11-18",
+  "c3e856502fc9": "2026-11-18",
+  "7f160defbb2e": "2026-11-16",
+  "2bc40ae5a24e": "2026-11-28",
+  "1a4c97ac6477": "2026-11-28",
+  "7f3d72c7bfb5": "2026-11-28",
+  "a0da835ddf0a": "2026-11-27",
+  "ed669a3e51b2": "2026-11-17",
+  "3d688659d7a2": "2026-11-28",
+  "e5ad9e533aa8": "2026-11-28",
+  "129b7a58fb5e": "2026-11-28",
+  "7205619bfe71": "2026-11-28",
+  "89d876b34001": "2026-11-28",
+  "d97a5d2ace01": "2026-11-28",
+  "e7c393341532": "2026-11-28",
+  "e702398555ae": "2026-11-27",
+  "eff45d13a2e4": "2026-11-26",
+  "79efbac43535": "2026-11-25",
+  "57b1be9c6430": "2026-11-25",
+  "c4e88eb179c1": "2026-11-25",
+  "327d91e8511d": "2026-11-25",
+  "613b1c7efddf": "2026-11-25",
+  "094674c1e3a0": "2026-11-27",
+  "40d8c460a10d": "2026-11-19",
+  "955b7140e53b": "2026-11-28",
+  "90b8d375b3bc": "2026-11-28",
+  "208ac9c8d4a0": "2026-11-27",
+  "e29ba702b64a": "2026-11-25",
+  "97af50523a6a": "2026-11-25",
+  "ff40cead145d": "2026-11-25",
+  "5caa35e26c05": "2026-11-17",
+  "4957122e3126": "2026-11-17",
+  "e2adefbc92ca": "2026-11-16",
+  "2e16e63f7962": "2026-11-15",
+  "11bddd5214ff": "2026-11-18",
+  "c3604806b860": "2026-11-18",
+  "c3f8436656ab": "2026-11-18",
+  "2a369995d78b": "2026-11-18",
+  "ceb9523f6594": "2026-11-28",
+  "17195df28e1e": "2026-11-26",
+  "c5463cd21a87": "2026-11-24",
+  "679e812b675b": "2026-11-28",
+  "14e2b3615f52": "2026-11-27",
+  "a54b0b476c98": "2026-11-25",
+  "72d87cfdcc91": "2026-11-25",
+  "6cbc99fb60e6": "2026-11-24",
+  "62073afeea58": "2026-11-28",
+  "02ff0746ac56": "2026-11-28",
+  "4f8c30d3b500": "2026-11-27",
+  "0a1690beddba": "2026-11-27",
+  "4449f9ca363b": "2026-11-27",
+  "e866719f02d3": "2026-11-27",
+  "28051621e204": "2026-11-26",
+  "d6d0d4b11a16": "2026-11-26",
+  "931994fa107f": "2026-11-28",
+  "c639c455dd01": "2026-11-28",
+  "c7bcec703b6a": "2026-11-28",
+  "ae7f92ccf6f7": "2026-11-28",
+  "9f57f58cb63b": "2026-11-28",
+  "6f2ed228cbe8": "2026-11-28",
+  "4f58a09e45d1": "2026-11-28",
+  "b7ae3e93c303": "2026-11-27",
+  "a7625873435f": "2026-11-28",
+  "939f95510f51": "2026-11-28",
+  "04e95a964fea": "2026-11-28",
+  "0d5a269ad215": "2026-11-26",
+  "72e58018918f": "2026-11-26",
+  "73227f7b9983": "2026-11-17",
+  "aa5486bd5a5f": "2026-11-28",
+  "086be0219303": "2026-11-28",
+  "c86f64491b86": "2026-11-28",
+  "9a024a7bc1c4": "2026-11-28",
+  "6ff0b24f30b3": "2026-11-28",
+  "7f67bef5e979": "2026-11-28",
+  "76cbc16089dc": "2026-11-28",
+  "1ab5b2856305": "2026-11-28",
+  "2f64cdc7289c": "2026-11-28",
+  "9efade4436c2": "2026-11-28",
+  "ebc85359e50d": "2026-11-19",
+  "bbfa7c50562f": "2026-11-28",
+  "9d12b3fb7819": "2026-11-28",
+  "db5c96b634eb": "2026-11-28",
+  "5ae90ca89c55": "2026-11-28",
+  "df001d5e6bd3": "2026-11-28",
+  "ac60464f945c": "2026-11-28",
+  "6b9c1164b69f": "2026-11-28",
+  "fae0f8b4fd41": "2026-11-19",
+  "f70f025140a9": "2026-11-18",
+  "b3283ef48eec": "2026-11-28",
+  "4d9cd0e2bc34": "2026-11-28",
+  "083dca51a814": "2026-11-28",
+  "283fdc4c1910": "2026-11-28",
+  "9bc6d01f0f89": "2026-11-27",
+  "7c2c0b4cba3d": "2026-11-27",
+  "55a84d84c19f": "2026-11-26",
+  "2078de563872": "2026-11-20",
+  "1d2d4eb6acc9": "2026-11-27",
+  "2a4cb05c2ccb": "2026-11-25",
+  "14abd6e94b86": "2026-11-28",
+  "3bad48f51bce": "2026-11-28",
+  "bc739f5d80bb": "2026-11-28",
+  "892abbd0b8bc": "2026-11-28",
+  "7481ae9aacd7": "2026-11-28",
+  "7766310ce30e": "2026-11-28",
+  "cf52abec4709": "2026-11-27",
+  "1c88c0ed6564": "2026-11-28",
+  "75cc0badc3a4": "2026-11-28",
+  "c4c408813957": "2026-11-27",
+  "1413e7aec35c": "2026-11-27",
+  "4a44b9a3d495": "2026-11-26",
+  "76eff64c4f4d": "2026-11-26",
+  "60c6f811fb59": "2026-11-26",
+  "28d0a6d4cf66": "2026-11-28",
+  "29a02395258f": "2026-11-28",
+  "50816cc5010c": "2026-11-28",
+  "486f96257024": "2026-11-25",
+  "3278373eb487": "2026-11-23",
+  "36af0d291b24": "2026-11-15"
  },
  "events": [
+  {
+   "id": "18627cca49fe",
+   "co": "Intel",
+   "type": "算力合約",
+   "zh": "Intel 與主要雲端客戶擴大晶圓代工合約。",
+   "date": "2026-11-28",
+   "links": [
+    {
+     "title": "Intel (INTC) Expands Foundry Deal With A Major Cloud Customer",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEJYS2otUnpjZVZDNWprOUhyUU5kOFRUWWNpem9XaHY1U3c1OHdGSER1V0Uta1g1MzBFUF9OOHNLRDlweXlBNExpOUJldUNIYkNiYkRWa3pmcHpxNjVES2pHV3V0bVY1VDliSlJuQWRMcWk0aGdueHk1QTNVd3VDU1BvcXFKNWtKWkpJa2lBdEoxczhSMmx3?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-11-28"
+  },
+  {
+   "id": "0a71691722d6",
+   "co": "Tesla",
+   "type": "資本支出",
+   "zh": "Tesla申請收購德國機械製造商EMAG資產以生產Optimus機器人。",
+   "date": "2026-11-28",
+   "links": [
+    {
+     "title": "Tesla Files to Buy German Machine Maker EMAG’s Assets to Build Optimus Robots",
+     "source": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVE9TSHUxMFJVLVhqMVo0aVJJSFJYSXBrbG1BMjltOHZEOGJqXzlScE85RUhreFY1b3Z4aGNEMFlOTVpKTS1XR0dGaUVwcHo4UThxUHRtRkdpN1kydmFFYndCcm5iLXg0Q19oakpXT2cxQlAyN3Y1TGtydHhyTWM5QmI2ZUJKZVp2Q05WZVNBNU1FSklXZXp0STg1SnZfTS02bGZkOUVVYkpneWdNNlJkbXFjQmFKS1B2eFpKaA?oc=5"
+    },
+    {
+     "title": "Tesla files plan to acquire German machine maker EMAG",
+     "source": "Automotive World",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR0RYNUl4ZkJBVkZGZzZNdTJiY0xRQVMwQ1dIUjNMcmNTUHBPVjMtWXJZZkNZWExvLW5LUklDcm45RkwyLXY1d2JxTjI5cUFPbHgyaGhkMFZ1X19DdVp2UEV6cjZrQVNmdGVrYTZEWlltQ2txT2hqcU5yaHBpVXR2ZmFwbTFIWU1qN0ZBVVFlZF9UTXF5Q0E?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-11-28"
+  },
   {
    "id": "1c81e6351d10",
    "co": "Microsoft",
@@ -5912,6 +6002,22 @@
    "first": "2026-11-24"
   },
   {
+   "id": "c22b945fcfa6",
+   "co": "CoreWeave",
+   "type": "發債",
+   "zh": "CoreWeave債務銷售獲得投資級評級。",
+   "date": "2026-11-26",
+   "links": [
+    {
+     "title": "CoreWeave (CRWV) Debt Sale Wins Investment Grade Ratings",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdVRmWUpJZGFPMmVKSXF4QjIwS3FpQTNLSHFCYjNoV1Bsa3FRZHpTbDNLVkRYbTk1TVVsUFNudnJfN3ZKY2Y2R2JDWFA4QTh5ckkzczgxYUNldVdqLWtic1Y0a3k4QU96WUhUYTNuaWc0dEZYZ1Z5MEYwc2dPX3o4M0xtWGRlb0I1d0tSdWVHZGhzRnBIZjhRbmxB?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-11-26"
+  },
+  {
    "id": "9726095ad01b",
    "co": "Alphabet",
    "type": "資本支出",
@@ -6027,6 +6133,22 @@
      "title": "CoreWeave Banks Plan $4.5 Billion Meta-Tied Loan Sale",
      "source": "The Defiant",
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ29nLTliMEszVTRuU1JiWkpMa3dUc0RiNXhvbHRncTJqb1ZjWHJKSjBoVzRIbDhVTFhybFZ5Y2M3R3k3enRjRjB2a0ZldmFyV2NoVjYyUE4wanVCb3BMeHlmTVRkNTdhV19PNnJrdnRIelB5RUlBN3hfYkhVU0NCSFo4Y1ZTZ2FnV2l6emwzdFpIOUdlU3c?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-11-25"
+  },
+  {
+   "id": "738043681bd1",
+   "co": "Marvell",
+   "type": "財報",
+   "zh": "Marvell公布Q3 FY2027財報。",
+   "date": "2026-11-25",
+   "links": [
+    {
+     "title": "Marvell Technology Q3 FY2027 earnings conference call",
+     "source": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkRTRl80dXdkNF9lWlh0SWVZbXRnel9QdTZlNHBiQWxBM09Hb1NZZXJKbEZncnFHM2R5ekZydXVSQXVNLUkzSGpJTEhfa190eUVSMUF5MGNOWnNxaUlSQkdSVFlNaHJsT29fY1BXUEw4X3ptSERtTDdGbGlOM3htcnlkY19kNTBaVjdiLThHa2h5TmxDQWh4Y1FSeEJzMTBacUJYbERpdjVjc1E?oc=5"
     }
    ],
    "n": 1,
@@ -7619,134 +7741,28 @@
    ],
    "n": 1,
    "first": "2026-11-15"
-  },
-  {
-   "id": "0218e68d2e4a",
-   "co": "Microsoft",
-   "type": "資本支出",
-   "zh": "Microsoft Q1資本支出452億美元，用於AI基礎設施建設。",
-   "date": "2026-11-14",
-   "links": [
-    {
-     "title": "Key facts: Microsoft $45.2B Q1 capex; service outage hits shares",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWTIxVk93TEdFemtTdV9NQ1o3bElqY19OcGcwSWhDZW9vX2wyQXNNZ2hrTGk5ck1DV3l0amlYekFtcnY3R3lTREJfSXU2THpYUy1EOFZvV1NkanA5WFhNd2JteEgtanBIVnU2MkY5WnJRZUxmRUVPOW5IakowVEhBb25IUnh4V0tQcWNCSDFCbmxpTGFMOTgyTVUyQmpzRTE1TGppNFhVTFZjYzlWV1Nrc0doYnR5Y2EtVWhkZ2Z4NGI?oc=5"
-    }
-   ],
-   "n": 1,
-   "first": "2026-11-14"
-  },
-  {
-   "id": "61a53b1bd1cd",
-   "co": "Microsoft",
-   "type": "融資／IPO",
-   "zh": "Google、Nvidia 和 Microsoft 等 7 家科技巨頭向 Anthropic IPO 投入 260 億美元。",
-   "date": "2026-11-14",
-   "links": [
-    {
-     "title": "Nvidia, Alphabet, Microsoft, and Micron Are All Buying Anthropic’s IPO. Should You Buy Too?",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzg2MG9Od200NkdMLTRmQXlkZngwSWpNSlF5WGNWMmFLS0VTTFhzbDlYLUJiRkNUQkoxOEs0Sk8xaEtZM3dVOHI0VUdsNWZKTjZDakh2UVdBazFta3RrUzFlS2txeXZYOVFwR3hRX2FUUnJlR3Q5SUdaYmVJekwtejlfUlc5UWswbTFPNnFHS2lFX0RQWjNVNlB5N3BCdnZJYmJyb3NqNA?oc=5"
-    },
-    {
-     "title": "Google, Nvidia and Microsoft Are Among 7 Tech Giants Putting $26 Billion Into Anthropic’s IPO",
-     "source": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMEtJeF9nel9IRUpWQ29OSF9YZ1NiTzFiLXZXWGxiMTRFd0R1UkRzQVE5NGRrVmFVY192T095WVZpOVN0V256cGN4RnljRDdvQlNhbi14NGtHNmVrWU9hVHFqZFBIdWRyYWwzVTRRMmMwWkRVMHBxeWE4TXVuVFlnMU5DUEpVV2h0eW41LXpvNlhWaEo4SlFGbDFJWHJWSlRHOURTb1JEa0JPQjZtTERLSTJaZEh2UlZTTms1aVFWWC1hRWFTazdldUpCemJ1eHc?oc=5"
-    }
-   ],
-   "n": 2,
-   "first": "2026-11-10"
-  },
-  {
-   "id": "254b4cdbdb06",
-   "co": "Meta",
-   "type": "算力合約",
-   "zh": "AMD與Meta達成AI晶片交易。",
-   "date": "2026-11-14",
-   "links": [
-    {
-     "title": "AMD follows Nvidia’s AI investment strategy with $1-B Meta deal",
-     "source": "Newsbytes.PH",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSGw2alZ0QVhYNXBxZHhHckgzSC1uWVNHOTJ2SjZzWkdwMDdVUXRHbUFoOU5icTdVZ083YXpBak00d0dCRlRHX3pZSDh1TTYxOHBKa08yRHdSME53WHNjYXpCQXRmdHJoWlVGNUR5X3M2Nm9KWlBoa3dUN19mUnFqdWVKSWJUSU85V3l1LWZrRUJ1Q1NMUGZhVlR3?oc=5"
-    }
-   ],
-   "n": 1,
-   "first": "2026-11-14"
-  },
-  {
-   "id": "c14ad529947f",
-   "co": "SpaceX",
-   "type": "算力合約",
-   "zh": "SpaceX宣布興建兩座新AI超級計算園區。",
-   "date": "2026-11-14",
-   "links": [
-    {
-     "title": "SpaceX Just Announced 2 New AI Supercomputing Campuses. I'd Wait Before Buying the Stock.",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR2txb3FFN1ZfZTZad1FDb0NBWlRacy1EZGJ1QWg4Sjl5Nkw1SU9vRE5FbjYtRmQzQ2ZzYmUxN2ZHOUhKblN1OUdndEUxWHNLQkxNaFJPMDFCSEVhTkt5eG9sQ1NkY0tPQllwamxxckpRSmx6cWIybzV3OFF0bHlSY3BwdU5MN3RSRm5aYW92Y1JqTmxf?oc=5"
-    }
-   ],
-   "n": 1,
-   "first": "2026-11-14"
-  },
-  {
-   "id": "8a9a61d5ef02",
-   "co": "Tesla",
-   "type": "資本支出",
-   "zh": "Tesla考慮在德州Fort Bend興建100億美元太陽能製造廠。",
-   "date": "2026-11-14",
-   "links": [
-    {
-     "title": "Tesla (TSLA) Breaks Ground On $10 Billion Texas Solar Factory As EU Approvals Advance",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMlV5RTN0QzFLN2xXWXl6cUxIbDEyVlQ5M0FMeWJnQ2tFLTdlMFR6anB5OUVLSVVPUmpwMC16UzhrOG84NFFlWW9ZWmViYWhkaW9uS2RKZmNfUUd3RXpNTHoyR2F0MmlCWUxQQ3JMVUVmYTh2bmloWDhwTFhJRHp1ZjE1dVVFSHBsV2YxdA?oc=5"
-    },
-    {
-     "title": "Tesla considers Fort Bend for $10 billion solar manufacturing site",
-     "source": "Spectrum News",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORTNfRG1kUmlvZnEzTmlfemo0SWpzTzd5SW9xbExxOVlpbFFvaExyZDhUT2d4MWR3dmJhQlN4TDdBQm1aYmk2d2JGQzFlWEdXbXBPSWRYT0FydnZJb0NJcW5yd3lfYlplLXdobmdld0hKZFNtTWp2Qm03NkJ5YW1HakhtbmQtNVFGeUZyU2ttaTVXTk1mXy02MWFnTXVIaWxNOFZvNjBwbWZzUW9JMzA3Z2JsVk1wSkVQdDY5T2lsQQ?oc=5"
-    }
-   ],
-   "n": 2,
-   "first": "2026-11-05"
-  },
-  {
-   "id": "047831f3765d",
-   "co": "Meta",
-   "type": "融資／IPO",
-   "zh": "Meta進行950億美元AI融資，涉及股票、優先股及ATM發行。",
-   "date": "2026-11-14",
-   "links": [
-    {
-     "title": "Meta $95B AI Raise: Stock, Preferred, ATM [2026]",
-     "source": "shattered.io",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kYTNrbVpoTFdUOGVyemtJbU1HMmxpMG1GdGtLMHMyZUE5QXFRNXZFMHJTdmQzazdQVXE1a2d0eGhxSDB2MXVKMkV1VWgyc0pBUk41Rjh0UUVibWNLS2FNbG1ZX1Nzb1VHdVZhc1lEVllCdWpPaXRMOFRPOA?oc=5"
-    }
-   ],
-   "n": 1,
-   "first": "2026-11-14"
   }
  ],
  "impact": {
   "Microsoft": {
-   "hash": "37556a3bc10d",
-   "text": "Microsoft近兩週密集簽署算力合約與資本支出承諾，偏向提升公司債供給壓力。大規模資料中心投資與長期電力協議鎖定未來現金流，若融資需求增加，則公司債發行規模偏向擴大。Azure營收超預期成長43%強化償債能力，但龐大資本密集投入偏向拉高槓桿。此舉強化AI投資熱度，長端利率偏向承壓。"
+   "hash": "5398cab9260d",
+   "text": "Microsoft近期密集簽署算力合約與資本支出計畫，偏向增加公司債供給與長端利率上升壓力。大規模資料中心建設與長期電力協議需求龐大融資，若融資需求持續擴大，則公司債發行增加；Azure營收超預期成長與AI客戶承諾強化，偏向提振AI投資熱度與股市信心，但資本密集特性可能抑制短期獲利成長。"
   },
   "Alphabet": {
    "hash": "4fa69ed9e91e",
    "text": "Alphabet近期大規模擴張數據中心與算力基礎設施，資本支出達數百億美元，並頻繁簽署長期電力合約。此舉偏向增加公司債供給——為融資龐大投資，Alphabet連續發債逾百億美元；同時長端利率面臨上升壓力，因企業大型資本支出需求推升債券供應。AI投資熱度偏向升溫，反映市場對Alphabet算力競爭力的預期。股市方向取決於投資者對這些支出回報率的評估。"
   },
   "Meta": {
-   "hash": "9349efb1e59f",
-   "text": "Meta近期密集進行AI基礎設施融資與資本支出，偏向增加公司債供給與長端利率上升壓力。大規模發債（含150億美元專款）、950億美元融資計畫及1,450億美元資本支出預算，反映其對算力投資的龐大資金需求。若企業債券供給增加，則可能推高長期利率。同時，Meta的AI基礎設施投資規模與算力合約擴張，偏向強化AI投資熱度。"
+   "hash": "4bbd43c41d9f",
+   "text": "Meta近期密集融資與巨額資本支出計畫，偏向推升公司債供給與長端利率。150億美元債券直指AI基礎設施，加上1,450億美元資本支出宣示與核能預付款，反映其AI投資熱度高企。若融資需求持續，則公司債市場供給增加、長期利率承壓上升；同時巨額資本投入偏向支撐AI投資熱度，但短期資本密集可能對股市估值構成挑戰。"
   },
   "Oracle": {
    "hash": "81cb000723de",
    "text": "Oracle 近期大規模發債與融資用於 AI 基礎設施，偏向增加公司債供給、推高長端利率。政府合約與 OpenAI 項目融資確認，強化其算力投資前景，偏向提升 AI 相關股票吸引力。若資本支出持續擴張，則長期利率壓力加大；若 AI 基礎設施投資回報達預期，則股市對科技股的追捧熱度偏向升溫。"
   },
   "CoreWeave": {
-   "hash": "da22c9aec475",
-   "text": "CoreWeave近期大規模融資活動偏向增加公司債供給。85億美元債務融資交易直接擴大債券市場供應；Meta等支持的45億美元GPU擔保貸款反映市場對AI基礎設施需求強勁，若此類融資持續，則長端利率偏向承壓。同時，多輪融資彰顯AI算力投資熱度高漲，偏向推升AI相關股票估值預期。"
+   "hash": "3cd362b258c3",
+   "text": "CoreWeave近期大規模融資與發債活動偏向增加公司債供給。獲得投資級評級與Meta等支持的貸款，降低融資成本，偏向推升長端利率（企業融資需求增加）。若GPU基礎設施投資持續擴張，則偏向強化AI投資熱度；同時大額債務融資偏向吸引機構資金流向債市，對股市配置可能產生分流效應。"
   },
   "Anthropic": {
    "hash": "a9126844ec1d",
@@ -7758,19 +7774,19 @@
   },
   "Amazon": {
    "hash": "2a9160a1de49",
-   "text": "Amazon近期大舉擴張AI基礎設施，AWS利潤成長強勁但資本支出逾2,200億美元，多筆數據中心投資與資產出售並行。若Amazon持續高額融資需求，偏向增加公司債供給；龐大資本密集支出可能推升長端利率；但AWS獲利強勁與AI投資規模擴大，偏向提升市場對其AI競爭力預期，支撐股市與AI投資熱度。"
+   "text": "Amazon 近期大舉擴張AI基礎設施，AWS利潤成長強勁但資本支出逾2,200億美元，多筆數據中心投資與資產出售並行。若 Amazon 持續高額融資需求，偏向增加公司債供給；龐大資本密集支出可能推升長端利率；但AWS獲利強勁與AI投資規模擴大，偏向提升市場對其AI競爭力預期，支撐股市與AI投資熱度。"
   },
   "Nvidia": {
    "hash": "6a13a58c2249",
-   "text": "Nvidia近期事件對市場偏向混合信號。財報超預期與俄亥俄州資本支出投資，偏向提升市場對其長期成長信心，利好AI投資熱度；惟Moonshot AI取消1.5億美元晶片租賃交易，偏向反映需求端疑慮。Firmus發債15億美元，若視為AI生態融資需求強勁，則偏向支撐長端利率；若反映融資成本上升壓力，則偏向增加公司債供給。整體而言，供給端擴張與需求端不確定性並存。"
+   "text": "Nvidia 近期事件對市場偏向混合信號。財報超預期與俄亥俄州資本支出投資，偏向提升市場對其長期成長信心，利好AI投資熱度；惟Moonshot AI取消1.5億美元晶片租賃交易，偏向反映需求端疑慮。Firmus發債15億美元，若視為AI生態融資需求強勁，則偏向支撐長端利率；若反映融資成本上升壓力，則偏向增加公司債供給。整體而言，供給端擴張與需求端不確定性並存。"
   },
   "SpaceX": {
-   "hash": "17f4d37b9c3a",
-   "text": "SpaceX短期內大幅增加債券供給（760億美元），偏向推升公司債殖利率。同時IPO融資857億美元及簽署1,205億美元長期算力合約，反映市場對其AI基礎設施前景看好，偏向支撐股市情緒。然而財報顯示仍未獲利，若盈利改善延遲，則長端利率與AI投資熱度面臨調整壓力。"
+   "hash": "e917b77ce4ea",
+   "text": "SpaceX密集融資與大規模資本支出計畫偏向增加公司債供給、推升長端利率。857億美元IPO與760億美元債券融資規模龐大，若市場吸收能力有限則長端殖利率偏向上升。同時，AI晶片與數據中心投資、Anthropic長期算力合約反映AI產業景氣，偏向強化AI投資熱度。然財報顯示仍未獲利，若融資成本上升則償債壓力增加，對股市偏向中性至負面。"
   },
   "Intel": {
-   "hash": "c3a29292c5bd",
-   "text": "Intel近期事件偏向提升公司債供給與AI投資熱度。融資226億美元與Microsoft多項長期算力合約確認需求，資料中心業務成長59%反映營運動能，降低債務風險溢價；Classiq收購與18A-P製程商用化則強化AI晶片競爭力，吸引科技投資者。這些事件若持續兌現，偏向支撐長端利率穩定或溫和上升，同時提升科技股與AI相關投資熱度。"
+   "hash": "7538f7175c9b",
+   "text": "Intel近兩週簽署多份長期算力合約、財報營收成長強勁，並完成226億美元融資。這些事件偏向緩解其公司債供給壓力，長端利率面臨溫和下行壓力；同時強化AI晶片供應鏈地位，偏向提升市場對其成長前景預期。若這些合約確保產能利用率，則股市對Intel估值支撐增強，AI投資熱度偏向向Intel等晶片供應商集中。"
   },
   "Apple": {
    "hash": "5b449a35a6cc",
@@ -7778,26 +7794,26 @@
   },
   "TSMC": {
    "hash": "1d01847e80b6",
-   "text": "TSMC近期大幅擴張資本支出與融資，偏向增加公司債供給壓力。多筆政府補助與融資雖緩解財務負擔，但龐大投資規模仍需資本市場支撐。若融資需求持續，長端利率面臨上行壓力。同時，獲得Microsoft代工合約強化競爭優勢，AI晶片需求確認，偏向提升股市與AI投資熱度。"
+   "text": "TSMC近期大幅擴張資本支出與融資，偏向增加公司債供給壓力。多筆政府補助與融資雖緩解財務負擔，但龐大投資規模仍需資本市場支撐。若融資需求持續，長端利率面臨上行壓力。同時，獲得 Microsoft 代工合約強化競爭優勢，AI晶片需求確認，偏向提升股市與AI投資熱度。"
   },
   "Micron": {
    "hash": "8c96cf8564ab",
    "text": "Micron近期宣布提高資本支出並啟動大規模股票回購，偏向增加公司債供給。高資本投資需求若搭配回購，公司融資需求上升，偏向推高長端利率。同時，記憶體產能擴張信號若強化AI晶片供應預期，則偏向支撐科技股與AI投資熱度。"
   },
   "Marvell": {
-   "hash": "244a170d1fda",
-   "text": "Marvell近期專利訴訟和解、AI資料中心合作擴展，偏向強化其在AI基礎設施的市場地位。訴訟解決降低法律風險，有利於公司債供給穩定；與Penguin Solutions合作深化AI記憶體和推論加速方案，偏向提升算力需求預期。若AI資料中心投資持續，則利好Marvell營收前景，偏向支撐股市表現和AI投資熱度。"
+   "hash": "395e57815b65",
+   "text": "Marvell近期專利訴訟和解、AI資料中心合作擴展，偏向降低公司債供給壓力。若AI記憶體與推論加速需求持續成長，則長端利率面臨上升壓力；同時訴訟解決降低法律風險，有利股市情緒。這些事件整體偏向強化AI投資熱度，因Marvell作為關鍵晶片供應商的市場地位獲得鞏固。"
   },
   "Broadcom": {
    "hash": "feb0a03a63be",
    "text": "Broadcom近期AI業務營收強勁（217億美元）且積極投資Anthropic IPO，偏向提升市場對其AI晶片供應鏈地位的信心。發債與融資活動並行，若反映資本配置需求增加，則偏向短期公司債供給增加；但強勁業績偏向支撐股價，可能抵銷債券需求壓力。整體而言，事件組合偏向強化AI投資熱度，對長端利率構成溫和上升壓力。"
   },
   "Tesla": {
-   "hash": "7448db01d348",
-   "text": "Tesla近期資本支出計畫大幅增加，涉及電池、太陽能與自駕車製造等領域，合計超百億美元。此舉偏向增加公司債供給需求，以融資龐大投資；同時反映對能源基礎設施與AI相關產業的重資投入，若這些項目順利推進，則偏向支撐長端利率與AI投資熱度。短期資本密集可能對股市估值構成壓力。"
+   "hash": "89c7099c11ff",
+   "text": "Tesla近期大規模資本支出計畫（Cybercab廠房、太陽能製造廠、機器人資產收購）偏向增加公司債供給壓力，若融資需求上升則長端利率面臨上行壓力。同時，Optimus機器人與能源儲存投資強化AI及能源轉型敘事，偏向提振AI投資熱度。短期資本密集策略可能拖累股市表現，但長期自動化與清潔能源布局若成功則有利股價。"
   }
  },
- "at": "2026-11-28 07:14（台北）",
+ "at": "2026-11-29 07:10（台北）",
  "ipo2": {
   "name": "OpenAI",
   "steps": [],
