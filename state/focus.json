@@ -1,6 +1,6 @@
 {
  "hash": "",
- "text": "美國擬針對中國龐大貿易順差，對大多數中國輸美商品課徵20%關稅，若談判破裂稅率恐升至40%。美國貿易代表葛里爾表示，針對中國、歐盟及亞洲主要出口經濟體的產業補貼調查發現，政府補貼造成產能過剩，大量低價商品湧入全球市場損害美國企業利益。北京警告可能採取反制措施，並表示新關稅恐干擾雙邊貿易談判。距離川普與習近平12月在邁阿密G20峰會會晤僅剩數周，這波關稅不會與近期針對強迫勞動問題的關稅疊加。耶魯大學預算實驗室估計，若新關稅實施，美國平均有效關稅稅率將從11.4%升至13.9%。¶日本央行總裁植田和男 11/30 在名古屋演講時表示，日本核心通膨率可能在 2027 年 3 月底前的財政年度末突破 3%，將創下 2025/11 以來新高。他指出日本生產者物價指數（PPI）因 AI 需求、高油價與日圓貶值維持在約 7% 高位，推升消費品價格；儘管政府發放補貼，通膨仍持續上升。滙豐銀行首席經濟學家 Neumann 表示，植田的發言「鞏固了市場對日本央行將進一步升息的預期」，因為通膨已超出央行舒適區間，若繼續上升可能危及日本得來不易的經濟復甦。\n摩根士丹利策略師威爾森建議投資人在聯準會風險明朗前買進股票，認為目前是布局時機。\n全球股市隨著人工智能交易延續反彈走勢上漲，市場在波動後趨於穩定，科技股領漲帶動整體指數向上。",
+ "text": "",
  "links": [
   {
    "title": "Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance",
@@ -9,16 +9,10 @@
    "at": "2026-11-30T12:00:01+00:00"
   },
   {
-   "title": "G20川習會前再掀關稅風暴！美擬對中課20% 談崩恐飆至40%",
-   "link": "https://tw.stock.yahoo.com/news/g20%E5%B7%9D%E7%BF%92%E6%9C%83%E5%89%8D%E5%86%8D%E6%8E%80%E9%97%9C%E7%A8%85%E9%A2%A8%E6%9A%B4-%E7%BE%8E%E6%93%AC%E5%B0%8D%E4%B8%AD%E8%AA%B220-%E8%AB%87%E5%B4%A9%E6%81%90%E9%A3%86%E8%87%B340-130251238.html",
+   "title": "川普家族加密項目週末暴跌 WLFI 代幣重挫 67% 陷流動性危機",
+   "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E5%AE%B6%E6%97%8F%E5%8A%A0%E5%AF%86%E9%A0%85%E7%9B%AE%E9%80%B1%E6%9C%AB%E6%9A%B4%E8%B7%8C-wlfi-%E4%BB%A3%E5%B9%A3%E9%87%8D%E6%8C%AB-67-%E9%99%B7%E6%B5%81%E5%8B%95%E6%80%A7%E5%8D%B1%E6%A9%9F-224855323.html",
    "source": "Yahoo奇摩股市",
-   "at": "2026-11-30T13:02:51+00:00"
-  },
-  {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "source": "CNBC",
-   "at": "2026-11-30T06:43:14+00:00"
+   "at": "2026-11-30T22:48:55+00:00"
   }
  ],
  "fedwatch": {
@@ -278,118 +272,137 @@
    }
   }
  },
- "text_source": "model-content",
- "at": "2026-11-30T14:16:15.517552+00:00",
- "layout": "main",
+ "text_source": "headlines",
+ "at": "2026-11-30T23:17:35.529331+00:00",
+ "layout": "",
  "topics": {
-  "hash": "2503841ec3068fbd",
+  "hash": "2e8af1e2b6765081",
   "items": [
    {
     "id": "fed",
     "label": "聯準會",
-    "text": "印度央行有升息空間，經濟成長7.9%超預期，零售通膨突破6%上限，央行上月首次升息25基點後預期12月再升",
+    "text": "日本央行預期2027年核心通膨可能超過3%，為2025年11月以來最高，推升市場對進一步升息的預期；日本央行總裁上田和男指出，儘管通膨目標已達成，但消費者物價仍高於央行舒適區，若持續上升恐危害日本經濟復甦",
     "links": [
      {
-      "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-      "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
       "source": "CNBC",
-      "at": "2026-11-30T11:06:32+00:00"
+      "at": "2026-11-30T06:43:14+00:00"
+     }
+    ]
+   },
+   {
+    "id": "funding",
+    "label": "資金市場",
+    "text": "銀行在月底資金壓力下向聯準會回購便利設施借入 65 億美元，反映短期融資需求增加",
+    "links": [
+     {
+      "title": "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWDZpdXRxbzJRVnNXcVlUbGN0dnk5Q0xsSzhxZWlQTnRZZXBIWGwwckJvTXRLTFBxODA5OVllT0N5alk1WnZJUDdSWEZqSWI4enJmMk5EdTM3eWJTeVBWMUMzLVdjTEJWQzV3eHZXdHpiQTVKQXRFSlduZHp0ZEZlYU5QNFZNclJ1UV9OZXZyMVdob1gySUlwYk10czhOWHZVT1I2UF9LdWJOZGtyOVZKRm5OT3NVYUhSbGNrQzVSYTNHZXFWRU1N?oc=5",
+      "source": "Reuters",
+      "at": "2026-11-30T22:53:32+00:00"
      }
     ]
    },
    {
     "id": "oil",
     "label": "油價",
-    "text": "OPEC+決定暫停增產至明年一季度，但市場對油價反彈空間仍有疑慮，主因是全球油品需求放緩，OPEC+面臨供應過剩困境，油價漲幅因此受到制約",
+    "text": "中東原油出口持續回升，加上全球供應增加預期，11月油價大幅下跌近兩成，Brent與WTI分別下跌約19%與21%；OPEC+將2027年產量基準決策延至明年6月，短期內缺乏新的產量管理方向，市場對供應過剩的擔憂升溫",
     "links": [
      {
-      "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
-      "source": "Reuters",
-      "at": "2026-11-29T23:27:00+00:00"
-     },
-     {
-      "title": "Watch Leon: OPEC+ Faces Surplus as Oil Demand Slows",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUWlONXFZRHl4UkZUcTF0TkJLaDhxbWUyQTRTclB1VEZvZDJ2ZDNmMWRJUnYtWnZaNUt1U0JjWjVTQTZ4dHJrNkxweTNpVUJ0VzFFWk5XdWZ3d18zeHRXOVYzWnA2UHczcW96Vk0yd3lFSTZtbnBCelNmWkxWR1ZxWGc3eTg5S2g1RnYxRkNpOVd5a1Y4Si1Dc21vWG05QVU?oc=5",
-      "source": "Bloomberg",
-      "at": "2026-11-30T00:00:00+00:00"
+      "title": "〈能源盤後〉油價11月重挫近兩成！中東原油出口回升抵銷戰事風險 OPEC+決策延至明年6月",
+      "link": "https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E6%B2%B9%E5%83%B911%E6%9C%88%E9%87%8D%E6%8C%AB%E8%BF%91%E5%85%A9%E6%88%90-%E4%B8%AD%E6%9D%B1%E5%8E%9F%E6%B2%B9%E5%87%BA%E5%8F%A3%E5%9B%9E%E5%8D%87%E6%8A%B5%E9%8A%B7%E6%88%B0%E4%BA%8B%E9%A2%A8%E9%9A%AA-opec-%E6%B1%BA%E7%AD%96%E5%BB%B6%E8%87%B3%E6%98%8E%E5%B9%B46%E6%9C%88-204006640.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-11-30T20:40:06+00:00"
      }
     ]
    },
    {
     "id": "equity",
     "label": "美股",
-    "text": "AI新創Anthropic退租SpaceX旗下5萬顆輝達H200算力，促使SpaceX調降租金約20至35%以吸引新客戶，但馬斯克表示Anthropic極可能續租並可能增租10GW算力，雙方可解約時間點為2027年1月",
+    "text": "11 月最後交易日科技股反彈，Alphabet 大漲 7.35%、Anthropic 飆漲 15.86% 至 106.45 美元，惟三大指數月線仍收黑，標普 500 跌 3.1% 寫 3 月來最差單月表現；市場關注 12/9 聯準會決策與就業數據評估明年升息前景",
     "links": [
      {
-      "title": "【美股盤前】AI需求退燒？Anthropic傳退租算力　SpaceX降價求租",
-      "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-ai%E9%9C%80%E6%B1%82%E9%80%80%E7%87%92-anthropic%E5%82%B3%E9%80%80%E7%A7%9F%E7%AE%97%E5%8A%9B-spacex%E9%99%8D%E5%83%B9%E6%B1%82%E7%A7%9F-131500107.html",
-      "source": "Yahoo奇摩新聞",
-      "at": "2026-11-30T13:15:00+08:00"
+      "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+      "link": "https://finance.yahoo.com/markets/article/wall-street-is-bouncing-back-from-its-worst-november-since-2008-but-ai-bubble-and-fed-fears-arent-going-anywhere-194220630.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "at": "2026-11-30T19:39:58+00:00"
+     },
+     {
+      "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-ai%E8%82%A1%E5%BC%B7%E5%BD%88%E9%9B%A3%E6%95%9111%E6%9C%88-%E8%B2%BB%E5%8D%8A%E6%BC%B2%E8%BF%913-anthropic%E9%A3%86%E8%BF%9116-%E6%A8%99%E6%99%AE%E5%AF%AB3%E6%9C%88%E4%BE%86%E6%9C%80%E6%85%98-220042575.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-11-30T22:00:42+00:00"
      }
     ]
    },
    {
     "id": "semi",
     "label": "AI 與半導體",
-    "text": "輝達執行長黃仁勳將面臨國會聽證會，針對對華晶片出口問題作證；亞馬遜加強自有AI晶片業務以挑戰輝達市場地位",
+    "text": "摩根士丹利分析師將博通列為半導體首選，取代輝達，目標價505美元、潛在漲幅54%；博通面臨出口管制風險相對較低，主要客戶包括Google、Meta等大型雲端業者",
     "links": [
      {
-      "title": "Watch Nvidia’s Jensen Huang To Face Congress Over China Chip Questions",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ0JPelAtYWxEeUZGd3RaTm44eEVfNERmWldPdmM5d1h0MmRsSEFJT1FRc3Mta3hmeTBfb2dUYWNBUjNDYzBCSkhkVjEweGV6UVRqSm9ld3BmMU55aFZrR0RuRFhzcHYzZ21NM2pTdlVhMXlSbE9ld2FJX0liTWQwSw?oc=5",
-      "source": "Bloomberg",
-      "at": "2026-11-30T12:16:15+00:00"
-     },
-     {
-      "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTjB1TUFSQXdkZkNpMTJNR1Vpb1ptYk52WkpSVTlvVkloRVJoeDdrNHZkaHN4ak1UbXZRcUJRWUl4eEJWTlFRVlVIdDNMX0MzaEFqYmhGRWxjakpocW54LWM2QUdVSFMtWVMyX0wwWW1pRENjaUQ3NXNRRnBkc2IyT0liNnZpN2tvTDE5ZW9wVUt5Q0w2a3dRTDFZaGFud2J6c0g3X0RYOWdERTdLY1FMOE5kN0Z3N3hIRzgw?oc=5",
-      "source": "Bloomberg",
-      "at": "2026-11-29T22:00:05+00:00"
+      "title": "大摩半導體首選換人！這家晶片股取代輝達 潛在漲幅達54%",
+      "link": "https://tw.stock.yahoo.com/news/%E5%A4%A7%E6%91%A9%E5%8D%8A%E5%B0%8E%E9%AB%94%E9%A6%96%E9%81%B8%E6%8F%9B%E4%BA%BA-%E9%80%99%E5%AE%B6%E6%99%B6%E7%89%87%E8%82%A1%E5%8F%96%E4%BB%A3%E8%BC%9D%E9%81%94-%E6%BD%9B%E5%9C%A8%E6%BC%B2%E5%B9%85%E9%81%9454-202418109.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-11-30T20:24:18+00:00"
      }
     ]
    },
    {
     "id": "twf",
     "label": "台指期",
-    "text": "台股選後首個交易日大漲1811點收41119點，創史上第4大漲點，外資終結連10賣轉為買超342.86億元，台積電漲4.59%",
+    "text": "台股 12/1 開盤前台指期夜盤下跌 120 點，台積電期貨下跌 7 元，融資餘額增加 8 億元；美股費半漲近 3% 帶動電子股支撐，但台股盤面訊號分歧，操作需觀察台積電開盤與買盤擴散情況",
     "links": [
      {
-      "title": "選後狂飆1811點絕地大反彈！台股寫史上第4大漲點　法人點名4大族群",
-      "link": "https://tw.stock.yahoo.com/news/%E9%81%B8%E5%BE%8C%E7%8B%82%E9%A3%861811%E9%BB%9E%E7%B5%95%E5%9C%B0%E5%A4%A7%E5%8F%8D%E5%BD%88-%E5%8F%B0%E8%82%A1%E5%AF%AB%E5%8F%B2%E4%B8%8A%E7%AC%AC4%E5%A4%A7%E6%BC%B2%E9%BB%9E-%E6%B3%95%E4%BA%BA%E9%BB%9E%E5%90%8D4%E5%A4%A7%E6%97%8F%E7%BE%A4-134500412.html",
+      "title": "【盤前】費半勁揚Anthropic飆近16%！台指夜盤卻跌120點　台股拚續攻",
+      "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%B2%BB%E5%8D%8A%E5%8B%81%E6%8F%9Aanthropic%E9%A3%86%E8%BF%9116-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E5%8D%BB%E8%B7%8C120%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%8B%9A%E7%BA%8C%E6%94%BB-222400996.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-11-30T13:45:00+08:00"
+      "at": "2026-11-30T22:24:00+08:00"
      }
     ]
    },
    {
     "id": "gold",
     "label": "黃金",
-    "text": "黃金價格上漲但面臨升息預期制約，市場對聯準會政策走向的押注影響金價表現，儘管短期承壓，但長期看漲前景未改",
+    "text": "金價11月25日跌破3,500美元支撐至3,425美元低點後反彈，截至11月30日上午報3,626美元；貴金屬研究機構CPM Group建議交易員暫時觀望，目標區間3,400至4,000美元",
     "links": [
      {
-      "title": "Gold gains ground but interest rate bets set it up for third monthly decline",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWVpmdHYtYURmSG1wWUlZNGJCbzh3a3ZwSXlrSzlVRlpRRng4R2lxcURUNmVRdG9Gb3U2Tng3RFVmakFIODkyelFoQ2U3aHhGTHo2YnVQV3QyV3A2OVZ6OHNzRmQ1RExUVTJWelJGbkhHaVdwVzI2NFRhUkNrUEVJeTJPMEdzMjQwQkxsVElOazBZTGFydEJKbi1iQW1QTm1FVjJEdFB1YmVETEE?oc=5",
-      "source": "Reuters",
-      "at": "2026-11-30T03:50:00+00:00"
+      "title": "國際金價回升突破 3,600 美元 機構建議投資人暫時觀望",
+      "link": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E9%87%91%E5%83%B9%E5%9B%9E%E5%8D%87%E7%AA%81%E7%A0%B4-3-600-%E7%BE%8E%E5%85%83-%E6%A9%9F%E6%A7%8B%E5%BB%BA%E8%AD%B0%E6%8A%95%E8%B3%87%E4%BA%BA%E6%9A%AB%E6%99%82%E8%A7%80%E6%9C%9B-224834222.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-11-30T22:48:34+00:00"
+     }
+    ]
+   },
+   {
+    "id": "fx",
+    "label": "匯率",
+    "text": "美元指數逼近104.60創20個月新高，美國第三季GDP修正至4.3%、核心PCE年增3.3%，市場預期12月升息1碼機率超過96%；強勢美元壓制非美貨幣，歐元跌至1.0860創19個月低點",
+    "links": [
+     {
+      "title": "美元指數攀上20個月新高 強勢壓制黃金農產與非美貨幣",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B8%E6%94%80%E4%B8%8A20%E5%80%8B%E6%9C%88%E6%96%B0%E9%AB%98-%E5%BC%B7%E5%8B%A2%E5%A3%93%E5%88%B6%E9%BB%83%E9%87%91%E8%BE%B2%E7%94%A2%E8%88%87%E9%9D%9E%E7%BE%8E%E8%B2%A8%E5%B9%A3-225229198.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-11-30T22:52:29+00:00"
      },
      {
-      "title": "Gold loses lustre but bullish outlook remains untarnished",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
-      "source": "Reuters",
-      "at": "2026-11-30T03:39:00+00:00"
+      "title": "美元指數逼近104.6點創數月新高 非美貨幣週一普遍承壓",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B8%E9%80%BC%E8%BF%91104-6%E9%BB%9E%E5%89%B5%E6%95%B8%E6%9C%88%E6%96%B0%E9%AB%98-%E9%9D%9E%E7%BE%8E%E8%B2%A8%E5%B9%A3%E9%80%B1-%E6%99%AE%E9%81%8D%E6%89%BF%E5%A3%93-224325011.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-11-30T22:43:25+00:00"
      }
     ]
    }
   ],
-  "at": "2026-11-30T14:17:06.174202+00:00"
+  "at": "2026-11-30T23:18:18.565500+00:00"
  },
  "main_source_titles": [
   "Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance",
-  "G20川習會前再掀關稅風暴！美擬對中課20% 談崩恐飆至40%",
-  "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations"
+  "川普家族加密項目週末暴跌 WLFI 代幣重挫 67% 陷流動性危機"
  ],
- "headline": "美擬對中加徵20%關稅、談崩恐飆至40%，G20川習會前再掀貿易戰",
- "rate_note": "美國對中加徵20%關稅、談崩恐飆至40%，偏向推升通膨與升息壓力——關稅成本轉嫁將推高物價，但若貿易戰升級衝擊經濟成長則方向不明確，取決於通膨與成長何者主導聯準會決策。10年期11/30盤中+1bp至4.94%，市場尚未明顯反映。",
+ "headline": "",
+ "rate_note": "",
  "recent_mains": [
   {
    "headline": "10月核心PCE年增3.3%創近三年新高，市場完全定價12月升息一碼",
@@ -653,5 +666,5 @@
   }
  },
  "weekly": false,
- "points": 2
+ "points": 1
 }
