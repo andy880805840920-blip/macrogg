@@ -1511,7 +1511,38 @@
   "p:us_china_truce:df7bfec269f7": "2026-11-29",
   "p:us_china_truce:1abb55b87f60": "2026-11-28",
   "p:us_china_truce:eaa3d9740c00": "2026-11-27",
-  "p:us_china_truce:ed485d4c3bc4": "2026-11-26"
+  "p:us_china_truce:ed485d4c3bc4": "2026-11-26",
+  "aa9213c815a5": "2026-11-26",
+  "cd47cebf26cc": "2026-11-29",
+  "8a46e3607e5b": "2026-11-29",
+  "p:fiscal_cr:6c756c5fffec": "2026-11-30",
+  "p:fiscal_cr:062fda79709d": "2026-11-30",
+  "p:fiscal_cr:32fe3f0c0e76": "2026-11-26",
+  "p:fed_cook:8752e30a73e3": "2026-11-27",
+  "p:fed_cook:3b5cbef141fe": "2026-11-24",
+  "p:fed_cook:058c8872aeec": "2026-11-30",
+  "p:fed_cook:80e90c040e12": "2026-11-27",
+  "p:fed_cook:e25f97b53bce": "2026-11-27",
+  "p:fed_cook:83a9361503c8": "2026-11-25",
+  "p:fed_cook:55af3da9a62a": "2026-11-24",
+  "p:fed_cook:50930200cb83": "2026-11-24",
+  "p:fed_cook:48a346083703": "2026-11-24",
+  "p:fed_cook:0cb75cdf4352": "2026-11-23",
+  "p:h200_china:7b9821f18397": "2026-11-30",
+  "p:h200_china:22e31336e067": "2026-11-30",
+  "p:h200_china:0e104b7e77c3": "2026-11-30",
+  "p:h200_china:f7dda9ed9e45": "2026-11-30",
+  "p:h200_china:dc9a85710c86": "2026-11-30",
+  "p:h200_china:2a94c660f0fd": "2026-11-30",
+  "p:h200_china:91858904f442": "2026-11-30",
+  "p:h200_china:65b8c052c052": "2026-11-30",
+  "p:h200_china:b75862fe8386": "2026-11-29",
+  "p:h200_china:54443e12aac0": "2026-11-29",
+  "p:ai_preempt:9bbe9831d74f": "2026-11-30",
+  "p:dc_grid:1513b3b1c730": "2026-11-30",
+  "p:dc_grid:c39c72db3d69": "2026-11-30",
+  "p:dc_grid:494f6ed39f8e": "2026-11-30",
+  "p:us_china_truce:d5c706b3fd01": "2026-11-30"
  },
  "items": [
   {
@@ -1612,11 +1643,11 @@
   },
   "h200_china": {
    "date": "2026-11-30",
-   "note": "多則新聞顯示H200晶片出口管制已進入執行階段（Nvidia停止東南亞訂單、晶片流入中國被查獲），國會限制法案可能已開始實施或即將生效，政策已從「出貨」階段推進到「國會限制」階段的實際執行。",
+   "note": "Nvidia CEO Jensen Huang即將在本週向國會作證（Startup Fortune、bloomingbit報導），顯示國會限制法案審議已進入實質階段，可能推進「國會兩項限制法案審議」的進展。",
    "links": [
-    "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVWpwWkZLT09PVUJJRlB0SnlEeTNuaXdteTdTVzdpZzdNVXVYSDdnYWpFRFU1ek9SNEp0c2ljdFprTExhVDY4ZHNBd2VHU1hOaHRHUWpYSU52TVZzX3ZoUHpwVFMwRFNLSFFLbGIyamJUcUh3V0EtblUza1ljT2ZsTm42UHQ2dzFEcDNsWUY2Y2p0WjJE?oc=5",
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTE41Q18xTkRldklLNG02RnlEMElsMU5jeElici1hX1d2enc2cjJZVDdXUjEwWUV2N3Bwb3hhcDdqcHJIN01NbldINEh2eW5yczdRakRUeFJFaUNCbmJ2ZGhsNDU0Vm1DNVRXRUllLXFsREdJX2h0OUZGQWk5WW8?oc=5",
-    "https://news.google.com/rss/articles/CBMimgFBVV95cUxQN0N4Y3NCUjR3YzVpbTNzUE1jYmlyOGF4VjBrZmUzQjEwejg1Wi1pZ3k3ZGJYTVN6d3I5ODJxOEdKRmNGYlJTMTc5anhIQ3gxNVAzcnlHc1YxdUIxZ25ya1BCb09MT0lOdG5GcFdyeTVYQndyOVY2M2xlY2IxMW5qdjJDMmxmdzdzMjFWd191RW9yal83ZnBmS2VR?oc=5"
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSmttdk1MSXc3V3VmbDRwMU5acXVpXzZaWE1tOXBodG5qLWdXaXF3QTdmSkpOdG81bGxaazZJUnF1azVnVzJfU3lZQ1RTYU94TEt1NGJYbk5pWDl6XzBoM2xBdjluR2RrNEgtMkRQMlZYT2dWWVVWdFNXazNvLXk5OEtuT1FPaGZaZF9EV3ZrcnFmM3hZMzNtTkVn?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZFRka0l0eURfQTdOazZidGg0RloyZ3VzWGQzUmI3Q2twNWZMcmxRNEFBYmZqOUVXLTNXeGhSUFUzejJCRm5fUWp0YlNlTFpsUWttdzloUnNHZHJmdE5IcFBOSFctRTRfVE9VZkdhQ0JydlpQS2JtLWgwYmVUYjg5QllPTWI1NklHQ0RrREhJa1cwOUNsenRoQXdrT2VvSWZRemc?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1647,5 +1678,5 @@
    ]
   }
  },
- "at": "2026-11-30 07:12（台北）"
+ "at": "2026-11-30 22:16（台北）"
 }
