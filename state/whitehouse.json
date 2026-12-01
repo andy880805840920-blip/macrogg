@@ -1410,7 +1410,50 @@
   "p:ai_preempt:91000a01c47c": "2026-11-30",
   "p:dc_grid:4bf3fedf0230": "2026-11-30",
   "p:dc_grid:67813a0c46d1": "2026-11-30",
-  "p:dc_grid:8b9d4f0f30a3": "2026-11-30"
+  "p:dc_grid:8b9d4f0f30a3": "2026-11-30",
+  "d396cbff2676": "2026-12-01",
+  "26026bf2d7ba": "2026-11-30",
+  "f38ee344120d": "2026-11-30",
+  "b81457ccb635": "2026-11-30",
+  "ed6c3abf0cdb": "2026-11-27",
+  "a2adfd38b0b2": "2026-11-26",
+  "618449f5569e": "2026-11-26",
+  "57f80d450866": "2026-11-25",
+  "ec54ebb23ea9": "2026-11-25",
+  "1df28805abb2": "2026-11-24",
+  "f8ed1be8e44a": "2026-12-01",
+  "c51bcd766db4": "2026-11-30",
+  "c50b143a9f25": "2026-11-28",
+  "1900026f3337": "2026-11-26",
+  "f9c4ef96dfab": "2026-11-26",
+  "1c19e1811178": "2026-11-26",
+  "487e3c796509": "2026-11-26",
+  "217b66296d8c": "2026-11-25",
+  "fed8214a5049": "2026-11-24",
+  "0177c400ca59": "2026-12-01",
+  "p:fiscal_cr:4f7a8bd76528": "2026-12-01",
+  "p:fiscal_cr:b47c4be7adc5": "2026-12-01",
+  "p:fiscal_cr:e06899e69f70": "2026-12-01",
+  "p:fiscal_cr:cb57198c59e1": "2026-11-30",
+  "p:fiscal_cr:46169fe700f8": "2026-11-24",
+  "p:fiscal_cr:4b2ea754d145": "2026-11-24",
+  "p:fed_cook:b65340d8c4c9": "2026-11-30",
+  "p:fed_cook:cd5394caa140": "2026-11-27",
+  "p:h200_china:c136fe88ec6b": "2026-12-01",
+  "p:h200_china:de9f447be22a": "2026-12-01",
+  "p:h200_china:a780784ae557": "2026-12-01",
+  "p:h200_china:99ed30c33767": "2026-12-01",
+  "p:h200_china:fc7ddfd27a07": "2026-12-01",
+  "p:h200_china:689a925c4a07": "2026-12-01",
+  "p:h200_china:f3a86fa00ede": "2026-12-01",
+  "p:h200_china:7b6eb5c731b8": "2026-12-01",
+  "p:h200_china:0092f26222bd": "2026-12-01",
+  "p:h200_china:d9a8778c49e2": "2026-12-01",
+  "p:chip_232:f83db753655d": "2026-12-01",
+  "p:chip_232:1eb4730bf692": "2026-11-29",
+  "p:ai_preempt:24bb284c3728": "2026-12-01",
+  "p:us_china_truce:1750c1e00c35": "2026-11-30",
+  "p:us_china_truce:404f730b4203": "2026-11-28"
  },
  "items": [
   {
@@ -1460,6 +1503,20 @@
      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNalFybkwxanpDZHdLeGlnSHN6dTBsUnoxS0Zrc3FjaDJ1ZDhGS3Y4Y09qRnNEMmhMazJfeXRlMVdnNy1RM2RoenR0VDlCOWpfZTdWME5pY19lcFlkbzIzUDgwYkN0RXVlcTRET0dEMGNpUnFUcnhkUDQ0a1dzZGpzaXByMnRvTGFMQlZZRVlMOHlBdDRfNUV2VlBPZklRdmFyeTZRWC1lZGdGX1R4MmdGRU1R?oc=5"
     }
    ]
+  },
+  {
+   "id": "86bc7cdd065b",
+   "topic": "關稅",
+   "channel": "其他",
+   "zh": "川普威脅對中國祭出40%關稅以維持對習近平的談判籌碼。",
+   "date": "2026-11-26",
+   "links": [
+    {
+     "title": "Trump Aims to Keep Leverage Over Xi With 40% China Tariff Threat",
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcTVMWExHUXNZQS1TWHdON1BLSjgydFhicUlOeWo0dXZ4cVBxYm4zUk9ydG5YXy1oNlVNMDB4TlU1ZjRoaDdGMlJieE5XSlJsenNFZ3ZDWGtvVEt0V0IyaGNwRnYyRGNJdXlBaGs0MEdsUjhPZ1FwNFV2NlVfZ21Ldk9DLTk3Wk1lWF9FenVEZHdselN5X2ktUHItdUpMZVM4eldXMnNiM2pqWExNMUotWGdjYw?oc=5"
+    }
+   ]
   }
  ],
  "summary": {
@@ -1497,11 +1554,11 @@
   },
   "h200_china": {
    "date": "2026-12-01",
-   "note": "多家媒體報導Nvidia執行長黃仁勳將於本週赴國會作證，且Nvidia主動加強晶片出口管制措施，顯示國會限制法案審議已進入實質階段，可能推動政策向「國會限制」階段推進。",
+   "note": "多則新聞顯示Nvidia CEO黃仁勳即將在美國國會作證（12月1日），且Nvidia已主動加強晶片出口管制，表明國會限制法案審議已進入關鍵階段，可能即將進行聽證會。",
    "links": [
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQVBSY0E4bzUwc2k5aWZKWXZuSWVPbVBHUmloaURmSEtDUlp2YXNHZmhyeFNWZmxRN2c5cnRwTWY3VGwyN3MwNUhRTnlDa0FERzU3a3dhd0JGMDZDR043WWxhT3p0dE8wZzdIaEx6M1pPSGphZktWSWlJVUx1MDBqVFBKRF9WaGfSAYwBQVVfeXFMT3cxUDJoQ1pQVUJ3di1QME95SEF0dTRBdjVCZDRnb1VFN2laUmI5ZUI1LWtKQXVJZ2NVT2VFV0pkMnFkNHhNMk1WSEtyWWZBNDdQMktralFsb25LOWloRkZVbVpRUlA4RU1SYUdCZEhmMEJmUm9yaU44RW1jUWZoSlNiUDBLUmVoMFRaOUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE52WjVjZm1kU29KdUNtLUZrbWFmZG1UemxGTERvb3lVSVdWS1BCYVZpZlNoSi14aG9EZU5qRzVzR2Z6YUlCYndqWXg2bUdfSC1rRWJlLXhUNlV5eDRiUzBYdEdGa3dzWEVaUWNQOXBrVmhVaUVLWC1adGtMTG1weXM?oc=5",
-    "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSm4ybmhSTDZZNHM2cVFndnZrT2RxQm45Y0NXNnBoOURYVEpxZWdhLVE0WFRjUkEzYjVkajNVTWhiS0l0SVdGMm9BLWlnQ3dZSE0zSUdmT1ZrcmNOdV96M3htdmZqSzRJekFFV21XdlNtT0kwRFJyQTJyczdISEZvc3Uza3NtYmRwZDZMZTFpcXJlbkIwc29CRnBqOTlvY0s5Vl9QZ2FpaDQ2MDRuaGhfV1hmNWR4SFpHTE13Y3dhT0VZUHJBWWtvb05BR3FzSXFxNzQ0MEZmZExBenNvcVJGbHlrV3B0em9fc2ltU3NVQkpkc0kwNkt1NHN6UVE3NVQxa0hv?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTzhZVFRKTG13ZTNWa2RzNHBaeW84cnBFVXpDal9QNGxheERHS2IzREJSMGpLRW5FQjNBSmxrNkd2SHZDQXgzWnM0d3dlczZfMzZBd2E0WjFTbXNPNk9PbVB3V05WREstOGoyQzlRNWhrNzBHeFpFZWYtZmFJU2o1Vi1YMklxTlNpRml3X0lBb1FvWHU0c2YtSUxKN2FDOE5DSTZibFdjTGtzc0NRRkt6YVQ5b1pzaHR5WG9FZUsydkVwRVgxMXFoYdIByAFBVV95cUxOTzhZVFRKTG13ZTNWa2RzNHBaeW84cnBFVXpDal9QNGxheERHS2IzREJSMGpLRW5FQjNBSmxrNkd2SHZDQXgzWnM0d3dlczZfMzZBd2E0WjFTbXNPNk9PbVB3V05WREstOGoyQzlRNWhrNzBHeFpFZWYtZmFJU2o1Vi1YMklxTlNpRml3X0lBb1FvWHU0c2YtSUxKN2FDOE5DSTZibFdjTGtzc0NRRkt6YVQ5b1pzaHR5WG9FZUsydkVwRVgxMXFoYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbVdzdWI5bVkyNEI5UTRkbmpQa0lKRlRBTVZJZ2l0cHZMVXl2M01BX2JKdXkxd1FtNUJiaFdhME1WRUhGcVdHSHlNTUh1clhiZkRjZzNvMWk5RGZRM0tXWDVKNUJGX0RVbF9KUnVZTUg3eU82bDMwbmNMclRNbFN1OUE2S2NGdndhYkF3TEFkQmJWMG41NDBPS1FwNjRNQ3QwZVV6SXktX0IzZkNUQzl2Vm9GUFhhd0F6aFAwUE5lTF9qZ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3NmNsWjVfT3JEenZyOFJ5QzVwQ0I3UldZdVRoWVZHWWJxeE9HdjFfc0w4UVF6bjl4Sk1HWW92TU5VeEhTdld0NmZUdEhHZEU0bFoxZUpLNUUxRnI2NFZSWWxkYkRKT3V3YUpPalpyTlVic19Wcmc?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1532,5 +1589,5 @@
    ]
   }
  },
- "at": "2026-12-01 07:17（台北）"
+ "at": "2026-12-01 20:03（台北）"
 }
