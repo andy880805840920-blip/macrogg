@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-01T20:01:44+08:00",
+  "at": "2026-12-02T12:15:17+08:00",
   "modules": {
     "labor": {
       "current": {
         "vintage": "2026-10",
         "released": "2026-11-08",
         "month": "2026-10",
-        "score": 0.5354006369332829,
+        "score": 0.5372005463045479,
         "tilt": "balanced",
         "flags": [
           "good_decline",
@@ -543,15 +543,15 @@
     },
     "jolts": {
       "current": {
-        "vintage": "2026-09",
-        "released": "2026-11-04",
+        "vintage": "2026-10",
+        "released": "2026-12-02",
         "flags": [],
         "flag_titles": {},
         "flag_leans": {},
         "metrics": {
           "openings": {
             "label": "職缺數",
-            "value": 752.3,
+            "value": 773.9,
             "unit": "萬個",
             "threshold": 5,
             "up_is": "hawkish"
@@ -585,22 +585,22 @@
         "metrics_prev": {}
       },
       "previous": {
-        "vintage": "2026-08",
-        "released": "2026-09-30",
+        "vintage": "2026-09",
+        "released": "2026-11-04",
         "flags": [],
         "flag_titles": {},
         "flag_leans": {},
         "metrics": {
           "openings": {
             "label": "職缺數",
-            "value": 707.9,
+            "value": 752.3,
             "unit": "萬個",
             "threshold": 5,
             "up_is": "hawkish"
           },
           "hires": {
             "label": "招聘率",
-            "value": 3.3,
+            "value": 3.4,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.05,
@@ -608,7 +608,7 @@
           },
           "quits": {
             "label": "離職率",
-            "value": 1.9,
+            "value": 2.1,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.05,
@@ -731,7 +731,7 @@
           },
           "tp": {
             "label": "期限溢酬",
-            "value": 0.611,
+            "value": 0.6325,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -739,7 +739,7 @@
           },
           "ig": {
             "label": "投資級利差",
-            "value": 0.97,
+            "value": 0.96,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.05,
@@ -958,7 +958,7 @@
       "inflation": "高"
     },
     {
-      "at": "2026-12-01T20:01:44+08:00",
+      "at": "2026-12-02T12:15:17+08:00",
       "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
       "name": "傾向緊縮",
       "regime": "inflation",
