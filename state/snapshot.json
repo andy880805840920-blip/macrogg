@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-02T22:09:23+08:00",
+  "at": "2026-12-03T07:56:13+08:00",
   "modules": {
     "labor": {
       "current": {
@@ -335,7 +335,7 @@
             "value": 4.530599954563863
           },
           "exp5y5y": {
-            "value": 2.14
+            "value": 2.16
           }
         }
       },
@@ -715,7 +715,7 @@
         "metrics": {
           "dgs10": {
             "label": "10 年期殖利率",
-            "value": 4.93,
+            "value": 5.06,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -723,7 +723,7 @@
           },
           "dgs30": {
             "label": "30 年期殖利率",
-            "value": 5.31,
+            "value": 5.41,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -731,7 +731,7 @@
           },
           "tp": {
             "label": "期限溢酬",
-            "value": 0.6325,
+            "value": 0.6613,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -739,7 +739,7 @@
           },
           "ig": {
             "label": "投資級利差",
-            "value": 0.96,
+            "value": 0.95,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.05,
@@ -958,7 +958,7 @@
       "inflation": "高"
     },
     {
-      "at": "2026-12-02T22:09:23+08:00",
+      "at": "2026-12-03T07:56:13+08:00",
       "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
       "name": "傾向緊縮",
       "regime": "inflation",

@@ -1,112 +1,5 @@
 [
  {
-  "at": "2026-11-18T23:18+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "claims",
-   "fomc_minutes"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed policymakers focused on inflation risks in October, with some seeing need for bigger rate hike - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed Minutes Show Almost All Officials Expect More Rate Hikes - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed Minutes: Agreement On Hikes, Iran Not Behind Tech Outages - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed's Barr says rate rises likely lie ahead for economy - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed’s Daly Urges Rate Hikes With a Thoughtful, Measured Approach - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Waller says on CNBC the Fed needs to get more aggressive in inflation response - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Waller Says Fed Should Consider Half-Point Rate Hike - Bloomberg.com"
-    ]
-   }
-  ],
-  "background": [
-   "Fed officials expect more rate hikes, worry about AI impact on inflation, minutes show",
-   "Fed’s Waller says central bank may need to ‘shock people’ with half-point rate hike"
-  ],
-  "main": "Fed policymakers focused on inflation risks in October, with some seeing need for bigger rate hike - Reuters",
-  "main_why": "最高分",
-  "second": "Bitcoin Erases Bessent Rally as Leverage and Liquidity Fade - Bloomberg.com",
-  "points": 2,
-  "thin": [
-   "",
-   "重點二"
-  ],
-  "retry": {
-   "重點一": [
-    [
-     "主軸 250 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "【對利率】110 字，超過 90 字，請精簡",
-     "正文寫了媒體名稱（CNBC），來源會列在下方，直接寫事實",
-     "用了相對時間（今日），請改寫成月/日"
-    ],
-    [
-     "主軸 215 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸只有 27 字，沒有把事情講完整（要 50–80 字）"
-    ]
-   ]
-  },
-  "result": "聯準會 10 月會議紀錄：多數官員認為需進一步升息，AI 成通膨風險焦點"
- },
- {
   "at": "2026-11-19T12:10+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2923,6 +2816,94 @@
    "",
    "重點二"
   ],
+  "retry": {
+   "重點一": []
+  },
+  "result": "列標題：呼叫失敗（Anthropic：404 Client Error: Not Found for url: https://api.anthropic.com/v1/messages；Gemini：503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent）"
+ },
+ {
+  "at": "2026-12-02T23:57+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "claims"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "November inflation drop not a game changer for ECB, Kocher says - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Charter Fed Savings & Loan - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "COMMENTARY: As Fed tightens, \"real\" rates are still zero - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Fed to raise interest rates this month and again early next year - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "The Muni Bond Rates Were Too High - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+3（有內文）",
+    "titles": [
+     "美國對伊朗經濟施壓滿百日，貝森特表明將延續制裁行動"
+    ]
+   }
+  ],
+  "background": [
+   "白宮擬繞道國會推「資本利得通膨指數化」，哈塞特將召集官員研議",
+   "歐洲央行管委Kocher看通膨前景未變，風險偏上行暗示恐再升息",
+   "連恩支持歐洲央行12月升息一碼，估通膨明年初才見頂"
+  ],
+  "main": "November inflation drop not a game changer for ECB, Kocher says - Reuters",
+  "main_why": "最高分",
+  "second": "Charter Fed Savings & Loan - Bloomberg.com",
+  "points": 2,
   "retry": {
    "重點一": []
   },

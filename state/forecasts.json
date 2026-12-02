@@ -493,19 +493,33 @@
     "nfp": 92.0,
     "u3": 4.1
    },
-   "cons_at": "2026-12-02T22:12+08:00"
+   "cons_at": "2026-12-03T07:59+08:00"
   },
   "cpi|2026-11": {
    "key": "cpi",
    "period": "2026-11",
    "date": "2026-12-10",
    "clev": {
-    "cpi_mom": -0.0,
+    "cpi_mom": -0.06,
     "core_mom": 0.21,
-    "cpi_yoy": 3.79,
+    "cpi_yoy": 3.73,
     "core_yoy": 2.87
    },
-   "clev_asof": "12/01",
+   "clev_asof": "12/02",
+   "banks": {},
+   "bad": []
+  },
+  "pce|2026-11": {
+   "key": "pce",
+   "period": "2026-11",
+   "date": "2026-12-23",
+   "clev": {
+    "pce_mom": 0.1,
+    "core_mom": 0.27,
+    "pce_yoy": 3.75,
+    "core_yoy": 3.38
+   },
+   "clev_asof": "12/02",
    "banks": {},
    "bad": []
   }
