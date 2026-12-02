@@ -1,111 +1,5 @@
 [
  {
-  "at": "2026-11-18T12:09+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "retail",
-   "fomc_minutes"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+4",
-    "titles": [
-     "The Fed Games Out How AI Could Reshape Work and the Economy - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Bitcoin Erases Bessent Rally as Leverage and Liquidity Fade - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Treasuries Edge Higher for a Third Day as Risk Appetite Falters - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Crypto Treasury Stocks Fall Anew as Ex-Citadel Securities Trader Nets Gains - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+1、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Sterling slips to one-month low versus dollar after UK core inflation steadies - Reuters"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+1",
-    "titles": [
-     "Treasuries Rise as Risk-Averse Investors Dump Stocks, Buy Bonds - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+1",
-    "titles": [
-     "Treasury Buyback Operation Nets Smallest Amount Since Expansion - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+1",
-    "titles": [
-     "Fed’s Williams Says No Need for ‘Dramatic’ Rate Move - Bloomberg.com"
-    ]
-   }
-  ],
-  "background": [
-   "Nvidia Q3 Results Underpin Wall Street Pre-Bell; Asia Mixed, Europe Up",
-   "JPMorgan is working on AI agent transactions that don’t involve humans"
-  ],
-  "main": "The Fed Games Out How AI Could Reshape Work and the Economy - Bloomberg.com",
-  "main_why": "最高分",
-  "second": "Bitcoin Erases Bessent Rally as Leverage and Liquidity Fade - Bloomberg.com",
-  "points": 2,
-  "thin": [
-   "",
-   "重點二"
-  ],
-  "retry": {
-   "重點一": [
-    [
-     "主軸 248 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ],
-    [
-     "【對利率】95 字，超過 90 字，請精簡",
-     "正文寫了媒體名稱（彭博），來源會列在下方，直接寫事實"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸只有 28 字，沒有把事情講完整（要 50–80 字）"
-    ]
-   ]
-  },
-  "result": "彭博：聯準會模擬 AI 對就業與經濟的衝擊"
- },
- {
   "at": "2026-11-18T14:12+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2951,5 +2845,96 @@
    "重點二": []
   },
   "result": "聯準會升息押注推動美債拋售並拖累日債走跌"
+ },
+ {
+  "at": "2026-12-02T12:16+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "jolts"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "All the Bonds Are for AI - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Gold firms with US payrolls in focus; strong dollar limits gains - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Inflation pressures see some call for 50 bps rate hike by Indian central bank - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+1",
+    "titles": [
+     "Fed Expands Bank, Credit Union Use of Payment Network System - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+1",
+    "titles": [
+     "Fed set to finalize 'Basel' bank capital rules by end of year - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Stocks mixed as dollar holds gains on hawkish Fed bets - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump - Reuters"
+    ]
+   }
+  ],
+  "background": [
+   "3 Reasons Why Bonds Look Better Than Stocks Over the Long Term",
+   "Gold Stabilises Above $3,600 as Strong US Employment Data Reinforces Fed Rate Hike Expectations"
+  ],
+  "main": "All the Bonds Are for AI - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "Gold firms with US payrolls in focus; strong dollar limits gains - Reuters",
+  "points": 2,
+  "thin": [
+   "重點一",
+   ""
+  ],
+  "retry": {
+   "重點一": []
+  },
+  "result": "列標題：呼叫失敗（Anthropic：404 Client Error: Not Found for url: https://api.anthropic.com/v1/messages；Gemini：503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent）"
  }
 ]

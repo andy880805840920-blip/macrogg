@@ -1337,9 +1337,71 @@
   "p:dc_grid:be25541818a2": "2026-12-01",
   "p:dc_grid:bb76ee8fe027": "2026-12-01",
   "p:us_china_truce:e535a770ebed": "2026-12-02",
-  "p:us_china_truce:e785d4ea6b77": "2026-11-25"
+  "p:us_china_truce:e785d4ea6b77": "2026-11-25",
+  "02c85f51a8b9": "2026-12-02",
+  "b12297aea15d": "2026-12-01",
+  "28efa73c17fe": "2026-12-01",
+  "418aaabbf904": "2026-12-01",
+  "7c114634d083": "2026-12-01",
+  "5b1941a08af3": "2026-12-01",
+  "e0d699f3798d": "2026-12-01",
+  "ba0748e74dd9": "2026-12-01",
+  "972ef23898c3": "2026-12-01",
+  "b0ee387f419a": "2026-12-01",
+  "e8455a812167": "2026-12-01",
+  "41737297a020": "2026-11-26",
+  "bf1d49005fe8": "2026-12-02",
+  "ea43d810b7e1": "2026-12-02",
+  "ef12d21d5756": "2026-12-02",
+  "447326f8d933": "2026-12-02",
+  "ebac1fe2f1a6": "2026-12-02",
+  "f02389418f5f": "2026-12-02",
+  "b97ff44da36c": "2026-12-02",
+  "e01e12fb85c8": "2026-12-02",
+  "dd7d1cacd57a": "2026-12-02",
+  "ea706a90cbda": "2026-12-01",
+  "414cab354ab2": "2026-12-01",
+  "c64a899b8653": "2026-12-01",
+  "e38e946c3463": "2026-12-01",
+  "29ea650e17ba": "2026-12-01",
+  "31728de54638": "2026-12-01",
+  "965ef3fe187d": "2026-12-01",
+  "e4fa454ade97": "2026-12-01",
+  "b0d323d44123": "2026-12-01",
+  "p:fiscal_cr:3667e834d9d2": "2026-12-01",
+  "p:debt_limit:5117f21c59bb": "2026-12-01",
+  "p:debt_limit:ffe2231249ec": "2026-11-30",
+  "p:debt_limit:ae7f839d55ab": "2026-11-27",
+  "p:debt_limit:bb4eb39b8a08": "2026-12-01",
+  "p:fed_cook:9b560b5ec9c3": "2026-12-01",
+  "p:h200_china:2241022cffe2": "2026-12-02",
+  "p:h200_china:c1ede6b48531": "2026-12-01",
+  "p:h200_china:87d43c0cb645": "2026-12-02",
+  "p:h200_china:a9dd075821e7": "2026-12-02",
+  "p:h200_china:4c63117b9b76": "2026-12-02",
+  "p:h200_china:bf6a3bab12b2": "2026-12-02",
+  "p:h200_china:6415747c4da7": "2026-12-02",
+  "p:h200_china:91aee3d4cb0b": "2026-12-02",
+  "p:h200_china:6f9f44f25915": "2026-12-02",
+  "p:h200_china:c2c902ab5ae2": "2026-12-02",
+  "p:chip_232:0fa0f38998fb": "2026-11-26",
+  "p:us_china_truce:4e960aa8ec26": "2026-12-01"
  },
  "items": [
+  {
+   "id": "31b65d0cbb58",
+   "topic": "能源",
+   "channel": "其他",
+   "zh": "川普表示不尋求與伊朗達成協議，伊朗威脅波灣石油出口。",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5"
+    }
+   ]
+  },
   {
    "id": "4334309b96e6",
    "topic": "財政",
@@ -1452,11 +1514,11 @@
   },
   "h200_china": {
    "date": "2026-12-02",
-   "note": "多則新聞報導中國企業繞過出口管制取得H200晶片，引發國會新的限制推動（見12月2日香港標準報），可能加速國會兩項限制法案的審議進程。",
+   "note": "多則新聞顯示國會正在審議H200對中出口的合法性，包括Meeks議員指控出口批准涉及不當捐獻、Huang進行長時間聽證會作證，以及Lutnick同意參與參議院聽證，表明「國會限制」階段的審議已進入實質性階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOd0RFMEdHSlIxbFQ1RE5rQThCVkZTY3gtenkwbEZnQnZlZ2Q5Z0laZl9JZFBiTWNjem50RUxVTDNsQXlGUFhJa0FpZVRwZE1GWFlsa2tqbjRyRzlRSkJxSWplUHBpVm1tbjZqMVkzbUN3NHZiVDhQTXBBX0NsZ2E4S1ZvQXI2UmYzT2tIbHp6V09odWZtMTBiTmQ4U01fSHpkaUswSzhrdnI1VlU1MGl0Z0hkQ0hiZ0xYOEY5emZxM0o2dnBsYUVkNUt0YkctdmRvMFVnTl9hRGZ4MlFpaXc?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHF4NC1zb0E2aFFBRk9EbjBuNGZVRjd2S3FaMTB4WS1uNVdNeFVBREc4Q0h0QW4xRGhXOGVvN2tKbjY5Ull4dmZaQnJ5SWlBcElERVc1NDBsMGRiQnFHUUk3aXptazJUdnhsa20yYnFQLVRIOElWYVJBUGFiR2hTNlhvTDVSQ0E5UF8tRFZvaVVWcVBfMlJxN0FHbmJjS3JZN2ZnRzdNU1VzZGJJdWFmSk9PREpaa1B0U0dSa3h6WVc4VUVyOTBR?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYnZsdWgyblVIQ1hQcktyOWc3S0I4VFBwZTZtdS1zSFdMRHMwMnphVGgxaC1BVHVfUldKMXFPV3hpTEgtdm5EN1UtZ0xzYlltbk5LY2JXOWpMajJjQ0pIbGc4eExKanB0d3pvaWVqMnJZX0Y2UldOenkyVTlMRzJNZWt2T3VkTHM4bFczM3ZkS3NBRU5KbkRtajRaWDd5Y05DZEE?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFwUmZIRWJzaG9LajRJT2tOMEZSal91MWlGMkE0aHdBS3kwTkhJSzJFbzhGd2hDeERLdnRYTVpldm85TFZyLU1PbzV2UWpmX1Rab3oyUmJTTTBsYmdqem4yRGRRVU5hemFOel9lSmVKX25Wdk1HZkFURnhUZkRqaWloZUNKVEJRU2FHOVNFbUtPdFBBbGlzV2hIX2hMLTBiTjFhbGFlZFFHZ3QyTjRxYQ?oc=5",
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hWUdER09OTUh5aHczXzhWUnpnZFhYeFdfaEZRLVBWV3pBbE1OOWJwaWpXUDdPZTlPSFcwQnYxTlgxSnJVbWl2YlZUVGxNY0g0UlE5TDE0R041S1dKVmlyQVlB?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1487,5 +1549,5 @@
    ]
   }
  },
- "at": "2026-12-02 12:17（台北）"
+ "at": "2026-12-02 20:16（台北）"
 }
