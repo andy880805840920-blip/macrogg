@@ -1385,7 +1385,33 @@
   "p:h200_china:6f9f44f25915": "2026-12-02",
   "p:h200_china:c2c902ab5ae2": "2026-12-02",
   "p:chip_232:0fa0f38998fb": "2026-11-26",
-  "p:us_china_truce:4e960aa8ec26": "2026-12-01"
+  "p:us_china_truce:4e960aa8ec26": "2026-12-01",
+  "4508209f0229": "2026-11-30",
+  "3d28f7c6a69e": "2026-12-02",
+  "bfac77313fe1": "2026-12-01",
+  "a37907a17b3a": "2026-12-01",
+  "60e24461d2b4": "2026-11-30",
+  "f8fddb384c67": "2026-11-30",
+  "f7c06da39aed": "2026-11-30",
+  "05cdd2e0da0b": "2026-11-30",
+  "8c6234b2035f": "2026-11-30",
+  "3f8445762f76": "2026-11-29",
+  "04dc5cdd136f": "2026-11-28",
+  "p:fiscal_cr:1de284df790f": "2026-12-02",
+  "p:fiscal_cr:e2fdd9e99f38": "2026-12-01",
+  "p:h200_china:4d72d7c31201": "2026-12-02",
+  "p:h200_china:6a7d7fbea20c": "2026-12-02",
+  "p:h200_china:5a027142d325": "2026-12-02",
+  "p:h200_china:ec6a59490b07": "2026-12-02",
+  "p:h200_china:0a84ad927c11": "2026-12-02",
+  "p:h200_china:45957dffdb33": "2026-12-02",
+  "p:h200_china:f02c56a819bc": "2026-12-02",
+  "p:h200_china:b29a79f8e988": "2026-12-02",
+  "p:h200_china:5fdbe56e1286": "2026-12-02",
+  "p:h200_china:208bc8ce322c": "2026-12-02",
+  "p:ai_preempt:b250c282aa21": "2026-12-02",
+  "p:us_china_truce:95880d40ce1e": "2026-12-02",
+  "p:us_china_truce:9df89296e774": "2026-11-25"
  },
  "items": [
   {
@@ -1399,6 +1425,25 @@
      "title": "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
      "source": "Al Jazeera",
      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeHUyVllkYVJxRDlZSDZwVmZPbTBjZEpIOHlQdk5oU29wTDJBejBINHpLWEFKenczbWp3cHlZblVGSGVQdEd0YzVwM2VZN2Q5MHZWUU5jN18yM2YyS0YwMzNaOWZ6R2kxSFYxdG9hcWsyV1F1Y2Vxd0RzM2JNNGtTdjZ5SG1kUUM0TFVMNW5RNm1ESzdUOHFJajc0SGZBREtCeTZUR1lwTHVISlYzRmlQRkpJc9IBuAFBVV95cUxOOUl3UDlfaXNQdlZPTFpVQjFjbzhsTHI4U25xVUJseUxKWVpsUnNnMkc2WHN2MjdlLVY5TUlLUlZPVWpxNWZGa3prWVlhZzVFdjlhVW9WMmp6TC1DUnBtSjU3d05hakEwTUw0OWVkdGJuUy1oUnNBTnpwY0o5bldpZHdUU05yaEFJZTE0WUtWOFYyMm9acDdINHpfclozU3pFdWNXclgtRml1ekw5MFpGa0o5RjZjTGNI?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "8fd42c8b450d",
+   "topic": "關稅",
+   "channel": "行政命令",
+   "zh": "川普對加拿大商品祭出50%關稅，加拿大威脅報復。",
+   "date": "2026-12-02",
+   "links": [
+    {
+     "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
+    },
+    {
+     "title": "Trump slaps additional 50% tariff on certain Canadian goods",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDZTVjFHZXBWcUoteUpOakQ0T016RDVlQWxGR19KYnhEeEdfQzV3UmVLNkdEbWVCckxFbHZsNjhpcW9HQktmWGd5RmtobE1fWTJ4TnpqQlRZZDJRTUs2QzU4eW9zNl9ZeEpfRFk0OVRRTzRBVUJYS1F0dTFWRlNqNUFNV0taQU81MnBWbHd1MG5rendjb1g1X290RdIBoAFBVV95cUxPX09ka2RKeVgzdHdOWERZWHFGNWhmeWk0bHE5b0V3T3B0X19JQzZfcVQ0SHFkNXRBLWp3Sk1QMWduVU5sdy1DektIa19VeWtwTGNuNy1lbnU0OW0wazRjN1ZQdWJZdlp1N2kwSjc3RVhBaG40eFZTN0xTbE5xTHMyenZZazdlOXdqSHhrbkZrcTlzOGZiX3BnTy1tSThqTm1G?oc=5"
     }
    ]
   },
@@ -1514,20 +1559,19 @@
   },
   "h200_china": {
    "date": "2026-12-02",
-   "note": "多則新聞顯示國會正在審議H200對中出口的合法性，包括Meeks議員指控出口批准涉及不當捐獻、Huang進行長時間聽證會作證，以及Lutnick同意參與參議院聽證，表明「國會限制」階段的審議已進入實質性階段。",
+   "note": "多則新聞顯示美國國會正在審議H200對中出口問題，包括晶片轉向中國的指控和出口管制審查，表明「國會限制」階段的相關法案審議已進入實質性聽證和調查階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFwUmZIRWJzaG9LajRJT2tOMEZSal91MWlGMkE0aHdBS3kwTkhJSzJFbzhGd2hDeERLdnRYTVpldm85TFZyLU1PbzV2UWpmX1Rab3oyUmJTTTBsYmdqem4yRGRRVU5hemFOel9lSmVKX25Wdk1HZkFURnhUZkRqaWloZUNKVEJRU2FHOVNFbUtPdFBBbGlzV2hIX2hMLTBiTjFhbGFlZFFHZ3QyTjRxYQ?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
-    "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hWUdER09OTUh5aHczXzhWUnpnZFhYeFdfaEZRLVBWV3pBbE1OOWJwaWpXUDdPZTlPSFcwQnYxTlgxSnJVbWl2YlZUVGxNY0g0UlE5TDE0R041S1dKVmlyQVlB?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNmR2NzJtcVdLbnBCZ25NOXh1SHNJLUlFdmJUckIyRkNlRmFrc3NDM0gweHZkb1NpRk1TZkpJUUMyOFZ0WHVRd2VtM0E3VXdTZHdDZmloN0V3OHpuUDdwVl9LV3d1N1FPdjhvWklVNWlNTWxpN1R5eGl0c0IzS0pjaURNNWYzaUtIUlJoODExTDdGelRKZUg5ZDN0eUJKQmlfbDBwaTNfOGdFRWtNWE84MmRzTzZFV2_SAbcBQVVfeXFMUFh6aWh5NHQ3SXpReFFrZ1pwSEwzdkw2S3Z1d2Jsdnhocm94Z2xnSTg3dG51Z0VrZ0xJT0t4ZUcwWVJjaW9jVVBmTnlJRzBxamwzYmxTVHIwMERuSUFqaU1GeW5GS2ZNSVdoVVBrSVVHSnFyUnVzNUdiaEN6Q1VfSXpJalRkbmt2R2JtS3lybVdKekxzeGNOYS13RHhXd0J6Z1l2bmhZY1FaNVZoS1NtUU5sVHdQNC1J?oc=5",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HM0cyWHVXc205M1FlWWotcnBEVTB2eU10cndSSldacURyVTZIYnV5ZHJwcmcySWxmYUs4NjktdERVd00ya1ZXbXZEY0FfU1ZVbHZkV1hua1VJLVlNclp5ZnJjc1BUNXFmY3BLV0dHUExUUFJv?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeFVfS3RCN1JlZ1lxTnRlaGxXX1NwTkk5U0loTVVNUkNmOWpCNnZ2RE1INTBvNy1hQnltV1cxRFphbU54c28zV09ycVp4b3p6emZ3RHJreC14MF90U0UxWmNtV1JqN3B1RllDLUY1SjU5UTRIcWFZTVY5MWVQeGVubXkxNUt4V3E2T2laYlYzVnlrV3F4Yngxc3B5MA?oc=5"
    ]
   },
   "us_china_truce": {
-   "date": "2026-11-30",
-   "note": "11月29日新聞顯示美國在川習峰會後一週提出新關稅，可能表示框架談判出現變數或休戰協議面臨風險。",
+   "date": "2026-12-02",
+   "note": "11月25日新聞顯示美國計畫對中國等國提高關稅，可能表示框架談判破裂，休戰提前到期或進入正式協議/到期階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYVFXYXA2SEFaZnlkUjZfdDF1Q0FPRlRxRHQ0Ml9ZVmhNbjR5dXpWRDZSTm9TNTZtemx0Y3Y3bEwzUzJUVHF2TU4ySTh0RXpiNEZpdmVSZGoyZ2hJTHhsUFR5WUlYNVpIOWFkWDl6b1c4enBQRDhCYjd0V3lVLWRlY3pZV0JvcTFmZU9sVktYM3F2eU5xOXMtdWZFdWFtdF9semRrZnhjTk9aT1RHYnRYUG5lR2ZmUHFMVFNiUjVrUDRKZw?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1dTa1NyZGM5WUVTVDFoMWpiYkhJVUNmdnY0UUNBRVNrMVJCTmFweUR0V2FBS3JJczBlOVZTekNDX1ppU3ZtUTQwNzV2Q1hheUtGaXhBSnd0eVFldzJrYk1kNDU4ZGJNTURTM3JxTk9FUFg0aTl1alM4czlrTWNBRElwYjZsOHdZZGVSZmlUcmRSbWRIWkFOR29CZHZqVUZHNGdUakY5TW55azFTTHc?oc=5",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnZTTXM1eEI1WWI3c2UwSUo0Y3VzOWFaMG5hWk1CQ2RWc1RSYUdHNkxJeFZMVHQ4VWJic2pHeHJkNWMtcF9BaXVQY2JzYnZpTlZDQ1I0OXRXR19ZU2hNNG9vTnRJc2Vjc2dJSENPYTFwZGE5aURkdWRua2FMWGhIbTFQUnN1eks2LTVhazdUTjcxWEpyMUVuT1JqQUdlMlRFcTh2dg?oc=5"
+    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSzMxRm9Lc0toV0xJM0dXMTZ6Zm51TUpncXk0RC1iUV9iRGNhbVYxV0dTa0N1R3J6aE1peVp3bTZiQ3ZFSVdVOUJqNnZvQy1mbUkwYzhGTHo2cHVyNjFodlBUUG5rME1Lc1d6VWx4SVRiZmZXc3I2dV9YT0pwdEdGVXlVWUhObFk4TC14TkFOS0ZoQ0N2ZW5TZEVoMld3Uml5Vjc5cVpoTnNkTENweExaZC1KWE9TQlp1TEtqMUs2Skk0NTFCMVFhbHRodDdHN1A1TC04VjBCZUpib0h0WnRrY3d6LVBpMlh5MXhldmI1ZFJRTUpNZUHSAfsBQVVfeXFMTnhWSE9VbFZ3blN4YnVzbmhJQzIwc1R2MXpTUUFOS1FCNnZYSFNvUjkweGpNTmFscUUzbmItYWZkaWRiLTZIUXdEbnBRb1RzZURSanFoWmxCd0ZidU5Ba29mUDhNbUFrOFNsV2stQy10YU5mZXhhQ3lvR1NKdUNVZlJGWVZiWjB2NW55U0ZwdHlRb0p1bVNmSXg0QmNMaG9RVnhaeHlkNEhBbXhWNkRwemhndWVEd2JhYjdyZ2pvU2o4SVF4WVR3U2F5eU0zQzVBUi1mYWpBVl8zR0hqSFVBXzk1Y0JiYW1QRThyMDVMMzZmbTNxSUFKTzRzN3c?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR2h6LVFuSmVLcm4tcmtHdlRYaURaMmgwcVRQcW5IZVJVa1I0cFZ4bUZuOUdQTTlRVGRNb0hCX0RsQURDcnM5N0NZMFNwdnVTZmF5WDJ2LTd6NFZBQkh3T1N4UDNDWlNhWDVTN2VMWWZKUjV5QU03QTJSNGsyQjgyM09uT0MzTEw3MVNJLXZWeWJiUmY0b3NYXzRZcG1KUldmbjZqeTN2RmhraGcyb0pmQWZ5S2JFQTBoSy1VazRyUVVYeWR5VWlxcWdkemlJck1HaXdKVA?oc=5"
    ]
   },
   "dc_grid": {
@@ -1549,5 +1593,5 @@
    ]
   }
  },
- "at": "2026-12-02 20:16（台北）"
+ "at": "2026-12-02 22:10（台北）"
 }
