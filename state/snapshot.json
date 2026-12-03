@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-03T08:35:31+08:00",
+  "at": "2026-12-04T07:08:30+08:00",
   "modules": {
     "labor": {
       "current": {
         "vintage": "2026-10",
         "released": "2026-11-08",
         "month": "2026-10",
-        "score": 0.5372005463045479,
+        "score": 0.5067601719783246,
         "tilt": "balanced",
         "flags": [
           "good_decline",
@@ -335,7 +335,7 @@
             "value": 4.530599954563863
           },
           "exp5y5y": {
-            "value": 2.16
+            "value": 2.13
           }
         }
       },
@@ -477,6 +477,38 @@
     },
     "claims": {
       "current": {
+        "vintage": "2026-11-28",
+        "released": "2026-12-04",
+        "flags": [],
+        "flag_titles": {},
+        "flag_leans": {},
+        "metrics": {
+          "ic_ma": {
+            "label": "初領失業金（四週平均）",
+            "value": 19.4,
+            "unit": "萬人",
+            "threshold": 0.5,
+            "up_is": "dovish"
+          },
+          "ic_now": {
+            "label": "初領失業金（單週）",
+            "value": 18.1,
+            "unit": "萬人",
+            "threshold": 1.0,
+            "up_is": "dovish"
+          },
+          "cc": {
+            "label": "續領失業金",
+            "value": 173.0,
+            "unit": "萬人",
+            "threshold": 1.5,
+            "up_is": "dovish"
+          }
+        },
+        "method": 2,
+        "metrics_prev": {}
+      },
+      "previous": {
         "vintage": "2026-11-21",
         "released": "2026-11-25",
         "flags": [],
@@ -500,38 +532,6 @@
           "cc": {
             "label": "續領失業金",
             "value": 169.7,
-            "unit": "萬人",
-            "threshold": 1.5,
-            "up_is": "dovish"
-          }
-        },
-        "method": 2,
-        "metrics_prev": {}
-      },
-      "previous": {
-        "vintage": "2026-11-14",
-        "released": "2026-11-19",
-        "flags": [],
-        "flag_titles": {},
-        "flag_leans": {},
-        "metrics": {
-          "ic_ma": {
-            "label": "初領失業金（四週平均）",
-            "value": 19.775,
-            "unit": "萬人",
-            "threshold": 0.5,
-            "up_is": "dovish"
-          },
-          "ic_now": {
-            "label": "初領失業金（單週）",
-            "value": 20.3,
-            "unit": "萬人",
-            "threshold": 1.0,
-            "up_is": "dovish"
-          },
-          "cc": {
-            "label": "續領失業金",
-            "value": 176.3,
             "unit": "萬人",
             "threshold": 1.5,
             "up_is": "dovish"
@@ -715,7 +715,7 @@
         "metrics": {
           "dgs10": {
             "label": "10 年期殖利率",
-            "value": 5.06,
+            "value": 5.07,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -723,7 +723,7 @@
           },
           "dgs30": {
             "label": "30 年期殖利率",
-            "value": 5.41,
+            "value": 5.42,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -731,7 +731,7 @@
           },
           "tp": {
             "label": "期限溢酬",
-            "value": 0.6613,
+            "value": 0.6505,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -739,7 +739,7 @@
           },
           "ig": {
             "label": "投資級利差",
-            "value": 0.95,
+            "value": 0.94,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.05,
@@ -747,7 +747,7 @@
           },
           "exp5y5y": {
             "label": "長期通膨預期",
-            "value": 2.13,
+            "value": 2.11,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.03,
@@ -958,7 +958,7 @@
       "inflation": "高"
     },
     {
-      "at": "2026-12-03T08:35:31+08:00",
+      "at": "2026-12-04T07:08:30+08:00",
       "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
       "name": "傾向緊縮",
       "regime": "inflation",

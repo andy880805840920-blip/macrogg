@@ -1,106 +1,5 @@
 [
  {
-  "at": "2026-11-19T14:15+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "claims",
-   "fomc_minutes"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Anthropic's Record IPO, Fed Minutes Point to More Hikes, More - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Fed policymakers focused on inflation risks in October, with some seeing need for bigger rate hike - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Fed policymakers concerned about financial system risks, minutes show - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Fed Minutes Show Almost All Officials Expect More Rate Hikes - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3",
-    "titles": [
-     "Global inflation calls for monetary policy tightening in many economies, IMF head says - Reuters"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+1",
-    "titles": [
-     "Foreign holdings of US Treasuries fall in September; China slashes to 2008 low, data show - Reuters"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+1",
-    "titles": [
-     "Treasuries Edge Higher for a Third Day as Risk Appetite Falters - Bloomberg.com"
-    ]
-   }
-  ],
-  "background": [
-   "Canadian Stock Market Today: TSX Futures Hold Steady As Hawkish Fed Lifts Dollar"
-  ],
-  "main": "Anthropic's Record IPO, Fed Minutes Point to More Hikes, More - Bloomberg.com",
-  "main_why": "最高分",
-  "second": "Global inflation calls for monetary policy tightening in many economies, IMF head says - Reuters",
-  "points": 2,
-  "thin": [
-   "",
-   "重點二"
-  ],
-  "retry": {
-   "重點一": [
-    [
-     "主軸 194 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸只有 35 字，沒有把事情講完整（要 50–80 字）"
-    ]
-   ]
-  },
-  "result": "Fed 會議紀錄強化升息預期，美元走強推升全球利率"
- },
- {
   "at": "2026-11-19T23:15+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2906,5 +2805,111 @@
    "歐洲央行管委科赫表示11月通膨下降不足以…：評論材料本身"
   ],
   "result": "市場押注Fed 12/9升息一碼疑慮升溫"
+ },
+ {
+  "at": "2026-12-03T23:10+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "employment",
+   "claims"
+  ],
+  "locks": [
+   "employment"
+  ],
+  "clusters": [
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Trump Says Warsh Called Him to Praise Strong US Economy - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Big Banks See Treasury Rebound in 2027 as Fed Concludes Hikes - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "US Yields Climb With Technology Shares as Haven Demand Subsides - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Global Bonds Rally as Bitcoin Plunge Spurs Demand for Havens - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "The Fed Isn’t Coming to Save This Market, Amoroso Says - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "Major crypto political donors lend Trump Media $450 million to help repay debt",
+   "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」"
+  ],
+  "main": "Trump’s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "Dollar climbs on Fed rate hike expectations, safe-haven boost - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "出現材料裡沒有的數字（4.5、310）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
+     "主軸 230 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日），請改寫成月/日"
+    ],
+    [
+     "用了相對時間（前一交易日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 222 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（路透），來源會列在下方，直接寫事實"
+    ]
+   ]
+  },
+  "result": "川普稱 Warsh 來電要求降息市場預期Fed升息"
  }
 ]
