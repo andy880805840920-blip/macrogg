@@ -29,7 +29,7 @@ from pathlib import Path
 log = logging.getLogger(__name__)
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / "state" / "refunding_zh.json"
-MODEL = "claude-sonnet-4-5"
+MODEL = "claude-sonnet-5-5"   # 2026-12：Sonnet 4.5 已退役
 TRIES = 3
 
 SYSTEM = (

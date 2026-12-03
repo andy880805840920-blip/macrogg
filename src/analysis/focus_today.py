@@ -1154,7 +1154,7 @@ def _post_gemini_hardy(key: str, model: str, src_text: str,
 
 
 # 2026-10-25 v2：主軸（含週日週報）與 FOMC 筆記改用 Sonnet；主題補充、總述潤稿維持 Haiku。
-FOCUS_MODEL = "claude-sonnet-4-5"
+FOCUS_MODEL = "claude-sonnet-5-5"   # 2026-12：Sonnet 4.5 已退役
 # 2026-10-29：等待時間（連線 10 秒、讀取上限）。Sonnet 寫長文常要 45 秒以上，原本 45 秒一到就斷、
 # 再重送兩次同樣的長文（白等兩分多鐘）然後才換 Gemini。改成讀取最多等 120 秒、最多送 2 次；
 # Gemini 備援每顆 90 秒、每顆只試一次就換下一顆。

@@ -442,7 +442,7 @@ IMG_HINT = r"forecast|foreacst|survey|table|estimate|preview|consensus|\bcpi\b|\
 IMG_MIN = (500, 250)
 IMG_PER_ARTICLE, IMG_PER_RUN, IMG_PER_RELEASE = 2, 3, 10
 # 2026-10-25 v2：初讀改 Sonnet（讀表較準）；複讀換另一個模型＝Haiku
-VISION_MODEL = {"anthropic": "claude-sonnet-4-5", "anthropic2": "claude-haiku-4-5", "gemini": "gemini-2.5-flash"}
+VISION_MODEL = {"anthropic": "claude-sonnet-5-5", "anthropic2": "claude-haiku-4-5", "gemini": "gemini-2.5-flash"}
 VISION_PROMPT = """This image comes from a news article previewing the US %(release)s for %(month)s.
 If the image is NOT a table that lists individual institutions' forecasts, reply exactly {"table": false} and nothing else.
 Otherwise reply ONLY with JSON (no prose, no code fences):
@@ -537,7 +537,7 @@ def vision_ai(img: bytes, mime: str, prompt: str, second: bool = False, env=None
     """
     import base64
     import os
-    from .polish import _http, GEMINI_BASE
+    from .polish import _http, GEMINI_BASE, anthropic_payload, anthropic_text
     env = env or os.environ
     a_key = (env.get("ANTHROPIC_API_KEY") or "").strip()
     g_key = (env.get("GEMINI_API_KEY") or env.get("GOOGLE_API_KEY") or "").strip()
@@ -549,12 +549,11 @@ def vision_ai(img: bytes, mime: str, prompt: str, second: bool = False, env=None
     def anth(model):
         r = _http("POST", "https://api.anthropic.com/v1/messages", label=f"Anthropic {model}（讀圖）",
                   headers={"x-api-key": a_key, "anthropic-version": "2023-06-01", "content-type": "application/json"},
-                  json={"model": model, "max_tokens": 2500, "temperature": 0,
-                        "messages": [{"role": "user", "content": [
-                            {"type": "image", "source": {"type": "base64", "media_type": mime, "data": data}},
-                            {"type": "text", "text": prompt}]}]})
+                  json=anthropic_payload(model, [{"role": "user", "content": [
+                      {"type": "image", "source": {"type": "base64", "media_type": mime, "data": data}},
+                      {"type": "text", "text": prompt}]}], 2500, temperature=0))
         r.raise_for_status()
-        return r.json()["content"][0]["text"]
+        return anthropic_text(r.json())
 
     def gem(model):
         body = {"temperature": 0, "maxOutputTokens": 3000}

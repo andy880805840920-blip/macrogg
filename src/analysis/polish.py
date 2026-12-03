@@ -599,6 +599,41 @@ def maybe_polish(assembled: dict, cache_path, offline: bool = False,
             "model": model}
 
 
+# 2026-12：Claude Sonnet 4.5 已退役（11/30），改用 Sonnet 5.5。新一代模型（4.7 以後、5.x）三件事跟舊的不同：
+#   ① 不收 temperature／top_p／top_k（送了回 400）
+#   ② 預設會先「想」（thinking），想的 token 算在 max_tokens 裡；
+#      送 thinking: between_tools 是官方說的最低設定（不先想、直接寫；"disabled" 會 400）
+#   ③ content 第一塊可能是 thinking，不能直接拿 content[0]["text"]
+# Haiku 4.5 照舊（仍收 temperature、不會先想）。
+_GEN = re.compile(r"claude-[a-z]+-(\d+)-(\d+)")
+
+
+def anthropic_new_gen(model: str) -> bool:
+    m = _GEN.search((model or "").lower())
+    if not m:
+        return False
+    major, minor = int(m.group(1)), int(m.group(2))
+    return major >= 5 or (major == 4 and minor >= 7)
+
+
+def anthropic_payload(model: str, messages: list, max_tokens: int,
+                      system: str | None = None, temperature: float | None = None) -> dict:
+    body = {"model": model, "max_tokens": max_tokens, "messages": messages}
+    if system:
+        body["system"] = system
+    if anthropic_new_gen(model):
+        body["thinking"] = {"type": "between_tools"}
+    elif temperature is not None:
+        body["temperature"] = temperature
+    return body
+
+
+def anthropic_text(data: dict) -> str:
+    """把回應裡所有 text 區塊接起來（跳過 thinking 等其他區塊）。"""
+    return "".join(b.get("text", "") for b in (data or {}).get("content") or []
+                   if isinstance(b, dict) and b.get("type", "text") == "text")
+
+
 def _post_anthropic(key: str, model: str, source_text: str,
                     system: str | None = None,
                     temperature: float | None = None,
@@ -608,18 +643,12 @@ def _post_anthropic(key: str, model: str, source_text: str,
                           "x-api-key": key,
                           "anthropic-version": "2023-06-01",
                           "content-type": "application/json",
-                      }, json={
-                          "model": model,
-                          "max_tokens": MAX_OUT,
-                          "temperature": (DEFAULT_TEMPERATURE
-                                          if temperature is None
-                                          else temperature),
-                          "system": system or _system(source_text),
-                          "messages": [{"role": "user",
-                                        "content": source_text}],
-                      })
+                      }, json=anthropic_payload(
+                          model, [{"role": "user", "content": source_text}], MAX_OUT,
+                          system=system or _system(source_text),
+                          temperature=DEFAULT_TEMPERATURE if temperature is None else temperature))
     r.raise_for_status()
-    return r.json()["content"][0]["text"]
+    return anthropic_text(r.json())
 
 
 def _retry_after(resp) -> float:
