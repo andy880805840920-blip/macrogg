@@ -1,18 +1,18 @@
 {
  "hash": "",
- "text": "川普12/3表示，Warsh 在Fed會議前幾天來電，稱從未見過這樣的經濟，並引用就業數字與製造業工廠快速增設；川普說對方可能會提到得升息，但他認為現在應該降息，並稱美國應「支付全球最低利率」。Warsh 曾在7月參議院聽證會表示，接到總統來電並不感到不安；Fed不評論，Warsh 也拒絕討論與川普的對話。Fed在9月升息一碼，市場普遍預期12/9會議再升一碼。¶黃仁勳12/3（美國時間）出席參議院銀行委員會聽證，議員華倫指控川普仍持有價值數千萬美元的輝達股票，商務部長盧特尼克家族也持股，稱此為重大國安與貪腐醜聞。黃仁勳表示兩人從未與他談過持股，他也不知道復職當天股價大漲讓官員受惠。川普持股約1,100萬至5,500萬美元，白宮稱其投資組合由第三方獨立管理。\n大型銀行預期2027年美國公債將反彈，因聯準會預計完成升息周期，銀行將受惠於更穩定的利率環境。\n美國公債殖利率上升，科技股同步走高，表明投資人避險需求減弱，風險資產吸引力增加。",
+ "text": "美國11月非農就業報告於12/4（美東）公布，新增就業為-0.6萬人，出現意外萎縮，失業率為4.0%。報導形容這份數據「糟得令人震驚」，在聯準會正處於升息循環之際，緩解了市場對繼續升息的擔憂，股市對此表示歡迎。聯準會將於12/9召開會議，這份就業數據成為決策前的重要參考。¶川普在12/4（美國時間）表示，Warsh 在聯準會下次會議前幾天來電，稱「從沒見過這樣的經濟」，並舉就業數字與製造業工廠快速增設為例。川普說，Warsh 可能會主張須升息，但他認為現在應該降息。Warsh 在任內已於9月升息一碼，市場普遍預期12/9會議再升一碼。Warsh 拒絕談與川普的對話，聯準會也不予置評。\n美國就業報告疲弱，市場對聯準會升息預期下降，美國公債價格上漲，10年期公債殖利率從11月底的4.4%下滑至4.2%。",
  "links": [
+  {
+   "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/c8ac343d-12e7-3e80-8c6c-7ada59b36e5d/shockingly-bad-jobs-report.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "at": "2026-12-04T13:50:56+00:00"
+  },
   {
    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
    "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
    "source": "CNBC",
-   "at": "2026-12-03T22:50:01+00:00"
-  },
-  {
-   "title": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
-   "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%8C%81%E6%9C%89%E6%95%B8%E5%8D%83%E8%90%AC%E7%BE%8E%E5%85%83%E8%BC%9D%E9%81%94%E8%82%A1%E7%A5%A8-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E7%A8%B1-%E6%88%91%E4%B8%8D%E7%9F%A5%E6%83%85-221655600.html",
-   "source": "Yahoo奇摩股市",
-   "at": "2026-12-03T22:16:55+00:00"
+   "at": "2026-12-04T13:25:44+00:00"
   }
  ],
  "fedwatch": {
@@ -273,153 +273,161 @@
   }
  },
  "text_source": "model-content",
- "at": "2026-12-03T23:10:26.951954+00:00",
+ "at": "2026-12-04T14:12:31.331755+00:00",
  "layout": "main",
  "topics": {
-  "hash": "383ec619cb769d2b",
+  "hash": "0b8718c117359067",
   "items": [
    {
-    "id": "funding",
-    "label": "資金市場",
-    "text": "美國貨幣市場基金資產達到歷史新高的8.076兆美元，反映投資人在升息環境下對短期流動性資產的需求增加",
+    "id": "fed",
+    "label": "聯準會",
+    "text": "經濟學家預期聯準會12月與明年3月各升息1碼，通膨居高不下成主要驅動力，近80%受訪者認為通膨風險偏向上行；聯準會理事沃勒主張升息時應傳達後續還會升息的訊號，否則應考慮一次升2碼，但調查中無經濟學家預測12月升2碼",
     "links": [
      {
-      "title": "美國投資公司協會（ICI）數據顯示，貨幣市場基金資產達到創紀錄的8.076萬億美元。",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUJiR0ItclV2cFp3LVdFRk9tdks2WnBCS1R2aHNSLVppV1RhOThGYjRHSTBuT1QyVGRQXzRpOV9zTFFjYTdkeFNTajFHaHBaMWJHQlVrVnBMTmFCeDJNVjNrUVB5R0NOallhQVQ2YTRyZ3NkcU9rcDhpOXRReXRtb2hmenFGUGFVbEhPb05rYlBGZDBndnNfcHNBelZkLUxCU0RCVUlUZ2FETmc?oc=5",
-      "source": "富途牛牛",
-      "at": "2026-12-03T20:14:39+00:00"
+      "title": "美股震盪也難擋升息！經濟學家估Fed12月與明年3月再出手",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E9%9C%87%E7%9B%AA%E4%B9%9F%E9%9B%A3%E6%93%8B%E5%8D%87%E6%81%AF-%E7%B6%93%E6%BF%9F%E5%AD%B8%E5%AE%B6%E4%BC%B0fed12%E6%9C%88%E8%88%87%E6%98%8E%E5%B9%B43%E6%9C%88%E5%86%8D%E5%87%BA%E6%89%8B-121651869.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-04T12:16:51+00:00"
+     }
+    ]
+   },
+   {
+    "id": "long",
+    "label": "長天期美債",
+    "text": "10年期美債殖利率下滑，市場對聯準會升息預期降溫。11月就業數據意外萎縮，投資人轉向長天期公債避險，推升債券價格",
+    "links": [
+     {
+      "title": "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFJeG9CUExrZlRONjAwNlo1WXN0eTl0T3R3LXEwZUJoekdDVU04WG41RlU1ckFRNDNjOUtLUmVmUEhobmd2Njg1NHBiZ0l4V3BOR0kxRDYxNGZ5WEVmWDhiWFByM1Ywbjc2dm1UNS1HVGEwSE11bDZ3QkN1NzluQmxNTWt0M2Y5dzYzS1M0UC01cmIwenA1LUxlaWRQdV8zd0poLTl6VUUwVkhOWHRPV0NuUWc?oc=5",
+      "source": "Bloomberg",
+      "at": "2026-12-04T13:40:04+00:00"
+     },
+     {
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIRmJMdHdqRXBXUGxqQ0ZOa2d2NC1FSFJzVXRjTzdvTmlYOFhZM1hXaGFYd3d4QXdRakFYNGJaeUxuREhNZmJYVWlTV1gyUUdhQWNpaW0zd3pJbkp3TkFWN1NwaDhDVWZkSEVzWjA2VdIBdEFVX3lxTE16ME1ocHNacXZWSU5KM2RNQWFZTGI3NWRBR2VfdDVUY2tZWWk2Z3hKSnZPVEc0ckhkODhnWXN6MG5CdzlnRE16QVN5MURDdUJNU1JVWndPcW1aQ3IzdjZrUG1wUUNYVWx1alZJYUhmN0tGblJT?oc=5",
+      "source": "CNBC",
+      "at": "2026-12-04T09:51:03+00:00"
      }
     ]
    },
    {
     "id": "oil",
     "label": "油價",
-    "text": "美國原油庫存增加330萬桶至4.222億桶，產量連六周創高達1,408.8萬桶/日，供應過剩預期壓低油價，布蘭特與WTI雙雙下跌逾2%",
+    "text": "油價延續跌勢，美國庫存增加抵銷中東地緣風險緩解的提振。美國暫緩制裁伊朗60天，中東衝突降溫，但供給壓力仍壓低油價",
     "links": [
      {
-      "title": "〈能源盤後〉美原油庫存激增、產量連六周創高！中東戰火難敵供應過剩憂慮 油價挫逾2%",
-      "link": "https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E7%BE%8E%E5%8E%9F%E6%B2%B9%E5%BA%AB%E5%AD%98%E6%BF%80%E5%A2%9E-%E7%94%A2%E9%87%8F%E9%80%A3%E5%85%AD%E5%91%A8%E5%89%B5%E9%AB%98-%E4%B8%AD%E6%9D%B1%E6%88%B0%E7%81%AB%E9%9B%A3%E6%95%B5%E4%BE%9B%E6%87%89%E9%81%8E%E5%89%A9%E6%86%82%E6%85%AE-%E6%B2%B9%E5%83%B9%E6%8C%AB%E9%80%BE2-214004599.html",
-      "source": "Yahoo奇摩股市",
-      "at": "2026-12-03T21:40:04+00:00"
+      "title": "Oil extends decline as rising US inventories offset Middle East disruptions",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-04T13:44:25+00:00"
+     },
+     {
+      "title": "討論牆 | 美暫緩制裁伊朗60天 中東衝突降溫油價應聲下跌",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wdjUtWHhVZzlwMEdwVDJzMjkyYk9IejN0dEFRZFdiaG83LVBfejRFNzRsenU4QjVHQ294MnVnME5WMXJWSWxVOXA1b2hqeE16RnJneW8wZE8tampGaS1rQVBoZXc?oc=5",
+      "source": "LINE TODAY",
+      "at": "2026-12-03T08:12:20+00:00"
      }
     ]
    },
    {
     "id": "equity",
     "label": "美股",
-    "text": "美股週四漲跌互見，輝達因國會聽證面臨壓力而小跌，但資安股因聯邦政府發布加密漏洞警告而大漲，帕洛阿爾托網路與思科分別上漲14.21%與7.51%",
+    "text": "美股高開低走，道瓊指數上漲但科技股重挫。OpenAI相關報導引發AI獲利疑慮，衝擊輝達等科技大廠股價，那斯達克指數下跌",
     "links": [
      {
-      "title": "Stock Market Today, Dec. 3: Cybersecurity Stocks Soar as Nvidia Faces Congress and the Dow Slips",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/?.tsrc=rss",
+      "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
       "source": "Yahoo Finance",
-      "at": "2026-12-03T22:05:55+00:00"
+      "at": "2026-12-04T13:13:45+00:00"
      },
      {
-      "title": "美股收盤／輝達跌0.8%、費半逆勢漲3.9%資安三強飆逾13%，道瓊跌百點",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVLXpiem9peTBMVldQRjdyUElwVWxmRzJ3STNrRkRWdzRHRGVSN3ppSTJnc3U5YzB1NTA0WVRKSHUtUTBXdGQ4ZkpGY0VKQXc?oc=5",
-      "source": "鉅亨網",
-      "at": "2026-12-03T22:31:42+00:00"
+      "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "at": "2026-12-04T13:59:10+00:00"
      }
     ]
    },
    {
     "id": "semi",
     "label": "AI 與半導體",
-    "text": "中國雲端三巨頭訂購輝達RTX Pro 5500晶片逾1,000萬顆，但輝達計畫未來一至兩年僅生產600萬顆，供需缺口明顯；台廠麗臺因代理輝達AI產品線熱銷，第3季稅後純益3.78億元季增145%",
+    "text": "OpenAI營收成長放緩報導引發全球AI股拋售潮。輝達等晶片廠商股價受壓，市場對AI產業獲利前景的樂觀預期出現動搖",
     "links": [
      {
-      "title": "陸搶輝達晶片 訂單量逾千萬顆！麗臺、微星、技嘉吃補",
-      "link": "https://tw.news.yahoo.com/%E9%99%B8%E6%90%B6%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87-%E8%A8%82%E5%96%AE%E9%87%8F%E9%80%BE%E5%8D%83%E8%90%AC%E9%A1%86-%E9%BA%97%E8%87%BA-%E5%BE%AE%E6%98%9F-%E6%8A%80%E5%98%89%E5%90%83%E8%A3%9C-224502796.html",
-      "source": "Yahoo奇摩新聞",
-      "at": "2026-12-03T22:45:02+08:00"
+      "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMUxwTFc1UjdOb1B1VUM2c2lpT3BRSjFhRHo0RDNyLVFhbml1bnMwc01oNTVQdUhSeGNqUWlXbFdGbnJEZWtrMWNwak02ZUVybUY2UDJqN3Bya2dGN0NETE5mOXc4Rzc4MWIxaVliSzViWHVCQnZ2UmN6eEN2OUFzNUdsbWRwNEw1b1p5SWFyNDd1V3FfS0ZXLWRrZVkzZnZ6VXd5VFVCZDJnWlF4?oc=5",
+      "source": "Bloomberg",
+      "at": "2026-12-04T10:27:37+00:00"
+     },
+     {
+      "title": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "at": "2026-12-04T13:13:45+00:00"
      }
     ]
    },
    {
     "id": "twf",
     "label": "台指期",
-    "text": "台指期夜盤漲239點，費半指數大漲3.90%重返萬點，記憶體股全面走強，美光獲高盛調升至買進評等漲5.78%",
+    "text": "台股重挫1,079點至40,963點，失守4萬1大關。外資提款412.18億元，PCB族群遭外資調降目標價全面重挫，矽光子與低軌衛星成重災區",
     "links": [
      {
-      "title": "【盤前】比特幣慘跌費半飆漲3.9%！台指夜盤漲239點　台股今拚續攻",
-      "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E6%AF%94%E7%89%B9%E5%B9%A3%E6%85%98%E8%B7%8C%E8%B2%BB%E5%8D%8A%E9%A3%86%E6%BC%B23-9-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%BC%B2239%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%8B%9A%E7%BA%8C%E6%94%BB-222300537.html",
+      "title": "台股下周一新增3檔處置股！「這檔散熱」近6日飆漲33%入列　聯一光處置期間到15日",
+      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E5%91%A8-%E6%96%B0%E5%A2%9E3%E6%AA%94%E8%99%95%E7%BD%AE%E8%82%A1-%E9%80%99%E6%AA%94%E6%95%A3%E7%86%B1-%E8%BF%916%E6%97%A5%E9%A3%86%E6%BC%B233-%E5%85%A5%E5%88%97-131500467.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-12-03T22:23:00+08:00"
+      "at": "2026-12-04T13:15:00+08:00"
      },
      {
-      "title": "AI威脅加密技術比特幣暴跌12％！美股費半破萬點、台指期夜盤漲239點",
-      "link": "https://tw.stock.yahoo.com/news/ai%E5%A8%81%E8%84%85%E5%8A%A0%E5%AF%86%E6%8A%80%E8%A1%93%E6%AF%94%E7%89%B9%E5%B9%A3%E6%9A%B4%E8%B7%8C12-%E7%BE%8E%E8%82%A1%E8%B2%BB%E5%8D%8A%E7%A0%B4%E8%90%AC%E9%BB%9E-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E6%BC%B2239%E9%BB%9E-221359497.html",
+      "title": "台股重挫1079點！陳嘉偉宣告「無量反彈結束」 預警下週開啟大跌走勢",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB1079%E9%BB%9E-%E9%99%B3%E5%98%89%E5%81%89%E5%AE%A3%E5%91%8A-%E7%84%A1%E9%87%8F%E5%8F%8D%E5%BD%88%E7%B5%90%E6%9D%9F-%E9%A0%90%E8%AD%A6%E4%B8%8B%E9%80%B1%E9%96%8B%E5%95%9F%E5%A4%A7%E8%B7%8C%E8%B5%B0%E5%8B%A2-123500919.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-12-03T22:13:59+08:00"
-     }
-    ]
-   },
-   {
-    "id": "election",
-    "label": "期中選舉",
-    "text": "川普與眾議院民主黨領袖傑佛瑞斯在期中選舉後進行首次通話，雙方互動評價為「正面」",
-    "links": [
-     {
-      "title": "Trump and Jeffries have ‘positive’ first phone call after midterm elections",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZzllZWRSN295b2p4SkNBNXZralNuMERzWXpWYkVQb2NoV3ZJVEVaT0RZMV9xN2hncVZoSWw5eW52UUZJVEpsVzNWcG5TYkRVRl9qajVRM1A0Nzk1RWNUNndPRGVHbUVxdWRINmdITWdfYmZ1Mi02LWhTakVzX19rZHNBek9QU0FaT252V1RISGpRQnJ1WFpqQTBJd1JHNlZ0eVNGSU14SHZnRUJnQ0pzWGREYjVpZw?oc=5",
-      "source": "Washington Examiner",
-      "at": "2026-12-03T22:57:14+00:00"
+      "at": "2026-12-04T12:35:00+08:00"
      }
     ]
    },
    {
     "id": "gold",
     "label": "黃金",
-    "text": "黃金期貨因加密貨幣拋售與量子加密風險擔憂而上漲近3%至每盎司3,785美元，投資人將資金從比特幣轉向黃金作為避險資產",
+    "text": "黃金價格承壓，美元走強抵銷避險需求。AI相關加密貨幣拋售引發避險買盤，但強勢美元仍限制金價上升空間",
     "links": [
      {
-      "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "source": "CNBC",
-      "at": "2026-12-03T20:04:53+00:00"
+      "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-04T13:19:01+00:00"
+     },
+     {
+      "title": "Gold Holds Gain as AI-Driven Crypto Rout Revives Haven demand",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlhtZnlXS19YdWdwMUVqMzl6RXB2RGVyQU5XN19CVzdwZDR6TWlPRGFoUHBEbTBhVDhNRk52cmFNbjlXeHZHQmNEMTJYZ3M3aUFSNU92dWlrSXo1ZFJoYTJhSmZUbWxEVzJ6VGZfNjlRTldJZzViSEVfNzJlUE4yOUwwQ05DUDJaNzVTd0I0cDF2emJjSVI5Q3F5MjNtYWxpbmRtbDkzRUhTY3Uwd1VWXzJR?oc=5",
+      "source": "Bloomberg",
+      "at": "2026-12-04T11:37:10+00:00"
      }
     ]
    },
    {
     "id": "fx",
     "label": "匯率",
-    "text": "新台幣兌美元升值4.5分至32.946元，受台股反彈與外資回流買超帶動",
+    "text": "新台幣盤中貶破33元至33.074元，終場收32.981元貶3.5分，央行外匯局長表示美元強勢主要反映升息預期，待升息後通膨穩住，美元強勢將見頂",
     "links": [
      {
-      "title": "國內匯市：台股彈升、外資回頭買超，新台幣兌美元週四升值4.5分，收32.946元",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbFpDTG5tQVpIUnRNRjJLZF9tSVF6QnJwR1JEOGpwbkRuUEFRNGNMRTJMUWtET3FGcXprSzlrV1lrX0RLMlMtSl9iaWxDMXFHZ3BBWWN0QWRqOTVpTGg2Nkx6S05NVkxGdVo3WWFIaTZnWkd5a2JocmJVQ2dQUjRXV0UyNnc4YUdx?oc=5",
-      "source": "富聯網",
-      "at": "2026-12-03T23:00:00+00:00"
-     },
-     {
-      "title": "股匯雙漲！無懼美元創高 新台幣翻升收32.946元",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qWHloVWcyMzdpMVNaV19Sdm1VNnZLaU9uUjZaYjU0ZklRcWdvTGxkNXJId1R6dUpXUlJ5NUF0LTBMcHRGV2JEWHdpS2NXMDNoOHc0SFBLYmdTREFNWF9n0gFkQVVfeXFMTy1qNndrOHhrbUpHMFQxYVNoLUdmUzdHMmd2aXNPUlBxdjAxdnEzZkVEX0g4M0ZEamZoN2YzRTR2NXBmcTRnTXVfbEVnakJiM1BuSk5sdGUtS2F6bVVabTRoWDA0Yg?oc=5",
-      "source": "自由財經",
-      "at": "2026-12-03T09:54:17+00:00"
+      "title": "新台幣盤中貶破33元！央行：強勢美元快見頂",
+      "link": "https://tw.news.yahoo.com/%E6%96%B0%E5%8F%B0%E5%B9%A3%E7%9B%A4%E4%B8%AD%E8%B2%B6%E7%A0%B433%E5%85%83-%E5%A4%AE%E8%A1%8C-%E5%BC%B7%E5%8B%A2%E7%BE%8E%E5%85%83%E5%BF%AB%E8%A6%8B%E9%A0%82-135148516.html",
+      "source": "Yahoo奇摩新聞",
+      "at": "2026-12-04T13:51:48+08:00"
      }
     ]
    }
   ],
-  "at": "2026-12-03T23:10:52.724285+00:00"
+  "at": "2026-12-04T14:13:00.526926+00:00"
  },
  "main_source_titles": [
-  "Trump says he received phone call from Warsh ahead of Fed meeting",
-  "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」"
+  "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage)",
+  "Trump says he received phone call from Warsh ahead of Fed meeting"
  ],
- "headline": "川普稱 Warsh 來電要求降息市場預期Fed升息",
- "rate_note": "川普公開施壓降息，但Fed仍被預期12/9升一碼，偏向推升短端利率，市場對此定價機率達99%；10年期12/3收盤5.08%，與前一交易日持平，市場未因施壓而轉向。",
+ "headline": "非農意外轉負，升息預期稍降溫",
+ "rate_note": "就業意外轉弱，偏向降低進一步升息的壓力、壓低短端利率；不過12/9會議升息一碼的定價仍高達99%，10年期12/4盤中-3bp至5.05%，市場只部分反映。",
  "recent_mains": [
-  {
-   "headline": "聯準會升息押注推動美債拋售並拖累日債走跌",
-   "titles": [
-    "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff",
-    "3 Reasons Why Bonds Look Better Than Stocks Over the Long Term",
-    "Inflation pressures see some call for 50 bps rate hike by Indian central bank",
-    "Euro zone inflation eases from three-year high"
-   ],
-   "at": "2026-12-02T04:17:16.888252+00:00"
-  },
   {
    "headline": "市場押注Fed 12/9升息一碼疑慮升溫",
    "titles": [
@@ -436,28 +444,36 @@
     "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」"
    ],
    "at": "2026-12-03T23:10:26.951954+00:00"
+  },
+  {
+   "headline": "非農意外轉負，升息預期稍降溫",
+   "titles": [
+    "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage)",
+    "Trump says he received phone call from Warsh ahead of Fed meeting"
+   ],
+   "at": "2026-12-04T14:12:31.331755+00:00"
   }
  ],
  "archive": {
   "2026-12-04": {
-   "headline": "川普稱 Warsh 來電要求降息市場預期Fed升息",
-   "text": "川普12/3表示，Warsh 在Fed會議前幾天來電，稱從未見過這樣的經濟，並引用就業數字與製造業工廠快速增設；川普說對方可能會提到得升息，但他認為現在應該降息，並稱美國應「支付全球最低利率」。Warsh 曾在7月參議院聽證會表示，接到總統來電並不感到不安；Fed不評論，Warsh 也拒絕討論與川普的對話。Fed在9月升息一碼，市場普遍預期12/9會議再升一碼。¶黃仁勳12/3（美國時間）出席參議院銀行委員會聽證，議員華倫指控川普仍持有價值數千萬美元的輝達股票，商務部長盧特尼克家族也持股，稱此為重大國安與貪腐醜聞。黃仁勳表示兩人從未與他談過持股，他也不知道復職當天股價大漲讓官員受惠。川普持股約1,100萬至5,500萬美元，白宮稱其投資組合由第三方獨立管理。\n大型銀行預期2027年美國公債將反彈，因聯準會預計完成升息周期，銀行將受惠於更穩定的利率環境。\n美國公債殖利率上升，科技股同步走高，表明投資人避險需求減弱，風險資產吸引力增加。",
-   "rate_note": "川普公開施壓降息，但Fed仍被預期12/9升一碼，偏向推升短端利率，市場對此定價機率達99%；10年期12/3收盤5.08%，與前一交易日持平，市場未因施壓而轉向。",
+   "headline": "非農意外轉負，升息預期稍降溫",
+   "text": "美國11月非農就業報告於12/4（美東）公布，新增就業為-0.6萬人，出現意外萎縮，失業率為4.0%。報導形容這份數據「糟得令人震驚」，在聯準會正處於升息循環之際，緩解了市場對繼續升息的擔憂，股市對此表示歡迎。聯準會將於12/9召開會議，這份就業數據成為決策前的重要參考。¶川普在12/4（美國時間）表示，Warsh 在聯準會下次會議前幾天來電，稱「從沒見過這樣的經濟」，並舉就業數字與製造業工廠快速增設為例。川普說，Warsh 可能會主張須升息，但他認為現在應該降息。Warsh 在任內已於9月升息一碼，市場普遍預期12/9會議再升一碼。Warsh 拒絕談與川普的對話，聯準會也不予置評。\n美國就業報告疲弱，市場對聯準會升息預期下降，美國公債價格上漲，10年期公債殖利率從11月底的4.4%下滑至4.2%。",
+   "rate_note": "就業意外轉弱，偏向降低進一步升息的壓力、壓低短端利率；不過12/9會議升息一碼的定價仍高達99%，10年期12/4盤中-3bp至5.05%，市場只部分反映。",
    "links": [
+    {
+     "title": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage)",
+     "link": "https://finance.yahoo.com/m/c8ac343d-12e7-3e80-8c6c-7ada59b36e5d/shockingly-bad-jobs-report.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "at": "2026-12-04T13:50:56+00:00"
+    },
     {
      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
      "source": "CNBC",
-     "at": "2026-12-03T22:50:01+00:00"
-    },
-    {
-     "title": "川普持有數千萬美元輝達股票！黃仁勳聽證會稱「我不知情」",
-     "link": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E6%8C%81%E6%9C%89%E6%95%B8%E5%8D%83%E8%90%AC%E7%BE%8E%E5%85%83%E8%BC%9D%E9%81%94%E8%82%A1%E7%A5%A8-%E9%BB%83%E4%BB%81%E5%8B%B3%E8%81%BD%E8%AD%89%E6%9C%83%E7%A8%B1-%E6%88%91%E4%B8%8D%E7%9F%A5%E6%83%85-221655600.html",
-     "source": "Yahoo奇摩股市",
-     "at": "2026-12-03T22:16:55+00:00"
+     "at": "2026-12-04T13:25:44+00:00"
     }
    ],
-   "at": "2026-12-03T23:10:26.951954+00:00",
+   "at": "2026-12-04T14:12:31.331755+00:00",
    "weekly": false,
    "points": 2
   },

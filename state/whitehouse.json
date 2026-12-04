@@ -1257,9 +1257,95 @@
   "p:us_china_truce:6980cb7fec87": "2026-12-03",
   "p:us_china_truce:a4e255ec3330": "2026-12-03",
   "p:us_china_truce:ae656fab0377": "2026-12-03",
-  "p:us_china_truce:cba235d0602f": "2026-12-03"
+  "p:us_china_truce:cba235d0602f": "2026-12-03",
+  "ff270233fc1a": "2026-12-04",
+  "c1ebc56390a2": "2026-12-04",
+  "e4320f1721fb": "2026-12-04",
+  "31dcc6b30c73": "2026-12-04",
+  "490864259c5e": "2026-12-04",
+  "089dc9f4ab27": "2026-12-03",
+  "ebde6719d82d": "2026-12-03",
+  "c7e90043d533": "2026-12-04",
+  "c57f2d3253e3": "2026-12-04",
+  "10fd60ba6bb1": "2026-12-04",
+  "d191716564ef": "2026-12-04",
+  "9f34972fde1c": "2026-12-04",
+  "9b7ad24fd26d": "2026-12-04",
+  "f8d530dddd6d": "2026-12-04",
+  "637aced3e8d9": "2026-12-04",
+  "06d9912b9477": "2026-12-04",
+  "97c7bdc6e5f8": "2026-12-03",
+  "3a97f68dcfca": "2026-12-03",
+  "928635ee3a84": "2026-12-03",
+  "44dd1850da37": "2026-12-03",
+  "13c7549ac854": "2026-12-03",
+  "547defa5fe71": "2026-12-03",
+  "5d96831998d3": "2026-12-03",
+  "f3cda3ec6cdf": "2026-12-03",
+  "1ec6fa60a297": "2026-12-03",
+  "5e88d7a7b624": "2026-12-02",
+  "f300bbd871b4": "2026-12-02",
+  "6de373d6d1ed": "2026-12-02",
+  "4351a58176e9": "2026-12-01",
+  "29f2e2815419": "2026-11-30",
+  "p:fiscal_cr:a09c416d7406": "2026-12-04",
+  "p:fiscal_cr:dc98edbc7b61": "2026-12-04",
+  "p:fiscal_cr:d16228d043eb": "2026-12-04",
+  "p:fiscal_cr:3b3d7812362c": "2026-12-04",
+  "p:fiscal_cr:9038810d100f": "2026-12-04",
+  "p:fiscal_cr:3156b06c7eb1": "2026-12-03",
+  "p:fiscal_cr:108df0cfd256": "2026-12-03",
+  "p:fiscal_cr:5df89aeb8928": "2026-12-03",
+  "p:fiscal_cr:ba66df62554d": "2026-12-03",
+  "p:fiscal_cr:bbeb1280e060": "2026-12-03",
+  "p:fed_cook:37b9345365cb": "2026-12-04",
+  "p:h200_china:cc5b8c3b71d8": "2026-12-04",
+  "p:h200_china:66f1ab9499e7": "2026-12-03",
+  "p:h200_china:ee864cd327f0": "2026-12-02",
+  "p:h200_china:eecdf00c3187": "2026-12-04",
+  "p:h200_china:bbb94b6c593f": "2026-12-04",
+  "p:h200_china:d7ea2b2979f4": "2026-12-04",
+  "p:h200_china:313df3878f26": "2026-12-04",
+  "p:h200_china:5be282a597eb": "2026-12-04",
+  "p:h200_china:7d2d0267c196": "2026-12-04",
+  "p:h200_china:5798f6a7b4b1": "2026-12-04",
+  "p:chip_232:4030283d121d": "2026-11-30",
+  "p:us_china_truce:8e237146e03a": "2026-12-04",
+  "p:us_china_truce:56a918292907": "2026-12-04",
+  "p:us_china_truce:ae304d6294e3": "2026-12-04",
+  "p:us_china_truce:2c5c86bcb411": "2026-12-04",
+  "p:us_china_truce:97205e70996c": "2026-12-03",
+  "p:us_china_truce:3580e74ded4b": "2026-12-03",
+  "p:us_china_truce:770c184419dc": "2026-12-03",
+  "p:us_china_truce:0eb02a64c0f6": "2026-12-02",
+  "p:us_china_truce:7dec15604534": "2026-12-02",
+  "p:us_china_truce:982d8fbb82dd": "2026-12-01"
  },
  "items": [
+  {
+   "id": "ed80d0622eea",
+   "topic": "關稅",
+   "channel": "記者會",
+   "zh": "川普宣布對60個貿易夥伴祭出全面關稅。",
+   "date": "2026-12-04",
+   "links": [
+    {
+     "title": "Trump set to impose sweeping tariffs on 60 trade partners",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5"
+    },
+    {
+     "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks.",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5"
+    },
+    {
+     "title": "Five takeaways from Trump's new tariffs",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVdRWHdFWmhsVnBsWXd0RE5sdWtTTDlJN2lXSkxLTnhWVk5nR0RRSkN6cHVZV0pKZ2ozcWM3dUxCNVZUWDdENUpBOENveTROOUxudGpHNlk1Ny1jeTZSLTdINmdlWTJLVm9HWXZ2UU9RbGFaLV90UkFBZl9TLTByblUtMVQ0UTlO?oc=5"
+    }
+   ]
+  },
   {
    "id": "52d4d3d7734e",
    "topic": "能源",
@@ -1375,25 +1461,6 @@
    ]
   },
   {
-   "id": "65ca501744d7",
-   "topic": "關稅",
-   "channel": "其他",
-   "zh": "川普對14個貿易夥伴祭出新一輪關稅。",
-   "date": "2026-12-02",
-   "links": [
-    {
-     "title": "Trump Just Targeted 14 Trading Partners With New Tariffs. Getting Rid of Them May Be Harder Than Wall Street Thinks.",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUE4tZERnNHlEX2hzRjZ5dkxobHlxS2N2ZEpkNksxYXZzZDFDMEUwNmhzQVhrMGpHUkxDa3FJSnVrc0xGbWRNYTRNdGRfdEVPQ292QUgzRWIwYXlrMTRpWlVMSUpsNjV4QU5ERy0zLThhTVhsYkMyWkVsdnZWV0NOUnoydDh5TTJqNTdsSXB4ekxqcHZ0ZXZ4RnBJbw?oc=5"
-    },
-    {
-     "title": "Five takeaways from Trump's new tariffs",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVdRWHdFWmhsVnBsWXd0RE5sdWtTTDlJN2lXSkxLTnhWVk5nR0RRSkN6cHVZV0pKZ2ozcWM3dUxCNVZUWDdENUpBOENveTROOUxudGpHNlk1Ny1jeTZSLTdINmdlWTJLVm9HWXZ2UU9RbGFaLV90UkFBZl9TLTByblUtMVQ0UTlO?oc=5"
-    }
-   ]
-  },
-  {
    "id": "a8eabaf753bb",
    "topic": "財政",
    "channel": "其他",
@@ -1457,11 +1524,11 @@
   },
   "h200_china": {
    "date": "2026-12-04",
-   "note": "多則新聞顯示中國已取得H200晶片、Nvidia遊說反對管制、國會議員（Cotton等）施壓，表明國會限制法案審議已進入實質推進階段，可能加速通過。",
+   "note": "多則新聞報導Nvidia CEO聽證會涉及出口管制議題，顯示國會正在積極審議相關限制法案，可能加速「國會限制」階段的進展。",
    "links": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE1LQllLSk90SnJxYzQ1akQ2NDBEaExrX1daRHA1VmlLVlo5c29telgyd2NHVFdoOFg5RWZheEktMDlZMU56UDBYNjdKd0FGa0pUTDlMWlNVZFRwcERJVnBPamRubXBRNWRmemU2bkU1ZFpkUmlxd29YWkdlUdIBgAFBVV95cUxQdzBCbGlCRmRPa0hORVFXNWZ1OEJ2dFNaWHY3dXZfWEdZWEdpdUhXQ2Y4YjBLMzJ4LUpVcHFUMmQ3V2dUeWI4c00tVnVzWDdjUmdSekFmeVRUY2FCaXZTQ0hfaUhady0zZGR2dmpDZVlhUkxoTFQzQUxlSkZQWWVJXw?oc=5",
     "https://news.google.com/rss/articles/CBMizAFBVV95cUxONElxajVGUFNITVIyUWQ1OU1keDlGMjZEY0dGa09sNVJ2LUd6b2gySDh3UWpDZVFmYjlqbGxtSzhrR0FaWDcwd2lnZllfMzMtc244MDZXMm8zS3ZWQjVILXdoRXhNSWdkWlZteVAzUEFzTS1MUzh6b2JQYklydGx5MXpBaUZLUXdsQkZETnMwaUpHQTVXWEpqcnh2Njl4dVhNYjJRRmtwd0hMUTRRM3hSS0Z2aWJVekNsbDBtTEx0ZUcwajBKZDdyV2plWlo?oc=5",
-    "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX2Rvb1M0NXF4V295ZEpOOHZrYi0wejhSMUZ3MXB1NU1fQkpUdkJHNlBoa0xibzhCZlEtMm9XT052ZVcyTnpZWjNCbVRBZXdUVEJORlJNM0p1V25MdENGc3pfSnpwRzhndzZCNHkyWDVZNnh5MzdYVzBBQ1I5NmhPWHhZYURScHRYTGQ2VzRnaVBzY1ZEUWZ1UEN5WUhYcmdPZW10WFRNTHhoLUNpTWNMYVVhZW9QLUJpb1BPWlJDamFLbXRETm5XNXd3dkdJcmJnSFJFdlJPNA?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeDlDdHlrSDFvMzRNUnl0MDU0OGVkSVZyc0ItWVRKbHNtOHZjNEJFSS1YVWJxVlZ5c1otLW43WWkwZkJMajVyNk1adnJJZm8zS3JKZkxTRGtUMlYyS2czTlhQZmRHM0NfSi1mZmwzYUdMcUtYUmxTWnJXTUpJVV9kV2NQc0hXMFk4MFM3WnRUdGFDM0hIOTZCU2tGU29oR18tcVFjdGd3?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1491,5 +1558,5 @@
    ]
   }
  },
- "at": "2026-12-04 07:10（台北）"
+ "at": "2026-12-04 22:12（台北）"
 }

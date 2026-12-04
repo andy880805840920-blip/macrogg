@@ -1,8 +1,119 @@
 {
-  "at": "2026-12-04T07:08:30+08:00",
+  "at": "2026-12-04T22:10:59+08:00",
   "modules": {
     "labor": {
       "current": {
+        "vintage": "2026-11",
+        "released": "2026-12-04",
+        "month": "2026-11",
+        "score": 0.26418773055218203,
+        "tilt": "dovish",
+        "flags": [
+          "bad_decline",
+          "narrow_growth",
+          "duration_high",
+          "wage_understated"
+        ],
+        "flag_titles": {
+          "bad_decline": "失業率下降源於勞動力退出，而非就業增加",
+          "narrow_growth": "就業成長廣度不足",
+          "duration_high": "失業持續期間創近一年新高",
+          "wage_understated": "非管理職薪資增速高於總體"
+        },
+        "flag_leans": {
+          "bad_decline": "dovish",
+          "narrow_growth": "dovish",
+          "duration_high": "dovish",
+          "wage_understated": "hawkish"
+        },
+        "metrics": {
+          "nfp": {
+            "label": "非農就業月變動",
+            "en": "Nonfarm Payrolls, m/m",
+            "value": -0.6,
+            "unit": "萬人",
+            "threshold": 1,
+            "up_is": "hawkish"
+          },
+          "nfp_3m": {
+            "label": "非農三個月均",
+            "en": "Payrolls, 3-mo avg",
+            "value": 4.7,
+            "unit": "萬人",
+            "threshold": 1,
+            "up_is": "hawkish"
+          },
+          "u3": {
+            "label": "失業率",
+            "en": "Unemployment Rate (U-3)",
+            "value": 4.0,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.05,
+            "up_is": "dovish"
+          },
+          "lfpr": {
+            "label": "勞動參與率",
+            "en": "Labor Force Participation",
+            "value": 61.8,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.05,
+            "up_is": "dovish"
+          },
+          "ahe_yoy": {
+            "label": "平均時薪年增",
+            "en": "Avg Hourly Earnings, y/y",
+            "value": 2.972972972972987,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.05,
+            "up_is": "hawkish"
+          },
+          "priv_3m": {
+            "label": "私部門就業三個月均",
+            "en": "Private Payrolls, 3-mo avg",
+            "value": 5.6,
+            "unit": "萬人",
+            "threshold": 1,
+            "up_is": "hawkish"
+          },
+          "jl_share": {
+            "label": "失業者中失去工作者比重",
+            "en": "Job Losers, % of Unemployed",
+            "value": 45.1,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.3,
+            "up_is": "dovish"
+          }
+        },
+        "method": 2,
+        "metrics_prev": {
+          "nfp": {
+            "value": 14.4
+          },
+          "nfp_3m": {
+            "value": 11.1
+          },
+          "u3": {
+            "value": 4.1
+          },
+          "lfpr": {
+            "value": 61.9
+          },
+          "ahe_yoy": {
+            "value": 3.1750339213025836
+          },
+          "priv_3m": {
+            "value": 10.133333333333333
+          },
+          "jl_share": {
+            "value": 45.2
+          }
+        }
+      },
+      "previous": {
         "vintage": "2026-10",
         "released": "2026-11-08",
         "month": "2026-10",
@@ -104,114 +215,6 @@
           },
           "priv_3m": {
             "value": 8.266666666666667
-          },
-          "jl_share": {
-            "value": 45.4
-          }
-        }
-      },
-      "previous": {
-        "vintage": "2026-09",
-        "released": "2026-10-02",
-        "month": "2026-09",
-        "score": 0.2117304487210054,
-        "tilt": "balanced",
-        "flags": [
-          "supply_rise",
-          "cyclical_negative",
-          "wage_understated"
-        ],
-        "flag_titles": {
-          "supply_rise": "失業率上升源於勞動力擴張",
-          "cyclical_negative": "剔除非週期性部門後為負成長",
-          "wage_understated": "非管理職薪資增速高於總體"
-        },
-        "flag_leans": {
-          "supply_rise": "neutral",
-          "cyclical_negative": "dovish",
-          "wage_understated": "hawkish"
-        },
-        "metrics": {
-          "nfp": {
-            "label": "非農就業月變動",
-            "en": "Nonfarm Payrolls, m/m",
-            "value": 2.9,
-            "unit": "萬人",
-            "threshold": 1,
-            "up_is": "hawkish"
-          },
-          "nfp_3m": {
-            "label": "非農三個月均",
-            "en": "Payrolls, 3-mo avg",
-            "value": 5.066666666666666,
-            "unit": "萬人",
-            "threshold": 1,
-            "up_is": "hawkish"
-          },
-          "u3": {
-            "label": "失業率",
-            "en": "Unemployment Rate (U-3)",
-            "value": 4.2,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.05,
-            "up_is": "dovish"
-          },
-          "lfpr": {
-            "label": "勞動參與率",
-            "en": "Labor Force Participation",
-            "value": 61.8,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.05,
-            "up_is": "dovish"
-          },
-          "ahe_yoy": {
-            "label": "平均時薪年增",
-            "en": "Avg Hourly Earnings, y/y",
-            "value": 3.0245231607629375,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.05,
-            "up_is": "hawkish"
-          },
-          "priv_3m": {
-            "label": "私部門就業三個月均",
-            "en": "Private Payrolls, 3-mo avg",
-            "value": 5.433333333333334,
-            "unit": "萬人",
-            "threshold": 1,
-            "up_is": "hawkish"
-          },
-          "jl_share": {
-            "label": "失業者中失去工作者比重",
-            "en": "Job Losers, % of Unemployed",
-            "value": 45.2,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.3,
-            "up_is": "dovish"
-          }
-        },
-        "method": 2,
-        "metrics_prev": {
-          "nfp": {
-            "value": 13.3
-          },
-          "nfp_3m": {
-            "value": 5.133333333333334
-          },
-          "u3": {
-            "value": 4.1
-          },
-          "lfpr": {
-            "value": 61.6
-          },
-          "ahe_yoy": {
-            "value": 3.1130529765155623
-          },
-          "priv_3m": {
-            "value": 4.766666666666667
           },
           "jl_share": {
             "value": 45.4
@@ -715,7 +718,7 @@
         "metrics": {
           "dgs10": {
             "label": "10 年期殖利率",
-            "value": 5.07,
+            "value": 5.08,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -817,8 +820,8 @@
     },
     "scenario": {
       "current": {
-        "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
-        "released": "2026-11-25",
+        "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-10-28",
+        "released": "2026-12-04",
         "name": "傾向緊縮",
         "grid_name": "傾向緊縮",
         "regime": "inflation",
@@ -826,8 +829,8 @@
         "inflation": "高"
       },
       "previous": {
-        "vintage": "labor:2026-10|inflation:2026-10|2026-09|fomc:2026-10-28",
-        "released": "2026-11-10",
+        "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
+        "released": "2026-11-25",
         "name": "傾向緊縮",
         "grid_name": "傾向緊縮",
         "regime": "inflation",
@@ -960,6 +963,14 @@
     {
       "at": "2026-12-04T07:08:30+08:00",
       "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
+      "name": "傾向緊縮",
+      "regime": "inflation",
+      "labor": "中",
+      "inflation": "高"
+    },
+    {
+      "at": "2026-12-04T22:10:59+08:00",
+      "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-10-28",
       "name": "傾向緊縮",
       "regime": "inflation",
       "labor": "中",
