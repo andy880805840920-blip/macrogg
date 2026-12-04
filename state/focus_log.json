@@ -1,111 +1,5 @@
 [
  {
-  "at": "2026-11-19T23:46+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "claims",
-   "umich"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed's Barr worried regulatory changes may increase financial sector risks - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed’s Goolsbee Says All Options on FOMC Table Amid Hot Inflation - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed Tells Regional Staff to Expect Lower Pay Increases in 2027 - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Goolsbee says the Fed's job right now is to keep AI surge from overheating the economy - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "J.P. Morgan sees Fed rate hikes at next three meetings as inflation persists - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "US Treasury sanctions three people linked to Southeast Asia scam centers - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+1、時效+2、來源+3、熱度+4",
-    "titles": [
-     "AI surge could strain US capacity and overheat economy, Fed's Goolsbee says - Reuters"
-    ]
-   },
-   {
-    "score": 9.5,
-    "sources": 1,
-    "why": "主角+4、來源+1.5、熱度+4、舊文+0（有內文）",
-    "stale": "2026-11-17T00:42+00:00",
-    "titles": [
-     "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
-    ]
-   }
-  ],
-  "background": [
-   "Peterson: The Fed's chairman sees an AI revolution coming. Now he has to figure out what it means"
-  ],
-  "main": "Fed's Barr worried regulatory changes may increase financial sector risks - Reuters",
-  "main_why": "最高分",
-  "second": "US Treasury sanctions three people linked to Southeast Asia scam centers - Reuters",
-  "points": 2,
-  "thin": [
-   "",
-   "重點二"
-  ],
-  "retry": {
-   "重點一": [
-    [
-     "出現材料裡沒有的數字（18）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
-     "主軸 209 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ],
-    [
-     "主軸 209 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸只有 28 字，沒有把事情講完整（要 50–80 字）"
-    ]
-   ]
-  },
-  "result": "Warsh 召集 AI 專案小組會議，稱美國經濟處於轉折點"
- },
- {
   "at": "2026-11-20T00:05+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2906,5 +2800,112 @@
    "美元兌一籃子貨幣升值，本週累計漲幅達2.…：用了相對時間"
   ],
   "result": "非農意外轉負，升息預期稍降溫"
+ },
+ {
+  "at": "2026-12-04T23:10+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "employment"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+4",
+    "titles": [
+     "BOJ sees rising inflation risks, but no wage-price spiral, sources say - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 2,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+     "Stock Market Today, Dec. 4: Nvidia Stock Sinks 8% as SEC Filing Fears Spark a Semiconductor Sell-Off"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Treasuries Rise After Weak Jobs Report Pares Fed Rate-Hike Bets - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Fed rate hike seen next week, with two on tap in 2027 - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "US Bonds: Trending News, Latest Updates, Analysis - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Economists See Fed Hiking Twice More Over Coming Months - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com"
+    ]
+   }
+  ],
+  "prior_old": [
+   "Trump says he received phone call from Warsh ahead of Fed meeting"
+  ],
+  "background": [
+   "美國12月消費信心創10個月高！通膨預期降溫 六成人仍料利率上升",
+   "經部放行4件重大對外投資案 總額逾23億美元"
+  ],
+  "main": "BOJ sees rising inflation risks, but no wage-price spiral, sources say - Reuters",
+  "main_why": "最高分",
+  "second": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 166 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（下周、今日），請改寫成月/日"
+    ],
+    [
+     "數據公布日期錯誤（密大消費者信心寫成「12/4」，官方是 11/20；報導標頭的日期是報導發布日、不是數據公布日，請以「官方數據發布日」區塊為準）"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 182 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "supp_dropped": [
+   "聯準會下週預期升息，2027年還有兩次升…：用了相對時間"
+  ],
+  "result": "非農意外減少、通膨預期降溫，市場仍押注升息"
  }
 ]
