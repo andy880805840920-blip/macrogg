@@ -513,7 +513,14 @@
    },
    "clev_asof": "12/04",
    "banks": {},
-   "bad": []
+   "bad": [],
+   "cons": {
+    "core_mom": 0.2,
+    "core_yoy": 2.9,
+    "cpi_mom": -0.1,
+    "cpi_yoy": 3.7
+   },
+   "cons_at": "2026-12-07T07:15+08:00"
   },
   "pce|2026-11": {
    "key": "pce",
