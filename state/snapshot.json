@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-07T07:13:15+08:00",
+  "at": "2026-12-08T07:15:09+08:00",
   "modules": {
     "labor": {
       "current": {
@@ -338,7 +338,7 @@
             "value": 4.530599954563863
           },
           "exp5y5y": {
-            "value": 2.11
+            "value": 2.1
           }
         }
       },
@@ -704,6 +704,63 @@
     },
     "market": {
       "current": {
+        "vintage": "2026-W50",
+        "released": "2026-12-08",
+        "flags": [
+          "pressure_high"
+        ],
+        "flag_titles": {
+          "pressure_high": "期限溢酬偏高"
+        },
+        "flag_leans": {
+          "pressure_high": "hawkish"
+        },
+        "metrics": {
+          "dgs10": {
+            "label": "10 年期殖利率",
+            "value": 5.01,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.08,
+            "up_is": "hawkish"
+          },
+          "dgs30": {
+            "label": "30 年期殖利率",
+            "value": 5.37,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.08,
+            "up_is": "hawkish"
+          },
+          "tp": {
+            "label": "期限溢酬",
+            "value": 0.6295,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.08,
+            "up_is": "hawkish"
+          },
+          "ig": {
+            "label": "投資級利差",
+            "value": 0.94,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.05,
+            "up_is": ""
+          },
+          "exp5y5y": {
+            "label": "長期通膨預期",
+            "value": 2.13,
+            "unit": "%",
+            "delta_unit": " 個百分點",
+            "threshold": 0.03,
+            "up_is": "hawkish"
+          }
+        },
+        "method": 2,
+        "metrics_prev": {}
+      },
+      "previous": {
         "vintage": "2026-W49",
         "released": "2026-12-01",
         "flags": [
@@ -751,63 +808,6 @@
           "exp5y5y": {
             "label": "長期通膨預期",
             "value": 2.1,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.03,
-            "up_is": "hawkish"
-          }
-        },
-        "method": 2,
-        "metrics_prev": {}
-      },
-      "previous": {
-        "vintage": "2026-W48",
-        "released": "2026-11-24",
-        "flags": [
-          "pressure_high"
-        ],
-        "flag_titles": {
-          "pressure_high": "期限溢酬偏高"
-        },
-        "flag_leans": {
-          "pressure_high": "hawkish"
-        },
-        "metrics": {
-          "dgs10": {
-            "label": "10 年期殖利率",
-            "value": 4.94,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.08,
-            "up_is": "hawkish"
-          },
-          "dgs30": {
-            "label": "30 年期殖利率",
-            "value": 5.33,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.08,
-            "up_is": "hawkish"
-          },
-          "tp": {
-            "label": "期限溢酬",
-            "value": 0.611,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.08,
-            "up_is": "hawkish"
-          },
-          "ig": {
-            "label": "投資級利差",
-            "value": 0.99,
-            "unit": "%",
-            "delta_unit": " 個百分點",
-            "threshold": 0.05,
-            "up_is": ""
-          },
-          "exp5y5y": {
-            "label": "長期通膨預期",
-            "value": 2.14,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.03,
@@ -969,7 +969,7 @@
       "inflation": "高"
     },
     {
-      "at": "2026-12-07T07:13:15+08:00",
+      "at": "2026-12-08T07:15:09+08:00",
       "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-10-28",
       "name": "傾向緊縮",
       "regime": "inflation",
