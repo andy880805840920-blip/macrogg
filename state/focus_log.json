@@ -1,112 +1,5 @@
 [
  {
-  "at": "2026-11-21T01:42+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "umich"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "US Treasury sanctions Iranian 'trustees' collecting oil revenues - Reuters"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Treasuries Eye Longest Rally in Five Months on Haven Demand - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "US Treasury presses Singapore and Malaysia on Iran sanctions compliance - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com",
-     "The Crisis in AI: Trending News, Latest Updates, Analysis - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed’s Paulson Argues for Deliberate Rate Hikes to Tame Inflation - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed's Cook says central bank watching AI industry financing - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed's Cook says rate hikes needed to lower high inflation - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+4（有內文）",
-    "titles": [
-     "市場憂心AI泡沫引爆避險潮 資金湧入債市推升美元持穩"
-    ]
-   }
-  ],
-  "background": [
-   "市場憂心AI泡沫引爆避險潮 資金湧入債市推升美元持穩",
-   "The Weekly Spread: What Shaped US Treasury Yields And The Dollar This Week",
-   "Warsh wants Fed officials to talk less. Instead, they’re talking more"
-  ],
-  "main": "US Treasury sanctions Iranian 'trustees' collecting oil revenues - Reuters",
-  "main_why": "最高分",
-  "second": "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 210 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "【對利率】154 字，超過 90 字，請精簡",
-     "用了相對時間（今日），請改寫成月/日"
-    ],
-    [
-     "主軸 209 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "【對利率】103 字，超過 90 字，請精簡"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 205 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ],
-    [
-     "主軸 165 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "AI泡沫疑慮引爆避險潮資金湧入美債推升債券價格"
- },
- {
   "at": "2026-11-22T23:08+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2806,5 +2699,110 @@
    ]
   },
   "result": "Fed 12/9 預期升息一碼就業疲弱使後續升息存疑"
+ },
+ {
+  "at": "2026-12-09T01:29+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "auction_10y",
+   "fomc"
+  ],
+  "locks": [
+   "fomc"
+  ],
+  "clusters": [
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed Faces Trump’s Wrath With Another Interest Rate Hike on Tap - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+4",
+    "titles": [
+     "Top Warsh Adviser Takes Helm of Fed’s Anti-Redlining Overhaul - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+4",
+    "titles": [
+     "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters"
+    ]
+   },
+   {
+    "score": 11.5,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+1.5、熱度+4（有內文）",
+    "titles": [
+     "Fed survey: After a December hike, inflation worries point to another one by spring"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "川普關稅擋不住AI需求！美國對台貿易逆差253億美元創新高　超越中國、10月進口金額再破紀錄"
+    ]
+   }
+  ],
+  "background": [
+   "Fed survey: After a December hike, inflation worries point to another one by spring",
+   "Fed利率決策前夕，川普發文喊話理事會，美國應享有全球最低利率",
+   "美制裁再升級！美財長：伊朗已無法出口石油"
+  ],
+  "main": "Fed Seen Raising Rates, Signaling 2027 Hikes: Decision-Day Guide - Bloomberg.com",
+  "main_why": "鎖定事件 fomc",
+  "second": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 206 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（CNBC），來源會列在下方，直接寫事實",
+     "用了相對時間（今日、本週），請改寫成月/日"
+    ],
+    [
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 178 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "Fed 12/9 決議在即市場押注升息一碼"
  }
 ]
