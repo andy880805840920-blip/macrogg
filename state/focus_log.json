@@ -1,104 +1,5 @@
 [
  {
-  "at": "2026-11-22T23:08+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Bessent Warns Fed Risks Overtightening as US Markets Swoon - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+1、時效+2、來源+3、熱度+4",
-    "titles": [
-     "US seeks answers on Nvidia's sale of chips to China, Bessent says - Reuters"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3",
-    "titles": [
-     "Bond Market’s Go-To Trade for Fed Hikes Roiled by Stocks Retreat - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Apple Risks Losing the AI Agent War With an Outdated Playbook - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Trump’s AI Chip Crackdown Inflicts Collateral Damage Across Asia - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "OpenAI Chief Scientist Urges Industry Limits on AI Development - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Spy Chief Says US Probing Alleged Spy Tied to Former Nvidia CEO - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "PODCAST: COP31 collapse, 'El Chapo Isidro' arrest and South Korea's AI cheating scandal - Reuters",
-     "COP31 collapse, 'El Chapo Isidro' arrest and South Korea's AI cheating scandal - Reuters"
-    ]
-   }
-  ],
-  "background": [
-   "輝達換帥＋AI融資急凍　華爾街開始重新定價「Fed鷹派邏輯」"
-  ],
-  "main": "Bessent Warns Fed Risks Overtightening as US Markets Swoon - Bloomberg.com",
-  "main_why": "最高分",
-  "second": "US seeks answers on Nvidia's sale of chips to China, Bessent says - Reuters",
-  "points": 2,
-  "thin": [
-   "重點一",
-   ""
-  ],
-  "retry": {
-   "重點一": [
-    [
-     "主軸 186 字，太長了（約 80 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 266 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "貝森特警告聯準會過度緊縮風險，美國市場承壓"
- },
- {
   "at": "2026-11-23T12:09+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2804,5 +2705,107 @@
    ]
   },
   "result": "Fed 12/9 決議在即市場押注升息一碼"
+ },
+ {
+  "at": "2026-12-09T14:10+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "auction_10y",
+   "fomc"
+  ],
+  "locks": [
+   "fomc"
+  ],
+  "clusters": [
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Yen Weakens as Fed Decision Looms, Raising Intervention Risk - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Wall Street sees the Fed walking a tightrope on rates after hikes - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Trump aide emails Fed board members seeking rate cuts, CNBC reports - Reuters"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Inflation Replaces Fed Rate Move as Stock Traders’ Biggest Worry - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Fed poised to unveil rate hike, updated policymaker projections - Reuters"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Fed gets closer to critical debate over future of balance sheet - Reuters"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike? - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Indian shares steady ahead of Fed policy; IT gains lend support amid Asia selloff - Reuters"
+    ]
+   }
+  ],
+  "background": [
+   "Liesman: Fed's Warsh is set to defy Trump on rates…again",
+   "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+   "烏克蘭實戰攔截破萬架 空防新創攜手美商整合AI反無人機系統"
+  ],
+  "main": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk - Bloomberg.com",
+  "main_why": "鎖定事件 fomc",
+  "second": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 184 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（CNBC、彭博），來源會列在下方，直接寫事實",
+     "用了相對時間（上週、今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 234 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "Warsh 面臨升息決策與白宮降息壓力"
  }
 ]

@@ -4890,14 +4890,208 @@
   "1e9070f220bf": "2026-12-07",
   "4e8268ed2dea": "2026-12-07",
   "c557713afade": "2026-12-04",
-  "8c68f112c70d": "2026-12-03"
+  "8c68f112c70d": "2026-12-03",
+  "7e02c73456ed": "2026-12-08",
+  "bfa929de3660": "2026-12-08",
+  "f432937b54f1": "2026-12-09",
+  "9b737e80c14a": "2026-12-09",
+  "4aa94390b422": "2026-12-09",
+  "8c4cf7c322fd": "2026-12-09",
+  "751c62bcb8da": "2026-12-09",
+  "ee1f6bba3a95": "2026-12-08",
+  "5202348f595c": "2026-12-09",
+  "924d4d8add43": "2026-12-09",
+  "71de27d8c67b": "2026-12-09",
+  "8d6f99480451": "2026-12-09",
+  "77f21c59210b": "2026-12-09",
+  "c92def3d1242": "2026-12-09",
+  "38ce9d4de107": "2026-12-09",
+  "ffebed9ed27b": "2026-12-08",
+  "34deba014722": "2026-12-09",
+  "a73073e749b8": "2026-12-09",
+  "1d49de867325": "2026-12-09",
+  "002b4d745b73": "2026-12-09",
+  "43f526a62d33": "2026-12-08",
+  "513de6730804": "2026-12-08",
+  "a5d1e773e274": "2026-12-08",
+  "809d878c71cd": "2026-12-08",
+  "b49c916282b5": "2026-12-09",
+  "db00f722cf4c": "2026-12-08",
+  "94a9eace9df9": "2026-12-08",
+  "d64b7ee0a6d1": "2026-12-08",
+  "c054964e661b": "2026-12-08",
+  "ad1d2c5465c5": "2026-12-08",
+  "8ea07ba75bbc": "2026-12-08",
+  "5d620e737006": "2026-12-08",
+  "a861e99428c5": "2026-12-09",
+  "a2fc8a761360": "2026-12-09",
+  "43f43f315796": "2026-12-08",
+  "7fa5f9db4f5d": "2026-12-08",
+  "b455c0de8f64": "2026-12-07",
+  "3d5a258f35f5": "2026-12-07",
+  "222baa27a96a": "2026-12-09",
+  "b62c2c0e22c9": "2026-12-09",
+  "cc0fdc8ed473": "2026-12-09",
+  "669a7a92ce61": "2026-12-09",
+  "6c409c9b59bd": "2026-12-09",
+  "9da4e2a67156": "2026-12-09",
+  "9e975aec3da3": "2026-12-09",
+  "4156e7f41900": "2026-12-09",
+  "b8143d8ed8fe": "2026-12-08",
+  "80858e8dbbc5": "2026-12-08",
+  "e63727fcc4e8": "2026-12-07",
+  "f9eec652a80b": "2026-12-07",
+  "1fe86c0fe210": "2026-12-07",
+  "2f2673d47275": "2026-12-09",
+  "628ed746f8dc": "2026-12-09",
+  "0833f0e8805e": "2026-12-09",
+  "2b49e98eaf6c": "2026-12-09",
+  "97d87802efc6": "2026-12-09",
+  "f2f9b1ca6784": "2026-12-09",
+  "6998701218da": "2026-12-09",
+  "179ef8e25e76": "2026-12-07",
+  "25b623241c37": "2026-12-06",
+  "be5290c787e2": "2026-12-04",
+  "baaa9e49de48": "2026-12-04",
+  "f60cf44eef30": "2026-12-04",
+  "d07fc8c9d024": "2026-12-02",
+  "4bd70d265e7d": "2026-12-09",
+  "606c00292f4e": "2026-12-09",
+  "a14874699742": "2026-12-09",
+  "0d61b9e16ec1": "2026-12-08",
+  "70bfa085d71a": "2026-12-08",
+  "393670ff31d5": "2026-12-04",
+  "d644f7335af9": "2026-12-04",
+  "0c6a780b4984": "2026-12-09",
+  "c72900f270e9": "2026-12-09",
+  "2ef23309cbca": "2026-12-08",
+  "8f53905769ef": "2026-12-08",
+  "7377fbd2474b": "2026-12-08",
+  "16191b70cbc7": "2026-12-07",
+  "32347ef36189": "2026-12-07",
+  "b835ed53a93d": "2026-12-06",
+  "519c3ffb6c76": "2026-12-06",
+  "8dfeeaed5f19": "2026-12-08",
+  "9546bcb81c05": "2026-12-09",
+  "9a469a6b67a3": "2026-12-09",
+  "b5c14cc5c09b": "2026-12-08",
+  "ee3fc0b225ab": "2026-12-07",
+  "4af47dd045ea": "2026-12-07",
+  "4bd0ef38422d": "2026-12-07",
+  "51abef8cd846": "2026-12-06",
+  "0c64fd5ffd32": "2026-12-09",
+  "31695a7bc107": "2026-12-09",
+  "3b3d34875a0b": "2026-12-09",
+  "38f22b3b32f4": "2026-12-08",
+  "ac0bfc3b2bd7": "2026-12-08",
+  "a06e3f8b2f65": "2026-12-08",
+  "6e491d8a952f": "2026-12-07",
+  "18244e61ec09": "2026-12-07",
+  "ca36abafe850": "2026-12-07",
+  "35e1f6103a22": "2026-12-07",
+  "d5435c108914": "2026-12-09",
+  "4aed628345e6": "2026-12-09",
+  "020dffafc0ad": "2026-12-09",
+  "3b58f41bd5cf": "2026-12-09",
+  "b4a9e5b7f1db": "2026-12-08",
+  "0136cfbdac0d": "2026-12-08",
+  "5b90950abae4": "2026-12-08",
+  "d28c247b00d4": "2026-12-08",
+  "15969af91ba4": "2026-12-08",
+  "6bdbb2f1772d": "2026-12-08",
+  "be037afabd03": "2026-12-08",
+  "76f1efac253a": "2026-12-08",
+  "f1b582ef81f5": "2026-12-07",
+  "792393a09a14": "2026-12-07",
+  "09a0d57c0589": "2026-12-09",
+  "b8053e6cdb44": "2026-12-09",
+  "52c168a452cf": "2026-12-01",
+  "dad2021790d8": "2026-12-09",
+  "7ec4d1d8bc41": "2026-12-09",
+  "d9c25b0d5717": "2026-12-08",
+  "af0495875a86": "2026-12-08",
+  "a45900caf0e6": "2026-12-08",
+  "f9a341549e89": "2026-12-09",
+  "a5a420aa211d": "2026-12-09",
+  "d4df8039e046": "2026-12-09",
+  "94015b31914a": "2026-12-09",
+  "fc25fcbd695d": "2026-12-09",
+  "d2c55a702219": "2026-12-09",
+  "393b534e8f0a": "2026-12-09",
+  "05227cbfe3ba": "2026-12-09",
+  "51890f6d4ab8": "2026-12-07",
+  "601ac915f8a7": "2026-12-07",
+  "d48196e36beb": "2026-12-09",
+  "80a50dd3df21": "2026-12-09",
+  "9e33a0e371b5": "2026-12-09",
+  "df0973e840dc": "2026-12-09",
+  "9614a9cb49bc": "2026-12-03",
+  "068b49d3aad8": "2026-12-02"
  },
  "events": [
+  {
+   "id": "7e6e11c9e508",
+   "co": "Alphabet",
+   "type": "算力合約",
+   "zh": "Google與SpaceX簽署合作協議。",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "title": "Google strikes quantum computer deal with MIT",
+     "source": "Semafor",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNlhwTGdJZ2x2NXE4M3BwTmZXMmIwZW9OZkFaRkNhN25oaVM4aDUweVlzT0hHOHpmU2daV0VkZEtMSkZjd2MtMWFPa29hZ2YwTWZMUklBeUlGU0VNNTlwdXdSZlNPQWFWWFlCT1A5ZXhQaUFjeWU0aWFEMDd1NnZUSm1nS25SS291amE0cHo4ZXZqdw?oc=5"
+    },
+    {
+     "title": "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
+     "source": "TheStreet",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVVDSjVtRTBjdmlYazRPV2xNV1lBMkFzdmY3OWgwMVFNeDNpM2t3N1JVUXIwMlFSNFl2R1hLM2l2amdfZkg5YnFEOThRNzRyWUhLbFpLaU1EdVYzaE96bEhPd0xUakd6d1lHTk5Nd0MtT05LT0I4N2trUjRSVDBTZVVzTklmSnV2a1ZZUEpJQjRQMlZvZGtDWFNtTklHRF84SVRDWWRBYWE5eEE?oc=5"
+    },
+    {
+     "title": "Key facts: SPCX signs Google deal; weighs Tesla bid; plans $74B build",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX0stOEkybFJmYU8ta3J6VGxRU29SNUV0UEdNazBzSnROVVZFWEpNUnRhSk03Umh6aGdwX2pkVDFtY29aenJyZTZkUzhibFVseWZ0SGt1NFFSM0xuSTlPMTB5X1dwTGo0M256RnhmM3NCcXEyYURtYlZtSEd5VlNQT3hCU2RJX0sydHR5eDRZck45X1ZNb0x2NThaNWQ0VXlRS1g3RjkxclVBbFpBa1lpbF9OUHhvaXJlejVteHJ3dzh1SnFsdkE?oc=5"
+    }
+   ],
+   "n": 6,
+   "first": "2026-11-10"
+  },
+  {
+   "id": "594fadc0113d",
+   "co": "Oracle",
+   "type": "算力合約",
+   "zh": "Oracle 獲得170億美元合約增幅。",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "title": "Oracle’s $17 Billion Contract Bump Tees Up Scrutiny for Ellison",
+     "source": "Bloomberg Law News",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM0d2aTJPVEtjTi1kSFFVanlmQndDWUZOZUtQd1ZiQ3E4NjhTTmpObnFqX3RObXF2VHN3WC1YRjh3YnlfMWM4ZEdrV3JFQ3FnS3BtcGU3U1hYU2g5TjBERmhGczlIN29waG9FM183QjRhTlJtbGNpZ3BhY0RIYjRLQ05tMmt0QWQ4RHhzRjl6SGktOTFXMGJtZkdTOS1NWGN5cGVMRUNtQWJyc3JsLVZqWm4zUnk1UQ?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-09"
+  },
+  {
+   "id": "58b054cc5d3a",
+   "co": "CoreWeave",
+   "type": "融資／IPO",
+   "zh": "CoreWeave完成四輪融資，籌資，覆蓋至2027年資本需求。",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "title": "Morgan Stanley CoreWeave Research Report: Completes Four Financing Tranches to Cover Capital Needs Through 2027, Mainta…",
+     "source": "深潮TechFlow",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmxMbmp2MnRLNzJiMnVUQkN6VXBpSDRmUWsyUXlZbzNvU0tSd3BFQkxkYzdPckE2S0VXSEN6UV81am0zRmdpdHpXSm9HcVI1TV9zVFBWLUJ4TzhqQU1DM2x6Z19NeDJkQm5TY1ktZnZTbmJpMjdhSzBMQ18xZ1ZHTEQyWWxlT2FXeTI4TnZndGVjNl9ETXQzRVZhTzhHYVhnVEtzMThmaDRjYU9CYUU1V1pHLUM2NUg3aUhhUA?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-09"
+  },
   {
    "id": "92f51e6d82fe",
    "co": "Microsoft",
    "type": "算力合約",
-   "zh": "Microsoft與Nebius簽署174億美元合約，但Neocloud項目進度落後。",
+   "zh": "Microsoft 與Nebius簽署174億美元合約，但Neocloud項目進度落後。",
    "date": "2026-12-08",
    "links": [
     {
@@ -4929,7 +5123,7 @@
    "id": "7a447bcfcfc0",
    "co": "Oracle",
    "type": "資本支出",
-   "zh": "Oracle在新墨西哥州數據中心項目融資180億美元。",
+   "zh": "Oracle 在新墨西哥州數據中心項目融資180億美元。",
    "date": "2026-12-08",
    "links": [
     {
@@ -4985,8 +5179,34 @@
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQLTd6TWkzeWJYUTJLTVhUSWpzUG13bFV3Y0lsaDZNSXNlSjR0a3M1TTVUMTh1dnMtc1c4YV9vLTloekRCUXhIeHF3WVpGSUpZUHBWZTRuMVBYUllOWEhvdTN1RDVYZnR1YnNDVFlTblNHX2pXajRHYzA3RnpfdjhkT3J0SWNiZ1RBbVdNVEhlYmRXbFJ4NmlWOXRRcW9XenQ1?oc=5"
     }
    ],
-   "n": 2,
+   "n": 3,
    "first": "2026-12-07"
+  },
+  {
+   "id": "ba9a4836e351",
+   "co": "Meta",
+   "type": "資本支出",
+   "zh": "Meta在路易斯安那州投資500億美元建設數據中心。",
+   "date": "2026-12-08",
+   "links": [
+    {
+     "title": "Applied Digital proposes $1.49 billion of secured notes for Meta-leased Louisiana data center",
+     "source": "Blockspace Media",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96LWY4MkZtVkV4aG9NUWdyakdIaGduWjJtajJWSEtMcGwyMzNqYVNEVTF6SHQyei1YenZXb2poMmtrVXJ5S0otd1Rma2pWMEVZWmY1OU9reWNjRVNJeldlT1FxcnJ5Vlc4UFVXNXdZb0JWa3BTZmRpcDJqb3N3QQ?oc=5"
+    },
+    {
+     "title": "Data Center Developers Return To Junk Bond Market To Fund Projects For Meta, Anthropic",
+     "source": "Bisnow",
+     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcFVTeHg4LW9PM0pUcjFPSVRkTkViaS1BUjZ0YUhhSDdoanJyeWNjYkp5TVNNeUg2aVo2aWV0WlpkMjVGellZUVRNUks5OXRCYXFibF9wSldMeC1pcGNjc2pWaUEzbjVXdVBWRUdhbll5bmNXdUhieHFqLTQ4ekUwa2RRQ3daT25HajZjTG5oRWdYWVRuYllhTVYtUkZOSHkwb2xqai1XVWxTLUY0ZGZMVGNWdDlHOFliWkhSbHNyZkVGUE9Ibl9uMkYxM20yVzFPRjJQNFR1TFY3dFJZN0I1SEVPSWs?oc=5"
+    },
+    {
+     "title": "Meta’s $50 Billion Louisiana Data Center Transforms Northeast Region",
+     "source": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04MlBqSGRWRVNzUDZsanlxRHBnWHNNSHN6dC1zS2xEQ1dQTG1WNUJfNzVEVFZsZlo5VkJDdlpMS3NXdnZUYjRwdHlxZjZiSU9UNU82S19LcDlBQm8?oc=5"
+    }
+   ],
+   "n": 4,
+   "first": "2026-11-30"
   },
   {
    "id": "1c81e6351d10",
@@ -5135,6 +5355,22 @@
      "title": "Amazon Blue Origin Deal: 144 New Glenn Launches",
      "source": "shattered.io",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbWItMng1a015b3NIaUVFeWxVcE1ZUjMxUWdPdF9VMHRaNjgxSzIxQ3lhaEV2dVFzb3BNOWJPNzFhTHBobjBuOFBsNTdXS0hKb3k3bWlRYTlwOVotd0Ytc2Q3b1FPVVltMDJlSG1lUTV1UW5jOEVJMi1RMm9feTZHdFpnVXlyVW5OUVU2Y0Q4U3A?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-06"
+  },
+  {
+   "id": "89c64b241493",
+   "co": "SpaceX",
+   "type": "資本支出",
+   "zh": "SpaceX單季資本支出196億美元，用於AI擴張和基礎設施建置。",
+   "date": "2026-12-06",
+   "links": [
+    {
+     "title": "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNenNDQ0xiX2ZnazhjOUdlZnlJaXpRdktMcVM2aWN4N0p5X1FvbG5VUTRsVS1rOVl6blFLU1U0QVREbGxQRnlQTmpJYndpbGtveGZRRFRlUFdmU2EwcGZZRlJUbzBQVUgwMHJONFFLUm00eWtudEZKbFVNbGZuM01ubkg2REx0RTZhRkxGWTFLc1Bqenhr?oc=5"
     }
    ],
    "n": 1,
@@ -5735,32 +5971,6 @@
    "first": "2026-12-02"
   },
   {
-   "id": "7e6e11c9e508",
-   "co": "Alphabet",
-   "type": "算力合約",
-   "zh": "Google與SpaceX簽署合作協議。",
-   "date": "2026-12-02",
-   "links": [
-    {
-     "title": "Deutsche Bank doubles down on SpaceX as Google eyes more compute",
-     "source": "TheStreet",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVVDSjVtRTBjdmlYazRPV2xNV1lBMkFzdmY3OWgwMVFNeDNpM2t3N1JVUXIwMlFSNFl2R1hLM2l2amdfZkg5YnFEOThRNzRyWUhLbFpLaU1EdVYzaE96bEhPd0xUakd6d1lHTk5Nd0MtT05LT0I4N2trUjRSVDBTZVVzTklmSnV2a1ZZUEpJQjRQMlZvZGtDWFNtTklHRF84SVRDWWRBYWE5eEE?oc=5"
-    },
-    {
-     "title": "Key facts: SPCX signs Google deal; weighs Tesla bid; plans $74B build",
-     "source": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX0stOEkybFJmYU8ta3J6VGxRU29SNUV0UEdNazBzSnROVVZFWEpNUnRhSk03Umh6aGdwX2pkVDFtY29aenJyZTZkUzhibFVseWZ0SGt1NFFSM0xuSTlPMTB5X1dwTGo0M256RnhmM3NCcXEyYURtYlZtSEd5VlNQT3hCU2RJX0sydHR5eDRZck45X1ZNb0x2NThaNWQ0VXlRS1g3RjkxclVBbFpBa1lpbF9OUHhvaXJlejVteHJ3dzh1SnFsdkE?oc=5"
-    },
-    {
-     "title": "SpaceX earns billions renting AI compute to Anthropic and Google",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWTVIR005aXNlVGRJdlRDZnFJZEtDNU51UXBzWnNpQjhxNG9SNFJRbXRVZ0Y5NGZYX21HOTByVGs3SW9hRnpfLUh6dHFKR1FJN1RJcE1VWWFRYklfSXZoVnZ6ejZUSVM0b2lNQnRYOW5WUjNETTVBSTNOZjJESzhUaDRtYUY5MXNlSExiLWFHbnN3NmFKajQ3U2RYUlA?oc=5"
-    }
-   ],
-   "n": 5,
-   "first": "2026-11-10"
-  },
-  {
    "id": "5a2149ab026c",
    "co": "Tesla",
    "type": "財報",
@@ -5981,32 +6191,6 @@
    ],
    "n": 2,
    "first": "2026-11-24"
-  },
-  {
-   "id": "ba9a4836e351",
-   "co": "Meta",
-   "type": "資本支出",
-   "zh": "Meta在路易斯安那州投資500億美元建設數據中心。",
-   "date": "2026-12-01",
-   "links": [
-    {
-     "title": "Meta’s $50 Billion Louisiana Data Center Transforms Northeast Region",
-     "source": "www.tokenpost.com",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04MlBqSGRWRVNzUDZsanlxRHBnWHNNSHN6dC1zS2xEQ1dQTG1WNUJfNzVEVFZsZlo5VkJDdlpMS3NXdnZUYjRwdHlxZjZiSU9UNU82S19LcDlBQm8?oc=5"
-    },
-    {
-     "title": "Meta's $14B El Paso data center takes shape",
-     "source": "El Paso Times",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZkNnUVgxTmllVGxmT3JQVlJ6cXd3ZVpfUWhfSDRuOUhzWThSaTd6U1pYSGhWd3FYTzB6MzJfRHl0VjR3SXdFNXowRmJhUG1jVUVOWkljcnRPQ1pQcUwyd3MtYjFuWmI0UWVxc3dqbXQyWXQ1UnVEVXlETng3ejE2dU4yUmEza3pmaTM3ODc2Nk1UOE5lOGFaVHREdnQzRV9ueFpZcjFEbWlySlQ4bjlIeTdiWDNTazJsWkVNWWdEWDRhNWM?oc=5"
-    },
-    {
-     "title": "Meta's $14B El Paso Data Center Complex Advances",
-     "source": "Wisevoter",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUG9SLXVGZHptd3F3MGxzVU16S2dtMTAyTk5IVWtmVXQydmotZk9yWEk0RkJXX1N6bTJqN0RkdjdpTWR2cTRYXzBFSDBXZnlnbEhOc2w0QlhGOGlzRTU5dEpFb2tmVGd0dDFyS29JM051TEU5QVZOV0ZNU2V5MmhmbzhtX0tURF9QVF9zWW1xT2NwN0hyN0ZvX2pB?oc=5"
-    }
-   ],
-   "n": 3,
-   "first": "2026-11-30"
   },
   {
    "id": "cea2c7142080",
@@ -6604,24 +6788,24 @@
  ],
  "impact": {
   "Microsoft": {
-   "hash": "973b5987b668",
-   "text": "Microsoft近兩週密集簽署算力合約與資本支出計畫，涉及數百億美元投資。這些舉措偏向增加公司債供給——大規模資料中心建設需融資支撐；長端利率偏向上升壓力，因企業資本支出增加推升借貸需求。同時強化AI基礎設施領先地位，偏向提振股市與AI投資熱度。惟Neocloud進度落後為風險因素，若執行延誤則可能削弱預期收益。"
+   "hash": "d9f17e12a294",
+   "text": "Microsoft近兩週密集簽署算力合約與資本支出計畫，涉及數百億美元投資。這些舉措偏向增加公司債供給——大規模資料中心建設需融資支撐；同時強化AI投資熱度——多項長期電力協議與晶片採購凸顯算力需求持續。若融資需求集中於債市，偏向推升長端利率；但若市場認可這些投資提升未來獲利，股市偏向正面反應。"
   },
   "Alphabet": {
-   "hash": "64468b7aa30a",
-   "text": "Alphabet近期大舉投資數據中心與AI基礎設施，資本支出達514億美元，同時與Anthropic簽署1,210億美元交易。這些事件偏向增加公司債供給——若融資需求持續擴大，則長期融資壓力上升；同時偏向支撐AI投資熱度，但能源債券需求疲弱暗示市場對高資本密集型項目的融資成本敏感。長端利率若上升，則大規模基建融資成本將進一步抬升。"
+   "hash": "fbfedab7fca7",
+   "text": "Alphabet近期大舉投資數據中心與AI算力，資本支出達514億美元，並與Anthropic簽署1,210億美元交易。這些舉措偏向增加公司債供給——若融資需求持續擴大，則長端利率面臨上升壓力。同時，密集的算力合約與量子、自駕等前沿技術布局，偏向提振AI投資熱度。惟能源債券需求疲弱，反映市場對其融資成本的疑慮。"
   },
   "Meta": {
-   "hash": "e3c3febad550",
-   "text": "Meta近兩週密集簽署數百億美元算力合約與能源協議，反映AI基礎設施投資規模空前。此舉偏向增加公司債供給——Meta及相關供應商尋求大額融資以支應資本支出；長端利率若承受上升壓力；股市對Meta的AI戰略投入偏向正面預期，但需關注高槓桿融資風險；AI投資熱度明顯升溫，市場對算力需求的信心推升相關融資活動。"
+   "hash": "1d6dea4df473",
+   "text": "Meta近兩週大幅擴張AI算力投資，涉及數百億美元數據中心資本支出與長期算力採購合約。此舉偏向增加公司債供給——Meta及其供應商夥伴透過債務融資支撐龐大支出；同時推升長端利率，因企業融資需求增加；股市對AI投資熱度偏向正面，反映市場看好Meta算力布局。若融資成本持續上升，則可能制約後續擴張步伐。"
   },
   "Oracle": {
-   "hash": "9bb783e984cc",
-   "text": "Oracle大規模數據中心融資偏向增加公司債供給。180億美元融資需求若透過債券市場籌措，將增加企業債發行量，對長端利率形成上升壓力。同時，數據中心投資規模龐大反映AI基礎設施需求旺盛，偏向提升市場對AI投資熱度的預期，可能對科技股估值形成支撐。"
+   "hash": "6cf456b81817",
+   "text": "Oracle 近期獲得170億美元算力合約增幅並融資180億美元數據中心項目，顯示其AI基礎設施投資規模擴大。這偏向於增加公司債供給壓力，因企業需透過債券融資支撐龐大資本支出；同時長端利率面臨上升壓力，反映市場對大型科技公司融資需求增加的預期；股市與AI投資熱度則偏向受提振，因合約增幅與擴張計畫強化市場對Oracle AI業務前景的信心。"
   },
   "CoreWeave": {
-   "hash": "5ecd6f49eeb1",
-   "text": "CoreWeave近期大規模融資與發債偏向推升公司債供給與長端利率。390億美元資本支出計畫與多筆GPU貸款融資反映AI基礎設施投資需求旺盛，若持續大規模舉債融資，偏向增加債券市場供給壓力、推高長期利率。同時，Jane Street等機構投資者持續注入股權資本，偏向支撐AI投資熱度，但債務規模擴張若超預期，則可能對長端利率造成上行壓力。"
+   "hash": "e28046182ca7",
+   "text": "CoreWeave密集融資與發債偏向增加公司債供給。短期內大規模籌資（股權融資30億美元、貸款銷售45億美元）與390億美元資本支出計畫，反映AI基礎設施投資熱度高企，但融資多元化（股權、銀行貸款、債券）暗示信貸環境收緊下融資成本上升，若長期資本支出需求持續，則偏向推升長端利率；AI算力需求旺盛支撐科技股，但大規模資本密集投資可能分散市場流動性。"
   },
   "Anthropic": {
    "hash": "3bda2e8db195",
@@ -6633,23 +6817,23 @@
   },
   "Amazon": {
    "hash": "c4a05ed1637e",
-   "text": "Amazon近兩週密集宣布數據中心、火箭發射等鉅額資本支出與融資舉措，偏向增加公司債供給。若長端利率上升，則Amazon融資成本上升，可能抑制部分支出；反之則降低融資壓力。此舉反映AI基礎設施投資熱度高漲，偏向推升AI投資熱度，但龐大資本支出需求也偏向對股市短期獲利預期形成壓力。"
+   "text": "Amazon 近兩週密集宣布數據中心、火箭發射等鉅額資本支出與融資舉措，偏向增加公司債供給。若長端利率上升，則 Amazon 融資成本上升，可能抑制部分支出；反之則降低融資壓力。此舉反映AI基礎設施投資熱度高漲，偏向推升AI投資熱度，但龐大資本支出需求也偏向對股市短期獲利預期形成壓力。"
   },
   "Nvidia": {
    "hash": "a831d8b351bd",
    "text": "Nvidia 近期多項大型算力合約落實，包括與阿里巴巴 130 億美元交易、以色列 20 萬顆晶片供應及軌道數據中心合作，反映全球 AI 基礎設施需求強勁。這些長期合約偏向支撐公司現金流與營收預期，若訂單持續確認，則有利於降低公司債融資需求；同時全球算力擴張趨勢強化，偏向提升 AI 投資熱度。"
   },
   "SpaceX": {
-   "hash": "4192c086f20a",
-   "text": "SpaceX連續宣布大型算力合約與完成巨額IPO，偏向提升AI投資熱度。太空數據中心與 Nvidia 合作象徵AI基礎設施擴張新領域，吸引科技投資者關注。然而首份財報顯示仍未獲利，若營收成長無法轉化為盈利，則可能增加公司債供給壓力；同時大規模融資完成，偏向緩解近期融資需求，對長端利率影響有限。"
+   "hash": "6afee5996ba8",
+   "text": "SpaceX近期大規模融資與AI算力布局，偏向提升公司債供給與長端利率。857億美元IPO與196億美元單季資本支出反映高融資需求，若後續持續擴張數據中心與太空基礎設施，將增加企業債券發行壓力。同時，與Nvidia合作與聯邦批准太空數據中心，強化AI投資熱度，但未獲利狀況下的高槓桿擴張，偏向推升風險溢價與長端利率。"
   },
   "Intel": {
    "hash": "385109df58a8",
    "text": "Intel 近期算力合約與資料中心銷售強勁，偏向支撐公司現金流與資本結構。Terafab 代工合約、Google TPU 採用、雲端客戶擴單等事件，反映AI晶片需求旺盛，若客戶預付款增加則可減輕融資壓力，偏向降低公司債供給需求。資料中心銷售季增78%顯示營收動能，可能支撐長端利率預期，同時強化AI投資熱度。"
   },
   "TSMC": {
-   "hash": "1204ad2d4c60",
-   "text": "TSMC近期大幅擴增全球資本支出，涵蓋美國、日本、德州等地新廠投資，偏向增加企業債供給需求。龐大資本密集支出若持續推升長期融資需求，則長端利率面臨上升壓力。同時，TSMC作為AI晶片供應鏈核心，擴廠投資偏向強化AI產能，可能提振市場對AI產業前景預期，支撐科技股與AI投資熱度。"
+   "hash": "71edfd7f86ec",
+   "text": "TSMC近期連續宣布美國、日本、德州等地大規模擴廠投資，總額超過500億美元。此舉偏向增加公司債供給需求，因資本支出龐大需籌資；長端利率若上升則融資成本提高。同時，地緣政治友善區域產能布局強化供應鏈韌性，偏向提振科技股與AI晶片投資熱度，惟短期高資本密集恐影響獲利率。"
   },
   "Micron": {
    "hash": "3b1b7f476276",
@@ -6668,7 +6852,7 @@
    "text": "Tesla近期資本支出計畫擴張（Terafab晶圓廠、Optimus機器人製造、電池儲能投資），偏向增加公司債供給需求。若融資需求上升，則長端利率面臨上行壓力。同時，鉅額資本投入AI相關基礎設施（晶圓、機器人、儲能），偏向提升市場對AI投資熱度預期。惟第三季盈餘與資本支出削減訊號混雜，短期對股市方向信號不一。"
   }
  },
- "at": "2026-12-09 09:28（台北）",
+ "at": "2026-12-09 22:09（台北）",
  "ipo2": {
   "name": "OpenAI",
   "steps": [],
