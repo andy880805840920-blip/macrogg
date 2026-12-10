@@ -1,40 +1,235 @@
 {
  "hash": "",
- "text": "聯邦公開市場委員會12/9（美國時間）一致通過升息一碼，是 Warsh 任內第二次升息。Warsh 在記者會上淡化股市疑慮，儘管股市在他說話時下挫，也未理會川普對其他理事直接要求降息的施壓。他認為只要利率尚未縮小需求與供給之間的缺口，就會持續推動升息，並稱必須收緊金融環境。12/10（美國時間）公布的11月CPI年增3.7%，核心年增2.9%。¶12/10加拿大市場開盤前，北美公債殖利率走低：加拿大10年期降4個基點至3.71%，美國10年期降9個基點至4.92%。這被視為風險偏好的真實訊號，並牽動2027年政策利率預期。當天11月CPI公布，整體年增3.7%、核心年增2.9%，且整體月增-0.1%，市場關注其是否延續偏友善的利率訊號。\n日本批發物價12/10加速上升，強化日本央行升息的理由，這是該國物價壓力持續的最新跡象。",
+ "text": "Fed 於 12/9（美國時間）一致決議升息 1 碼，聯邦基金利率目標區間升至 4% 到 4.25%，主席 Warsh 指出經濟擴張強勁、通膨偏高，須進一步行動；最新點陣圖顯示 2027 年利率中位數升至 4.6%，後續至少還有兩次升息空間。12/10（美國時間）公布的 11 月 CPI 年增 3.7%，核心年增 2.9%，美股主要指數大跌，道瓊收跌 3.13%。¶Fed 12/9（美國時間）一致決議升息1碼，是今年第二度升息，並暗示將長期對抗通膨。點陣圖顯示多數委員預期明年再升2至3碼，高利率將維持到明年底。Warsh 形容經濟整體強勁，並預期全球貨幣政策將同步緊縮；摩根士丹利經濟學者認為預測比預期更鷹派。12/10（美國時間）美股一度重挫，10月CPI年增3.7%。\n美國11月預算赤字達1,826億美元，較去年同月增加5%，累計本財政年度赤字已達5,866億美元，較去年同期增加28%，其中淨利息支出1,070億美元為主要原因。\n美元兌主要貨幣升至20個月高點，市場預期聯準會將維持較高利率以對抗通膨，推動美元升值成為投資人的避險選擇。",
  "links": [
   {
-   "title": "Gold falls as Fed signals higher-rate outlook, CPI data in focus",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
-   "source": "Reuters",
-   "at": "2026-12-10T13:05:27+00:00"
+   "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+   "source": "Bloomberg",
+   "at": "2026-12-10T21:37:08+00:00"
   },
   {
-   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue",
-   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
-   "source": "CNBC",
-   "at": "2026-12-09T22:59:12+00:00"
+   "title": "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
+   "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%84%A1%E7%95%8F%E5%B7%9D%E6%99%AE%E6%96%BD%E5%A3%93%E5%8D%87%E6%81%AF1%E7%A2%BC-%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B8%E8%A1%9D%E5%90%91%E5%B9%B4%E5%BA%A6%E9%AB%98%E9%BB%9E-225102763.html",
+   "source": "Yahoo奇摩股市",
+   "at": "2026-12-10T22:51:02+00:00"
   },
   {
-   "title": "CPI Keeps The Fed And S&P 500 On Collision Course (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/acc81965-3476-3484-a1b4-e664530cb227/cpi-keeps-the-fed-and-s%26p-500.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "at": "2026-12-10T14:01:39+00:00"
+   "title": "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
+   "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF%E9%87%8D%E6%93%8A%E5%B8%82%E5%A0%B4-%E7%BE%8E%E8%82%A1%E9%80%B1%E5%9B%9B%E7%9B%A4%E4%B8%AD%E7%8B%82%E7%80%89%E9%80%BE%E5%8D%83%E9%BB%9E-225421166.html",
+   "source": "Yahoo奇摩股市",
+   "at": "2026-12-10T22:54:21+00:00"
   },
   {
-   "title": "Canadian Stock Market Today: TSX Futures Ease As Falling Yields And CPI Data Loom",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-market-today-tsx-131141884.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "at": "2026-12-10T13:11:41+00:00"
+   "title": "力抗通膨 Fed升息1碼 明年可能升2至3碼",
+   "link": "https://tw.news.yahoo.com/%E5%8A%9B%E6%8A%97%E9%80%9A%E8%86%A8-fed%E5%8D%87%E6%81%AF1%E7%A2%BC-%E6%98%8E%E5%B9%B4%E5%8F%AF%E8%83%BD%E5%8D%872%E8%87%B33%E7%A2%BC-224805758.html",
+   "source": "Yahoo奇摩新聞",
+   "at": "2026-12-10T22:48:05+08:00"
   }
  ],
  "fedwatch": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "method": 8,
   "path": {
    "src": "futures",
-   "date": "2026-12-10",
+   "date": "2026-12-11",
    "meetings": [
     {
+     "date": "2027-01-27",
+     "start": 4.136296,
+     "end": 4.32,
+     "move_bp": 18.37,
+     "outcomes": [
+      [
+       25,
+       0.7348
+      ],
+      [
+       0,
+       0.2652
+      ]
+     ],
+     "how": "2027-02 合約平均"
+    },
+    {
+     "date": "2027-03-17",
+     "start": 4.32,
+     "end": 4.486071,
+     "move_bp": 16.607,
+     "outcomes": [
+      [
+       25,
+       0.6643
+      ],
+      [
+       0,
+       0.3357
+      ]
+     ],
+     "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
+    },
+    {
+     "date": "2027-04-28",
+     "start": 4.486071,
+     "end": 4.565,
+     "move_bp": 7.893,
+     "outcomes": [
+      [
+       0,
+       0.6843
+      ],
+      [
+       25,
+       0.3157
+      ]
+     ],
+     "how": "2027-05 合約平均"
+    },
+    {
+     "date": "2027-06-09",
+     "start": 4.565,
+     "end": 4.657857,
+     "move_bp": 9.286,
+     "outcomes": [
+      [
+       0,
+       0.6286
+      ],
+      [
+       25,
+       0.3714
+      ]
+     ],
+     "how": "2027-06 合約日曆日加權反推（N=9、M=21）"
+    },
+    {
+     "date": "2027-07-28",
+     "start": 4.657857,
+     "end": 4.685,
+     "move_bp": 2.714,
+     "outcomes": [
+      [
+       0,
+       0.8914
+      ],
+      [
+       25,
+       0.1086
+      ]
+     ],
+     "how": "2027-08 合約平均"
+    },
+    {
+     "date": "2027-09-15",
+     "start": 4.685,
+     "end": 4.685,
+     "move_bp": 0.0,
+     "outcomes": [
+      [
+       0,
+       1.0
+      ],
+      [
+       25,
+       0.0
+      ]
+     ],
+     "how": "2027-09 合約日曆日加權反推（N=15、M=15）"
+    },
+    {
+     "date": "2027-10-27",
+     "start": 4.685,
+     "end": 4.685,
+     "move_bp": 0.0,
+     "outcomes": [
+      [
+       0,
+       1.0
+      ],
+      [
+       25,
+       0.0
+      ]
+     ],
+     "how": "2027-10 合約日曆日加權反推（N=27、M=4）"
+    },
+    {
+     "date": "2027-11-17",
+     "start": 4.685,
+     "end": 4.615769,
+     "move_bp": -6.923,
+     "outcomes": [
+      [
+       0,
+       0.7231
+      ],
+      [
+       -25,
+       0.2769
+      ]
+     ],
+     "how": "2027-11 合約日曆日加權反推（N=17、M=13）"
+    }
+   ],
+   "next": {
+    "date": "2027-01-27",
+    "start": 4.136296,
+    "end": 4.32,
+    "move_bp": 18.37,
+    "outcomes": [
+     [
+      25,
+      0.7348
+     ],
+     [
+      0,
+      0.2652
+     ]
+    ],
+    "how": "2027-02 合約平均"
+   },
+   "horizon": {
+    "date": "2027-03-17",
+    "start": 4.32,
+    "end": 4.486071,
+    "move_bp": 16.607,
+    "outcomes": [
+     [
+      25,
+      0.6643
+     ],
+     [
+      0,
+      0.3357
+     ]
+    ],
+    "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
+   },
+   "cum_bp": 34.978,
+   "r0": 4.136296,
+   "r0_src": "2027-01 與 2027-02 合約反推",
+   "horizons": [
+    {
+     "date": "2027-03-17",
+     "label": "2027 年 3 月",
+     "cum_bp": 34.978,
+     "prev_cum_bp": 36.659
+    },
+    {
+     "date": "2027-06-09",
+     "label": "2027 年中",
+     "cum_bp": 52.156,
+     "prev_cum_bp": 55.444
+    },
+    {
+     "date": "2027-11-17",
+     "label": "2027 年底",
+     "cum_bp": 47.947,
+     "prev_cum_bp": 53.781
+    }
+   ],
+   "prev": {
+    "next": {
      "date": "2027-01-27",
      "start": 4.140556,
      "end": 4.33,
@@ -51,245 +246,50 @@
      ],
      "how": "2027-02 合約平均"
     },
-    {
-     "date": "2027-03-17",
-     "start": 4.33,
-     "end": 4.518214,
-     "move_bp": 18.821,
-     "outcomes": [
-      [
-       25,
-       0.7529
-      ],
-      [
-       0,
-       0.2471
-      ]
-     ],
-     "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
-    },
-    {
-     "date": "2027-04-28",
-     "start": 4.518214,
-     "end": 4.605,
-     "move_bp": 8.679,
-     "outcomes": [
-      [
-       0,
-       0.6529
-      ],
-      [
-       25,
-       0.3471
-      ]
-     ],
-     "how": "2027-05 合約平均"
-    },
-    {
-     "date": "2027-06-09",
-     "start": 4.605,
-     "end": 4.712143,
-     "move_bp": 10.714,
-     "outcomes": [
-      [
-       0,
-       0.5714
-      ],
-      [
-       25,
-       0.4286
-      ]
-     ],
-     "how": "2027-06 合約日曆日加權反推（N=9、M=21）"
-    },
-    {
-     "date": "2027-07-28",
-     "start": 4.712143,
-     "end": 4.735,
-     "move_bp": 2.286,
-     "outcomes": [
-      [
-       0,
-       0.9086
-      ],
-      [
-       25,
-       0.0914
-      ]
-     ],
-     "how": "2027-08 合約平均"
-    },
-    {
-     "date": "2027-09-15",
-     "start": 4.735,
-     "end": 4.725,
-     "move_bp": -1.0,
-     "outcomes": [
-      [
-       0,
-       0.96
-      ],
-      [
-       -25,
-       0.04
-      ]
-     ],
-     "how": "2027-09 合約日曆日加權反推（N=15、M=15）"
-    },
-    {
-     "date": "2027-10-27",
-     "start": 4.725,
-     "end": 4.84125,
-     "move_bp": 11.625,
-     "outcomes": [
-      [
-       0,
-       0.535
-      ],
-      [
-       25,
-       0.465
-      ]
-     ],
-     "how": "2027-10 合約日曆日加權反推（N=27、M=4）"
-    },
-    {
-     "date": "2027-11-17",
-     "start": 4.84125,
-     "end": 4.526827,
-     "move_bp": -31.442,
-     "outcomes": [
-      [
-       -25,
-       0.7423
-      ],
-      [
-       -50,
-       0.2577
-      ]
-     ],
-     "how": "2027-11 合約日曆日加權反推（N=17、M=13）"
-    }
-   ],
-   "next": {
-    "date": "2027-01-27",
-    "start": 4.140556,
-    "end": 4.33,
-    "move_bp": 18.944,
-    "outcomes": [
-     [
-      25,
-      0.7578
-     ],
-     [
-      0,
-      0.2422
-     ]
-    ],
-    "how": "2027-02 合約平均"
-   },
-   "horizon": {
-    "date": "2027-03-17",
-    "start": 4.33,
-    "end": 4.518214,
-    "move_bp": 18.821,
-    "outcomes": [
-     [
-      25,
-      0.7529
-     ],
-     [
-      0,
-      0.2471
-     ]
-    ],
-    "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
-   },
-   "cum_bp": 37.766,
-   "r0": 4.140556,
-   "r0_src": "2027-01 與 2027-02 合約反推",
-   "horizons": [
-    {
-     "date": "2027-03-17",
-     "label": "2027 年 3 月",
-     "cum_bp": 37.766,
-     "prev_cum_bp": 36.044
-    },
-    {
-     "date": "2027-06-09",
-     "label": "2027 年中",
-     "cum_bp": 57.159,
-     "prev_cum_bp": 54.722
-    },
-    {
-     "date": "2027-11-17",
-     "label": "2027 年底",
-     "cum_bp": 38.627,
-     "prev_cum_bp": 57.366
-    }
-   ],
-   "prev": {
-    "next": {
-     "date": "2027-01-27",
-     "start": 4.147778,
-     "end": 4.32,
-     "move_bp": 17.222,
-     "outcomes": [
-      [
-       25,
-       0.6889
-      ],
-      [
-       0,
-       0.3111
-      ]
-     ],
-     "how": "2027-02 合約平均"
-    },
     "horizon": {
      "date": "2027-03-17",
-     "start": 4.32,
-     "end": 4.508214,
-     "move_bp": 18.821,
+     "start": 4.33,
+     "end": 4.507143,
+     "move_bp": 17.714,
      "outcomes": [
       [
        25,
-       0.7529
+       0.7086
       ],
       [
        0,
-       0.2471
+       0.2914
       ]
      ],
      "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
     },
-    "cum_bp": 36.044
+    "cum_bp": 36.659
    }
   }
  },
  "text_source": "model-content",
- "at": "2026-12-10T14:12:20.163732+00:00",
+ "at": "2026-12-10T23:13:01.094713+00:00",
  "layout": "main",
  "topics": {
-  "hash": "de85ee92d5e45402",
+  "hash": "c6ae9ad321f76196",
   "items": [
    {
     "id": "fed",
     "label": "聯準會",
-    "text": "聯準會升息後，債市交易員預期經濟放緩將迫使聯準會轉向降息，搶買美債導致殖利率曲線趨於平坦；10年期與2年期美債利差縮小至約16個基點，創近兩年新低，反映市場已將經濟成長受挫納入定價",
+    "text": "就業市場強勁支撐升息步伐，初領失業金升至 19.3 萬人，高於預期的 19.1 至 19.2 萬人，但四週移動平均下滑至 19 萬 1,750 人；Warsh 形容當前就業市場為「近數個世代以來的最佳狀態」，強勁勞動力市場已支撐聯準會升息決策",
     "links": [
      {
-      "title": "Fed愈鷹華爾街愈安心？才暗示明年再升息2次 債市已在押降息",
-      "link": "https://tw.stock.yahoo.com/news/fed%E6%84%88%E9%B7%B9%E8%8F%AF%E7%88%BE%E8%A1%97%E6%84%88%E5%AE%89%E5%BF%83-%E6%89%8D%E6%9A%97%E7%A4%BA%E6%98%8E%E5%B9%B4%E5%86%8D%E5%8D%87%E6%81%AF2%E6%AC%A1-%E5%82%B5%E5%B8%82%E5%B7%B2%E5%9C%A8%E6%8A%BC%E9%99%8D%E6%81%AF-130003366.html",
+      "title": "美初領失業金升至19.3萬人 就業穩健支撐聯準會升息步伐",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%88%9D%E9%A0%98%E5%A4%B1%E6%A5%AD%E9%87%91%E5%8D%87%E8%87%B319-3%E8%90%AC%E4%BA%BA-%E5%B0%B1%E6%A5%AD%E7%A9%A9%E5%81%A5%E6%94%AF%E6%92%90%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF%E6%AD%A5%E4%BC%90-224614244.html",
       "source": "Yahoo奇摩股市",
-      "at": "2026-12-10T13:00:03+00:00"
+      "at": "2026-12-10T22:46:14+00:00"
      }
     ]
    },
    {
     "id": "funding",
     "label": "資金市場",
-    "text": "沙烏地阿拉伯與阿曼央行分別在12/10調升附買回與反向附買回利率各25個基點，跟進聯準會升息步調。同時，代幣化貨幣市場基金平台AMINA向銀行客戶開放服務，擴大數位資產在資金市場的應用",
+    "text": "沙烏地阿拉伯央行調升回購與逆回購利率各 25 基點；美國貨幣市場基金在連續三年淨流入後轉為淨流出；黑石與富蘭克林坦普頓的代幣化貨幣市場基金獲准在阿聯酋銀行向符合資格客戶提供",
     "links": [
      {
       "title": "Saudi Arabia raises repo and reverse repo rates by 25 basis points",
@@ -298,105 +298,121 @@
       "at": "2026-12-10T12:34:00+00:00"
      },
      {
-      "title": "AMINA Opens Tokenized Money Market Funds to Bank Clients",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNV2NaelFVNmU4UTktbEdWNm5SeGN3dGVVUXpzcXpybUJJSEZDZ01kdGNMSWFseVRJSU1SXzRRZ3dwdUd6SGR5b2dKMDZodi05eFVDYWhrS0dXN1lMSWZqUnNaTlZsM0xrX2NEakc0LWtQTDl3X2owVnN3eVV5d3pIQWFnSUdCbl9mZXV5bGdjanVQOXVpOVVmZ2VvMmZnVVVwUzRybQ?oc=5",
-      "source": "The Defiant",
-      "at": "2026-12-10T07:31:10+00:00"
+      "title": "U.S. Money Market Funds Shift to Net Outflows After Three Years",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84SVRFSmV3TjVBWnItbXRvNmdKOVdmMTQxS2laVlZlM2R5WjVDTWNOcjFxLXZvdWYtYXV5OWNrWEhfUnN4Y21PczdzcFBfZS1mWEVTYlF4Y2Nndw?oc=5",
+      "source": "www.tokenpost",
+      "at": "2026-12-10T23:01:25+00:00"
+     }
+    ]
+   },
+   {
+    "id": "oil",
+    "label": "油價",
+    "text": "中東油輪遇襲風險升高支撐油價，布蘭特原油上漲 0.5% 至每桶 90.18 美元，但全球原油供應充裕、2027 年預期供應過剩、美國庫存連續第五週增加等因素限制漲幅；美元升值與股市走弱也加重油價下行壓力",
+    "links": [
+     {
+      "title": "〈能源盤後〉中東油輪遇襲支撐油價！布蘭特站回90美元 供應過剩仍壓抑漲勢",
+      "link": "https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E4%B8%AD%E6%9D%B1%E6%B2%B9%E8%BC%AA%E9%81%87%E8%A5%B2%E6%94%AF%E6%92%90%E6%B2%B9%E5%83%B9-%E5%B8%83%E8%98%AD%E7%89%B9%E7%AB%99%E5%9B%9E90%E7%BE%8E%E5%85%83-%E4%BE%9B%E6%87%89%E9%81%8E%E5%89%A9%E4%BB%8D%E5%A3%93%E6%8A%91%E6%BC%B2%E5%8B%A2-212004212.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-10T21:20:04+00:00"
      }
     ]
    },
    {
     "id": "equity",
     "label": "美股",
-    "text": "輝達支持的AI數據中心建商Nscale因融資延遲暫停西維吉尼亞州大型項目，引發市場對AI資本支出融資能力的疑慮；輝達警告出口管制罰款「可能重大」並指出AI新雲端公司融資延遲",
+    "text": "AI 基礎設施融資疑慮引爆拋售潮，英國雲端業者 Nscale 因融資問題暫停西維吉尼亞州資料中心建設，該園區為與 Anthropic 450 億美元合約的重要一環，市場擔憂 AI 建設熱潮的資金持續性；半導體族群成重災區，費半重挫 4.69%，輝達跌 5.46%，應用材料大跌 8.92%",
     "links": [
      {
-      "title": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
-      "link": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
+      "title": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/?.tsrc=rss",
       "source": "Yahoo Finance",
-      "at": "2026-12-10T13:20:59+00:00"
+      "at": "2026-12-10T22:36:41+00:00"
+     },
+     {
+      "title": "〈美股盤後〉黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%BB%83%E4%BB%81%E5%8B%B3%E5%9C%8B%E6%9C%83%E8%87%B4%E6%AD%89-ai%E8%9E%8D%E8%B3%87%E8%AD%A6%E5%A0%B1%E9%9F%BF-%E9%81%93%E7%93%8A%E7%8B%82%E7%80%89%E9%80%BE1580%E9%BB%9E-%E5%8F%B0%E7%A9%8Dadr%E6%91%94%E8%BF%915-214422452.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-10T21:44:22+00:00"
      }
     ]
    },
    {
     "id": "semi",
     "label": "AI 與半導體",
-    "text": "輝達AI雲端客戶Nscale因融資延遲暫停西維吉尼亞州大型數據中心工程，引發市場對AI資本支出融資能力的疑慮。輝達同時警告出口管制罰款「可能重大」，並指AI新雲端公司面臨融資延遲，衝擊第四季晶片訂單前景",
+    "text": "輝達執行長黃仁勳向國會提出新商業管理模式，計畫對區域型雲端服務商保留 AI 晶片及運算系統所有權，透過「Fleet Intelligence」軟體追蹤設備位置與使用情況，防止晶片轉售或轉運至受出口管制限制的市場；此舉與過往傳統銷售模式不同，代表輝達將更直接介",
     "links": [
      {
-      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
-      "source": "Reuters",
-      "at": "2026-12-10T13:06:32+00:00"
-     },
-     {
-      "title": "S&P 500 Today: NVIDIA-Backed Data Center Delay Rattles Markets",
-      "link": "https://247wallst.com/investing/2026/12/10/sp-500-today-nvidia-backed-data-center-delay-rattles-markets/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "at": "2026-12-10T13:20:59+00:00"
+      "title": "黃仁勳提新方案　強化輝達晶片流向監管",
+      "link": "https://tw.news.yahoo.com/%E9%BB%83%E4%BB%81%E5%8B%B3%E6%8F%90%E6%96%B0%E6%96%B9%E6%A1%88-%E5%BC%B7%E5%8C%96%E8%BC%9D%E9%81%94%E6%99%B6%E7%89%87%E6%B5%81%E5%90%91%E7%9B%A3%E7%AE%A1-225104330.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-10T22:51:04+00:00"
      }
     ]
    },
    {
     "id": "twf",
     "label": "台指期",
-    "text": "11月CPI符合預期後，台指期夜盤先漲後跌，最高衝至39433點隨即翻黑，反映市場對升息延續的矛盾心態。摩爾投顧認為油價下跌顯示通膨放緩，若數據優於預期股市有機會反彈，但高利率環境仍將持續壓抑科技股評價",
+    "text": "台指期夜盤大跌 1,273 點、跌幅 3.27%，收 37,695 點，台積電期貨下跌 73 點；外資期貨淨空單突破 10 萬口至 100,001 口，融資餘額單日增加 42.03 億元，多空對峙加劇",
     "links": [
      {
-      "title": "快訊／美國公布11月CPI！年增3.7％、月減0.1％符合預期　台指期夜盤「紅黑大怒神」閃現39K",
-      "link": "https://tw.stock.yahoo.com/news/%E5%BF%AB%E8%A8%8A-%E7%BE%8E%E5%9C%8B%E5%85%AC%E5%B8%8311%E6%9C%88cpi-%E5%B9%B4%E5%A2%9E3-7-%E6%9C%88%E6%B8%9B0-134900340.html",
-      "source": "Yahoo奇摩新聞",
-      "at": "2026-12-10T13:49:00+08:00"
+      "title": "美股大跌！台指期夜盤狂瀉1273點　台積電期貨下殺",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%A4%A7%E8%B7%8C-%E5%8F%B0%E6%8C%87%E6%9C%9F%E5%A4%9C%E7%9B%A4%E7%8B%82%E7%80%891273%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E6%9C%9F%E8%B2%A8%E4%B8%8B%E6%AE%BA-224235248.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-10T22:42:35+00:00"
      },
      {
-      "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
-      "link": "https://tw.stock.yahoo.com/news/fed%E5%8D%87%E6%81%AF1%E7%A2%BC%E4%B8%8D%E5%A4%A0%E5%B0%87%E5%8A%A0%E7%A2%BC-%E5%8F%B0%E8%82%A1%E6%81%90%E5%86%8D%E6%8E%A2%E5%BA%95-%E9%87%8E%E6%9D%91%E6%9B%9D3%E5%A4%A7%E7%AF%89%E5%BA%95%E8%A8%8A%E8%99%9F-%E9%BB%9E%E5%90%8Dai-%E6%96%B0%E4%B8%BB%E8%A7%92-123617344.html",
+      "title": "【盤前】AI融資警報美股崩跌！台指夜盤殺1273點　台股今恐不妙",
+      "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-ai%E8%9E%8D%E8%B3%87%E8%AD%A6%E5%A0%B1%E7%BE%8E%E8%82%A1%E5%B4%A9%E8%B7%8C-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%AE%BA1273%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%81%90%E4%B8%8D%E5%A6%99-222500627.html",
+      "source": "Yahoo奇摩新聞",
+      "at": "2026-12-10T22:25:00+08:00"
+     }
+    ]
+   },
+   {
+    "id": "gold",
+    "label": "黃金",
+    "text": "超級富豪因資安威脅升溫轉向實體黃金，花旗推出黃金保管服務、倫敦金銀市場協會金庫存量升至至少 10 年高點、印度 10 月自瑞士進口黃金量為至少 14 年來最高；宏觀策略師指出升息後實質利率升至 0.55%，落在黃金報酬率最高的 -2% 到 +2% 區間，歷史數據顯示黃",
+    "links": [
+     {
+      "title": "富豪為防AI駭客盯上金條 金價還有戲嗎？",
+      "link": "https://tw.stock.yahoo.com/news/%E5%AF%8C%E8%B1%AA%E7%82%BA%E9%98%B2ai%E9%A7%AD%E5%AE%A2%E7%9B%AF%E4%B8%8A%E9%87%91%E6%A2%9D-%E9%87%91%E5%83%B9%E9%82%84%E6%9C%89%E6%88%B2%E5%97%8E-212413973.html",
       "source": "Yahoo奇摩股市",
-      "at": "2026-12-10T12:36:17+00:00"
+      "at": "2026-12-10T21:24:13+00:00"
      }
     ]
    },
    {
     "id": "fx",
     "label": "匯率",
-    "text": "聯準會升息後美元高檔震盪，新台幣連二日升值站上33元關卡，尾盤收33.008元，升值0.4分。美債殖利率回落與升息預期調整，影響美元走勢與新台幣匯率波動",
+    "text": "聯準會升息後美元高檔震盪，新台幣 12/10 小升 0.8 分收 33.008 元，連續兩日站上 33 元整數關卡；美元指數偏強整理，亞洲貨幣升貶互見",
     "links": [
+     {
+      "title": "國內匯市：美元指數偏強整理、亞幣升貶互見，台幣週四小升0.8分，收33.008元",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcUdpSkpqZU4tUENqUkJHZXJrTlNLMC05c2h6NUhsZnBhbURlLXl5bUw3WkxRd2xoTXh6cUtQR1JXSkp3SWtJNGtvRmc0RXVMdHRnMlNWOXBZRlZmTXI4c3EtWkhsemxISGFuU0NOV0VPdWhoaVR3WHNvOUk3S2o0ZFJ2MjVVRHBp?oc=5",
+      "source": "富聯網",
+      "at": "2026-12-10T23:00:00+00:00"
+     },
      {
       "title": "聯準會升息、美元高檔震盪 新台幣連二日站上33元",
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52eWtmT2RKMXRIM0M5QlZkLUpybzdzdkZpQXltSHlQSEJ5WnZ1VW53TTFjMF9QSDNBWTRLbWRKVkFEZ2ZsVHA4YUpWdlhqLTZ3QnhQcFdkYWdhS1JKVG5scG1EcGd4a21Mb3c?oc=5",
       "source": "旺得富理財網",
-      "at": "2026-12-10T10:33:40+00:00"
-     },
-     {
-      "title": "Fed升息後美元高檔震盪 新台幣尾盤翻揚收33.008元",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0eGRnWWZOeHBoRzVJV0x1aGxlcTRfcEhaYUV1SC1YdlZqVHl5VTJJZU8yTlFrVENaaFI2a0pCbDNIMHJDdDFJUTRfc09RWE5aRXpaQlBqcHdINGdJbTU3VUVSU2otVWJUTkNuTGNOMHlKdW44MkMwMkEzZw?oc=5",
-      "source": "udn",
-      "at": "2026-12-10T10:17:30+00:00"
+      "at": "2026-12-10T10:34:11+00:00"
      }
     ]
    }
   ],
-  "at": "2026-12-10T14:12:51.377631+00:00"
+  "at": "2026-12-10T23:13:29.525435+00:00"
  },
  "main_source_titles": [
-  "Gold falls as Fed signals higher-rate outlook, CPI data in focus",
-  "Peterson: Kevin Warsh isn't riding to Wall Street's rescue",
-  "CPI Keeps The Fed And S&P 500 On Collision Course (Live Coverage)",
-  "Canadian Stock Market Today: TSX Futures Ease As Falling Yields And CPI Data Loom"
+  "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
+  "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
+  "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
+  "力抗通膨 Fed升息1碼 明年可能升2至3碼"
  ],
- "headline": "Warsh 不顧股市下跌續升息，CPI 公布後聚焦",
- "rate_note": "Warsh 表態不受股市與川普影響，偏向維持升息、推升短端利率。10年期殖利率12/10（美國時間）盤中4.95%、+1bp，市場尚未明顯反映。",
+ "headline": "Fed 升息一碼 CPI 仍高美股重挫",
+ "rate_note": "事件偏向推升利率：升息循環延續、點陣圖暗示 2027 年至少再升兩次，將支撐短端與長端利率；不過 10 年期 12/10 收 4.93%，僅 -1bp，市場尚未進一步反映。",
  "recent_mains": [
-  {
-   "headline": "Warsh 主持的 FOMC 一致決議再升息一碼",
-   "titles": [
-    "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike?",
-    "Peterson: Kevin Warsh isn't riding to Wall Street's rescue",
-    "Trump’s ‘Human Printer’ Tries to Prompt the Fed Money Printer Ahead of Today’s Rate Decision. The Market Says It Won’t Work.",
-    "The closely watched CPI inflation report will be released Thursday. Here's what to expect"
-   ],
-   "at": "2026-12-10T00:41:46.009581+00:00"
-  },
   {
    "headline": "Fed 連兩次升息一碼，Warsh 稱通膨過高",
    "titles": [
@@ -415,9 +431,53 @@
     "Canadian Stock Market Today: TSX Futures Ease As Falling Yields And CPI Data Loom"
    ],
    "at": "2026-12-10T14:12:20.163732+00:00"
+  },
+  {
+   "headline": "Fed 升息一碼 CPI 仍高美股重挫",
+   "titles": [
+    "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
+    "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
+    "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
+    "力抗通膨 Fed升息1碼 明年可能升2至3碼"
+   ],
+   "at": "2026-12-10T23:13:01.094713+00:00"
   }
  ],
  "archive": {
+  "2026-12-11": {
+   "headline": "Fed 升息一碼 CPI 仍高美股重挫",
+   "text": "Fed 於 12/9（美國時間）一致決議升息 1 碼，聯邦基金利率目標區間升至 4% 到 4.25%，主席 Warsh 指出經濟擴張強勁、通膨偏高，須進一步行動；最新點陣圖顯示 2027 年利率中位數升至 4.6%，後續至少還有兩次升息空間。12/10（美國時間）公布的 11 月 CPI 年增 3.7%，核心年增 2.9%，美股主要指數大跌，道瓊收跌 3.13%。¶Fed 12/9（美國時間）一致決議升息1碼，是今年第二度升息，並暗示將長期對抗通膨。點陣圖顯示多數委員預期明年再升2至3碼，高利率將維持到明年底。Warsh 形容經濟整體強勁，並預期全球貨幣政策將同步緊縮；摩根士丹利經濟學者認為預測比預期更鷹派。12/10（美國時間）美股一度重挫，10月CPI年增3.7%。\n美國11月預算赤字達1,826億美元，較去年同月增加5%，累計本財政年度赤字已達5,866億美元，較去年同期增加28%，其中淨利息支出1,070億美元為主要原因。\n美元兌主要貨幣升至20個月高點，市場預期聯準會將維持較高利率以對抗通膨，推動美元升值成為投資人的避險選擇。",
+   "rate_note": "事件偏向推升利率：升息循環延續、點陣圖暗示 2027 年至少再升兩次，將支撐短端與長端利率；不過 10 年期 12/10 收 4.93%，僅 -1bp，市場尚未進一步反映。",
+   "links": [
+    {
+     "title": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWQwZnRLUEM4RmN1UGtCN19Vc3EtLWlzVzVReXQ4VEhsRXZxUmZjX2dXMUxQZ0d4bklsSmRzUUxQY0tVRy1wT1RvS3MwNDlTT2FIRXBpNHpyRXp0V2JMMk9reEk4SEtPaVEtbzc2NzNZTmJad3hRVG5Kb3VjNF9nN09SUjBpaWcxaGtqR2xfcDlsS1J3?oc=5",
+     "source": "Bloomberg",
+     "at": "2026-12-10T21:37:08+00:00"
+    },
+    {
+     "title": "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
+     "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E7%84%A1%E7%95%8F%E5%B7%9D%E6%99%AE%E6%96%BD%E5%A3%93%E5%8D%87%E6%81%AF1%E7%A2%BC-%E7%BE%8E%E5%85%83%E6%8C%87%E6%95%B8%E8%A1%9D%E5%90%91%E5%B9%B4%E5%BA%A6%E9%AB%98%E9%BB%9E-225102763.html",
+     "source": "Yahoo奇摩股市",
+     "at": "2026-12-10T22:51:02+00:00"
+    },
+    {
+     "title": "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
+     "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF%E9%87%8D%E6%93%8A%E5%B8%82%E5%A0%B4-%E7%BE%8E%E8%82%A1%E9%80%B1%E5%9B%9B%E7%9B%A4%E4%B8%AD%E7%8B%82%E7%80%89%E9%80%BE%E5%8D%83%E9%BB%9E-225421166.html",
+     "source": "Yahoo奇摩股市",
+     "at": "2026-12-10T22:54:21+00:00"
+    },
+    {
+     "title": "力抗通膨 Fed升息1碼 明年可能升2至3碼",
+     "link": "https://tw.news.yahoo.com/%E5%8A%9B%E6%8A%97%E9%80%9A%E8%86%A8-fed%E5%8D%87%E6%81%AF1%E7%A2%BC-%E6%98%8E%E5%B9%B4%E5%8F%AF%E8%83%BD%E5%8D%872%E8%87%B33%E7%A2%BC-224805758.html",
+     "source": "Yahoo奇摩新聞",
+     "at": "2026-12-10T22:48:05+08:00"
+    }
+   ],
+   "at": "2026-12-10T23:13:01.094713+00:00",
+   "weekly": false,
+   "points": 2
+  },
   "2026-12-10": {
    "headline": "Warsh 不顧股市下跌續升息，CPI 公布後聚焦",
    "text": "聯邦公開市場委員會12/9（美國時間）一致通過升息一碼，是 Warsh 任內第二次升息。Warsh 在記者會上淡化股市疑慮，儘管股市在他說話時下挫，也未理會川普對其他理事直接要求降息的施壓。他認為只要利率尚未縮小需求與供給之間的缺口，就會持續推動升息，並稱必須收緊金融環境。12/10（美國時間）公布的11月CPI年增3.7%，核心年增2.9%。¶12/10加拿大市場開盤前，北美公債殖利率走低：加拿大10年期降4個基點至3.71%，美國10年期降9個基點至4.92%。這被視為風險偏好的真實訊號，並牽動2027年政策利率預期。當天11月CPI公布，整體年增3.7%、核心年增2.9%，且整體月增-0.1%，市場關注其是否延續偏友善的利率訊號。\n日本批發物價12/10加速上升，強化日本央行升息的理由，這是該國物價壓力持續的最新跡象。",
@@ -623,34 +683,6 @@
     }
    ],
    "at": "2026-12-04T14:12:31.331755+00:00",
-   "weekly": false,
-   "points": 2
-  },
-  "2026-12-03": {
-   "headline": "市場押注Fed 12/9升息一碼疑慮升溫",
-   "text": "市場預期聯準會在12/9會議升息一碼，將聯邦基金利率目標區間由3.75%至4.00%推升至4.00%至4.25%，CME FedWatch顯示交易員押注12月升息機率達100%，也認為2027年1月可能續升。阿波羅首席經濟學家Sløk警告，若在成長放緩時依通膨數據升息，恐重演歐洲央行2011年的錯誤，建議延至1月再決定，並指10年期美債實質殖利率近2008年高點。¶美國公債12/2（美國時間）價格漲跌互見：11月ADP私營部門就業增加7.6萬人，略低於預期的8萬人，市場影響甚微，2年期殖利率上揚至4.8579%，10年期小幅下滑至5.0622%。投資者轉而關注12/4的非農就業報告；阿波羅首席經濟學家Sløk警告，Fed若在12/9升息，恐重蹈歐洲央行2011年覆轍，建議延至明年1月。",
-   "rate_note": "12/9若升息一碼，偏向再推高短端利率；Sløk則認為債市實質殖利率已替Fed緊縮。10年期今日+2bp至5.08%，市場已在反映偏緊的利率路徑。",
-   "links": [
-    {
-     "title": "Stock Market Today, Dec. 2: Opendoor Falls Ahead of Fed Meeting",
-     "link": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-opendoor-falls-ahead-of-fed-meeting/?.tsrc=rss",
-     "source": "Yahoo Finance",
-     "at": "2026-12-02T23:49:01+00:00"
-    },
-    {
-     "title": "聯準會估12月升息1碼 定存利率上看5%推升存款收益",
-     "link": "https://tw.stock.yahoo.com/news/%E8%81%AF%E6%BA%96%E6%9C%83%E4%BC%B012%E6%9C%88%E5%8D%87%E6%81%AF1%E7%A2%BC-%E5%AE%9A%E5%AD%98%E5%88%A9%E7%8E%87%E4%B8%8A%E7%9C%8B5-%E6%8E%A8%E5%8D%87%E5%AD%98%E6%AC%BE%E6%94%B6%E7%9B%8A-001840671.html",
-     "source": "Yahoo奇摩股市",
-     "at": "2026-12-03T00:18:40+00:00"
-    },
-    {
-     "title": "美國公債週三報價漲跌互見，市場靜待美國就業及服務業數據",
-     "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%85%AC%E5%82%B5%E9%80%B1%E4%B8%89%E5%A0%B1%E5%83%B9%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-%E5%B8%82%E5%A0%B4%E9%9D%9C%E5%BE%85%E7%BE%8E%E5%9C%8B%E5%B0%B1%E6%A5%AD%E5%8F%8A%E6%9C%8D%E5%8B%99%E6%A5%AD%E6%95%B8%E6%93%9A-002538448.html",
-     "source": "Yahoo奇摩股市",
-     "at": "2026-12-03T00:25:38+00:00"
-    }
-   ],
-   "at": "2026-12-03T00:36:50.397896+00:00",
    "weekly": false,
    "points": 2
   }

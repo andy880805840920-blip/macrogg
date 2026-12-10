@@ -1,105 +1,5 @@
 [
  {
-  "at": "2026-11-24T01:01+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Treasury Futures Fall as Rising Stock Futures Damp Haven Demand - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Ukraine Sinks Russian Warship off Libyan Coast as War Widens - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed’s Williams Says Officials Must Act ‘Over Time’ On Inflation - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed has 'work to do' to lower inflation, Williams says - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+3",
-    "titles": [
-     "Inflation-Linked Bonds Face Extinction in Canada as Prices Spike - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+4（有內文）",
-    "titles": [
-     "AI熱潮提振，新加坡上調今年GDP成長預期至「約6%」"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+4（有內文）",
-    "titles": [
-     "黃仁勳復職輝達執行長 美債信用恐慌指標創逾半年最大跌幅"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Warsh's Call for a Quieter Fed Falls on Deaf Ears - Bloomberg.com"
-    ]
-   }
-  ],
-  "background": [
-   "黃仁勳復職輝達執行長 美債信用恐慌指標創逾半年最大跌幅",
-   "避險買盤減弱，美國公債價格週一漲跌互見，短債殖利率走升",
-   "Fed's John Williams indicates higher interest rates likely 'over time' to address inflation"
-  ],
-  "main": "Treasury Futures Fall as Rising Stock Futures Damp Haven Demand - Bloomberg.com",
-  "main_why": "最高分",
-  "second": "Ukraine Sinks Russian Warship off Libyan Coast as War Widens - Bloomberg.com",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 268 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（上週、今日），請改寫成月/日"
-    ],
-    [
-     "主軸 223 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ],
-   "重點二": [
-    [
-     "出現材料裡沒有的數字（2028、0.25）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
-     "主軸 188 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "黃仁勳復職輝達執行長美債信用恐慌指標創逾半年最大跌幅"
- },
- {
   "at": "2026-11-24T01:34+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2819,5 +2719,110 @@
    "11月美國消費者物價指數12/10公布，…：跟主軸重複"
   ],
   "result": "Warsh 不顧股市下跌續升息，CPI 公布後聚焦"
+ },
+ {
+  "at": "2026-12-10T23:13+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "cpi",
+   "claims",
+   "auction_30y"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed Rate-Hike Anxiety Overshadows Wall Street Bankers’ Win - Bloomberg"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 2,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed's Warsh doesn't want to take on his board, Trump says - Reuters",
+     "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates - Bloomberg"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed to Finalize Big Bank Capital Changes in Win for Wall Street - Bloomberg"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Split Fed vote on bank capital rules could make them a Democratic target - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed rate hike exposes Trump's dimming influence over US central bank - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Wall Street Split on Fed Restarting Reserve Management Purchases - Bloomberg"
+    ]
+   }
+  ],
+  "prior_old": [
+   "Canadian Stock Market Today: TSX Futures Ease As Falling Yields And CPI Data Loom"
+  ],
+  "background": [
+   "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
+   "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
+   "力抗通膨 Fed升息1碼 明年可能升2至3碼"
+  ],
+  "main": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg",
+  "main_why": "最高分",
+  "second": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes - Bloomberg",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 175 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "出現材料裡沒有的數字（4.25、0.5、26、75）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
+     "主軸 188 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "Fed 升息一碼 CPI 仍高美股重挫"
  }
 ]

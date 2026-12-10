@@ -534,12 +534,12 @@
    "period": "2026-11",
    "date": "2026-12-23",
    "clev": {
-    "pce_mom": 0.1,
-    "core_mom": 0.27,
-    "pce_yoy": 3.75,
-    "core_yoy": 3.38
+    "pce_mom": 0.06,
+    "core_mom": 0.25,
+    "pce_yoy": 3.7,
+    "core_yoy": 3.36
    },
-   "clev_asof": "12/09",
+   "clev_asof": "CPI Nov",
    "banks": {},
    "bad": []
   }
