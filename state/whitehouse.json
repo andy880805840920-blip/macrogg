@@ -1065,9 +1065,88 @@
   "p:dc_grid:3c9f7752c73a": "2026-12-09",
   "p:us_china_truce:07802caa36d5": "2026-12-09",
   "p:us_china_truce:fc00d7240d4c": "2026-12-09",
-  "p:us_china_truce:724cbf0e4556": "2026-12-09"
+  "p:us_china_truce:724cbf0e4556": "2026-12-09",
+  "df2ec3232210": "2026-12-09",
+  "d21d194604c2": "2026-12-09",
+  "7b32205b99dc": "2026-12-09",
+  "9197de30a1a9": "2026-12-10",
+  "bbcdf8ee34e9": "2026-12-10",
+  "1c48a8886b62": "2026-12-10",
+  "d3ec859f3e3d": "2026-12-10",
+  "3d31a371942e": "2026-12-10",
+  "36da750e8e67": "2026-12-10",
+  "16e7f0c3a14f": "2026-12-10",
+  "c23d6ed6bf9c": "2026-12-09",
+  "6bce3570df4f": "2026-12-09",
+  "fb8c38a5fd12": "2026-12-09",
+  "7bc1ccda851a": "2026-12-09",
+  "8e59a6a3d750": "2026-12-09",
+  "46465b386221": "2026-12-09",
+  "01408556096b": "2026-12-09",
+  "p:fiscal_cr:776153ca1334": "2026-12-10",
+  "p:fiscal_cr:d35de4b7d186": "2026-12-10",
+  "p:fiscal_cr:12d4be76e91a": "2026-12-08",
+  "p:fiscal_cr:81a5ebacabe1": "2026-12-10",
+  "p:fiscal_cr:6d4fc79cf36e": "2026-12-10",
+  "p:fiscal_cr:50d1746a4438": "2026-12-10",
+  "p:fiscal_cr:d7c44323bb2f": "2026-12-10",
+  "p:fiscal_cr:b733ba2a67e2": "2026-12-10",
+  "p:fiscal_cr:7f298cffe640": "2026-12-10",
+  "p:fiscal_cr:96d277dd8fc2": "2026-12-10",
+  "p:debt_limit:8db280a2b21d": "2026-12-09",
+  "p:debt_limit:0ae30fa793f0": "2026-12-10",
+  "p:debt_limit:b251215556f1": "2026-12-05",
+  "p:fed_cook:68c2187aacb3": "2026-12-10",
+  "p:fed_cook:7d13d6e1768b": "2026-12-10",
+  "p:fed_cook:ed1ddeb3a184": "2026-12-10",
+  "p:fed_cook:8bc1d35e3be7": "2026-12-10",
+  "p:fed_cook:c23d6ed6bf9c": "2026-12-09",
+  "p:fed_cook:545f92e28d4d": "2026-12-09",
+  "p:fed_cook:c20842fdeba8": "2026-12-09",
+  "p:fed_cook:a2a16d5bc6c5": "2026-12-09",
+  "p:fed_cook:c787812b4141": "2026-12-09",
+  "p:fed_cook:bd71c542e1ec": "2026-12-09",
+  "p:h200_china:c86892893dcb": "2026-12-10",
+  "p:h200_china:cf549d420d4c": "2026-12-09",
+  "p:h200_china:155d242d6b05": "2026-12-10",
+  "p:h200_china:e8d6154cf154": "2026-12-10",
+  "p:h200_china:e993bfeccc44": "2026-12-10",
+  "p:h200_china:3d510974fe10": "2026-12-09",
+  "p:h200_china:e829a07ad0d2": "2026-12-09",
+  "p:h200_china:a0a3875d4a2f": "2026-12-08",
+  "p:h200_china:4c8e939af77a": "2026-12-08",
+  "p:h200_china:2e038d0bd4e2": "2026-12-08",
+  "p:chip_232:23dfba890744": "2026-12-04",
+  "p:us_china_truce:ffe5018b367f": "2026-12-09",
+  "p:us_china_truce:4deef71f8cea": "2026-12-09",
+  "p:us_china_truce:2682e5b935a5": "2026-12-09",
+  "p:us_china_truce:9a03702365f5": "2026-12-08"
  },
  "items": [
+  {
+   "id": "f7b359d79e18",
+   "topic": "聯準會",
+   "channel": "其他",
+   "zh": "聯準會升息，川普對此表示不滿。",
+   "date": "2026-12-10",
+   "links": [
+    {
+     "title": "Trump fumes after failed pressure campaign on Fed interest rates",
+     "source": "NBC News",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDBtTWdGOHFDZGVyWkgtTnlxMXc2T2ZWZ2ZGVE5WWlpnajNnODFzTl9XckN0TmQzY25qNzBEVkxOYnRfd1NhTkV2X2R4UUxrOV90RzhTODNuV09GckN5VFR6QnlETklzX3psN2ZzbmFpNUdjWlVMOGV1Vm1lTVJQbzJHOFdYcFo4WDRTX1VZc21CR3QtUm5USHR5bWtKXzFIOEVPQmZ3SHZYNDdjSlVFOGk2X0hEamkwSjE3TVJwYw?oc=5"
+    },
+    {
+     "title": "Trump says the Fed is hurting the US economy after it raises rates and signals more hikes",
+     "source": "DW.com",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRjZ2VXJEX0k5VVBHTnF5ZWV0Wk9CS3RqNTk3aktqb29oeUZrMl9NRjdPTVNpcUhOVldCNzkwd05oa05ZMGpHOUdUdGdzQ0JXd0RLcUwyT0d4UTZXZzlESTFSZTdTZ2tOaVpkbk5iXzVyMkRKOXQ4RWpuT1M3eTIzTG12VVR3M3h1SUItMtIBjAFBVV95cUxNcGdIYU5tMV9HSzEzQTQtVjUyU0V1MUtzUTh0WkZyN1NqaDF2WUJ1QUNmWXI4alNMeGx1LS1DWUljaXBTX0d1X29NWlJab2hNUlZaa1RjTmxIem80NmVvU09JcTZmSDhjdWRTSndxdTZMRU1KYWxDWjJFZ1ZIenNqNHAtUkxJdVhFS0V1TQ?oc=5"
+    },
+    {
+     "title": "Fed Meeting Live Updates: Officials Raise Interest Rates Again, Defying Trump",
+     "source": "The New York Times",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb1o2akRJTUU4Z2lSZFNPczRjdi1JWXZSTDBUWE1UUlgzdnRJd1h3S0s4OWIteWY3R2V6b3BaRGRxX3RCa1FMenVweTdMSFFXd09XbmtFTUZGRTA0Ynh5cEw3TG9DQmg3SmY0UXNVMUpDVmU2U0NwSUtTWDIycmpLSA?oc=5"
+    }
+   ]
+  },
   {
    "id": "7c59e8681ea3",
    "topic": "聯準會",
@@ -1325,11 +1404,11 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2026-12-10",
-   "note": "根據12月9日Reuters報導，參議院發布臨時支出法案文本以阻止12月12日政府停擺，顯示下一步截止日期已從12月11日改為12月12日。",
+   "note": "Reuters報導眾議院已投票通過延長政府撥款，暫時撥款可能已進入協商階段，停擺期限可能已改變或已避免。",
    "links": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaWdkaWJzaktUb0tCM1VsOEw1N2Ffc2wxclBHcDg4MEFvR0YweUgwUXVweldTa1RYRThCX01vdERjMTYyTF8yaS1mcEtSQld3bnIzZnl1d20wMlRmWkY1UUZEYXZyWHA5cFQ2YlpZMTdUc1lkNl9FTURqd2ZEbjVhTjFEcXNERVZISTRPbVJha3d1YmRzeFdnSWIwTlVjeWtMVTBBdjBwbXdpSllTLUoyS3JDclFjZw?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3dyb2hpOTE0MVdYS2o2RW1neWRRZjQ3OUZadlRXWExRY1RzVXZpVml1QWRPS1c2TzFjeGRaSi1fa2pRQ2RzSTFRamh4SXVJSG4tVENQcTI0bTJwa1ltM3FZRWJ6d05fTW1pYTJmME9UZUNtY3QxeUZhbzJXTzlkV3NpUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE1NYVdRb3A0ZEpRRjI3T1hNclFXNWxVa3VjTk4zR1dtd0EzN0Exam9nNmZnNEdTTzBkRk9zLTllbk1nTTJhVHRvblFWTlptcVRtUDB3dmFmekVHbWxYRDJlTnVPbXJnUFl6LU1EV1JZRVJPZjRRb2dwd9IBfkFVX3lxTE9HTTJsbG1EdTdtT0dpZVV0UFFGN2FZYjhJaEJuMWIyUUZKcGs4dHJ4QkZNMWh1SHU3TFVhTHZYMmZGTF9URHBlV3RiX3lCazAybEFYOWVaU2JMdENPNk4zSGdFOTdkUVMyZi1NMnIwSXFocmF2RTE1SlhHT1QyQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5"
    ]
   },
   "debt_limit": {
@@ -1343,11 +1422,11 @@
   },
   "h200_china": {
    "date": "2026-12-10",
-   "note": "美國國會在NDAA中明確收緊對中國AI晶片出口管制，顯示國會限制法案可能已進入立法階段而非僅審議中。",
+   "note": "CNBC報導晶片出口管制已納入國防法案，暗示國會限制法案可能即將通過而非仍在審議中，政策可能進入『國會限制』階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeFg2T2FaY1BzWGc3c1pxZjdZRkdxZ1k3SUpnWWJNVTNtellNQkh1Uk5wQV9BekNLVXhIMVk4bDl2SXowai1La3hZU3ctZFdzTDVfZUJMQm1pby1xWnRFVGMxRV90WU9xMWE0WkF0OXZ0S29sWkV5MFFUdEV0ajV0RlhZa2pyY3ltZWgybTlrXzBBR0Q5ZHZOcHJBR0lLd0pBSEZfLTI1Y3FZQjZGN0oxa3NQSWFGdlJOcy1PcTlWM19yZUVTNzAxM0RmdEoyMnFvNERIcjRR?oc=5",
-    "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMVc2RHhJS1p1c0w3am1MU0pSQk1LUXZrcUxYMXNDOWZ4WW5BSGREbklVbm9xZ21qZXp5aFVDVnhYcVcwbmlnV21hRjBJRHNPbGNKZnhRUlpwN0VuWVVLaWtHaHFla3VqMWg2NUtCelg1RnFPNng5RGx4ejU5VE50dk53?oc=5"
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGttdThnSjBib0NxMnVOV3dZM3Rsa1gzVUdpNmNFZnF6RFZGU0YxTXFmNzh3aUNmcGJsN3ZQNzBXMjZsQ3djS1ZZQ21GRlFDT1l4RmhhV1FwUEhVNW15OC0zRUR5VjlyVUVTRWs4Rko0aHhSemFtT0hEZzk1MHJlYUhKcXlDVFN2VEdyVWxiWEVDNk1yV0hzREJNLTRnenN4X0pPMXB5TkYxVFBZWnBON0lvSlBHaWU2c1doVFNfX2JudmlDckhiU3lGRHFoY1lEZ2FtaGxrSUsxSTBM?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1369,12 +1448,10 @@
    ]
   },
   "chip_232": {
-   "date": "2026-12-09",
-   "note": "12月3日BIS澄清公告11052關稅代碼與豁免，12月4日多晶矽關稅生效，顯示第二階段可能已開始針對特定晶片材料實施。",
+   "date": "2026-12-10",
+   "note": "ChemNet News報導美國232關稅於12月4日對多晶矽及衍生產品生效，稅率15%，顯示第二階段已公告並開始生效，政策進展到「第二階段生效」階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2RlWkNRZ2FBaXY4RzRSa2hyREJ0ZGt4eFZfM3IxejUxWnZra2FFQjBSN0c0RVZ2cHBOZGI2UFAzMHNScVF5TzlBVDRHQmxrcTJWYUlsZ0UtMkNPZWxZUTNtUlNGMGJqOV9aZ2tNVjU0Q3Zmb2VfMFN6ekI1WDRmc2c0blJmenlfUmdKRUFGZzFjUVNjdzMyTWZvZUROSlFKOFY4MkhwbWZIM1lX?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxNT3RfWHUtZmlMSHp5Z2ExZE9VRTJvVjdiODJRU3lxNVlzWGRrT2hMUndaWDFubDJmQm1uek92dUxFdk1VX044Z29laEZORkdMZHAtVXJ5WG5kY29QTlE5cTd5cXNQVHg2ODVIek9scVRBX0sxMEVyc0hYazZTY1RhalQzaTh4UTVMMFItM29ZcEoxSUU3ZFRCaE80VXRwRTBsbWFhNUZGWHdDV1NJWTZNeA?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdVpJS1ZydnAxVFMyQkxFclcwMllqblV4bk9CSzVWV0UxOHdELUd0eXpDbkFqa3hHQUxjLUlpVlY2VmdtY2x4NE12Y0lNNVB1Sm94SG1weEhRbi1XdDMyV1hubXpSWTk0ejJaWVp1NDdVd3Z0c21WNEtqZURVTXB3Ni14YzM5TnRyRnM2VXliY2J4X1BpTWc?oc=5"
+    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CbldmU0dsR3plU0h3b1lldWY0ZC00NUdTeGFkck9IVGZYQ2tLMVc1VDJoS2xHc0V2X01CNDhjRWRpaG1oVjltc19WSWtqZ1NVOFE?oc=5"
    ]
   },
   "fed_cook": {
@@ -1387,5 +1464,5 @@
    ]
   }
  },
- "at": "2026-12-10 08:41（台北）"
+ "at": "2026-12-10 20:14（台北）"
 }
