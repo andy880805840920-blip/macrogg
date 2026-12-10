@@ -105,6 +105,11 @@ check("⑰ 已是最新 → 原封不動", run.check_fomc_latest(Fake(set()), sa
 
 fs_known = fs.known_meetings
 fs.known_meetings = lambda: KNOWN
+# 2026-12：⑲ 原本用真實時鐘，12/9 會議開完後 KNOWN 裡就沒有「下一場」，測試自己過期
+# （核心規則測試失敗、整個建置停住）。固定在 N（10/23）那天。
+from src import clock as _ck                         # noqa: E402
+_ck_now, _ck_today = _ck.now, _ck.today
+_ck.now, _ck.today = (lambda: N), (lambda: N.date())
 try:
     src = fs.FomcSource()
     src._cal = ""                                  # 行事曆頁抓不到
@@ -113,9 +118,10 @@ try:
     check("⑱ 行事曆抓不到：會議日用已存的官網日期（含 2026-09-16）＋推估補較早年份",
           dt.date(2026, 9, 16) in md and dt.date(2025, 9, 17) in md, md)
     up = src.upcoming_spans(3)
-    check("⑲ 行事曆抓不到：下次會議用已存的日期（不再「日期待更新」）", up and up[0][1] > __import__("src.clock", fromlist=["today"]).today() - dt.timedelta(days=400), up)
+    check("⑲ 行事曆抓不到：下次會議用已存的日期（不再「日期待更新」）", up and up[0][1] == dt.date(2026, 10, 28), up)
 finally:
     fs.known_meetings = fs_known
+    _ck.now, _ck.today = _ck_now, _ck_today
 
 # ---- ⑤ 瀏覽器端：打開當下再篩 48 小時；快報圖格子跳過 10 年期 ----
 ui = (ROOT / "src" / "pages" / "story_ui.py").read_text(encoding="utf-8")
