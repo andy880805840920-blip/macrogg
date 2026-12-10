@@ -541,7 +541,8 @@ def _txf_chip(q: dict | None) -> dict:
 def build_catalog(rates_series: dict | None, liq_series: dict | None,
                   fresh_yields: list | None, offline: bool,
                   _get=None, fw: dict | None = None,
-                  _post=None, election: dict | None = None) -> list[dict]:
+                  _post=None, election: dict | None = None,
+                  fomc_dates=None) -> list[dict]:
     """
     焦點條的完整 chip 目錄（含可選盤中指標）。每顆：id、短標籤、顯示值、
     對前一日收盤的變動、方向色、資料日（月-日）、是否預設顯示。
@@ -584,7 +585,7 @@ def build_catalog(rates_series: dict | None, liq_series: dict | None,
         chip["source"] = "Yahoo"
         chips.append(chip)
     # 升降息：下次會議機率＋目標會議單場＋累計（三顆一般 chip）
-    for _c in fw_chips(fw):
+    for _c in fw_chips(fw, fw_horizons(fomc_dates, clock.today()) if fomc_dates else None):
         _c["on"] = _c["id"] in DEFAULT_CHIPS
         chips.append(_c)
     # ---- 流動性 ----
@@ -3027,7 +3028,7 @@ DEFAULT_MEETING = "2026-12-09"
 # 3＝2 ＋遠月停滯偵測＋Atlanta 交叉檢核；
 # 4＝WIRP 逐會議法（日曆日加權、不封頂、正負＝升降息）
 # 6＝回傳值多帶逐場 meetings（聯準會頁用），算法同 5
-FW_METHOD = 7   # 第十八批：三個累計節點（今年底／明年中／明年底）
+FW_METHOD = 8   # 2026-12：本月有會議時放寬當月檢查＋第三個節點補季末會議
 
 
 def _last_value(rows) -> float | None:
@@ -3326,6 +3327,23 @@ def meeting_path(futures_prices: dict, fomc_dates: list, horizon: str,
             "cum_bp": round((meetings[-1]["end"] - r0) * 100, 3)}
 
 
+def cur_month_tol(month: str, fomc_dates, base: float = 0.15) -> float:
+    """
+    當月合約「隱含利率 vs 目前利率中點」可容許的差距（2026-12）。
+
+    當月合約是整個月的平均利率。本月沒有會議＝被現行利率釘住，差 0.15 以上就是壞報價；
+    本月**有**會議（不論開過沒）時，會後那幾天的利率可能已經變了——12/9 會議市場押升一碼，
+    12 月合約平均 ≈ 4.07%，比中點 3.875% 高 0.19，舊的 0.15 一律判壞，12/1 起整排擷取失敗。
+    所以本月有會議時加上「會後天數佔整月比例 × 0.5 個百分點（最多兩碼）」。
+    """
+    ds = [str(d)[:10] for d in (fomc_dates or []) if str(d)[:7] == month]
+    if not ds:
+        return base
+    d = dt.date.fromisoformat(min(ds))
+    days = calendar.monthrange(d.year, d.month)[1]
+    return base + 0.50 * (days - d.day) / days
+
+
 def fw_horizons(fomc_dates, today: dt.date) -> list[tuple[str, str]]:
     """
     升降息累計的三個節點（第十八批，使用者指定）：接下來的「年底、年中、年底」
@@ -3343,7 +3361,19 @@ def fw_horizons(fomc_dates, today: dt.date) -> list[tuple[str, str]]:
         if mid:
             cands.append((mid[-1], f"{y} 年中"))
         cands.append((ds[-1], f"{y} 年底"))
-    return [c for c in cands if c[0] >= today.isoformat()][:3]
+    out = [c for c in cands if c[0] >= today.isoformat()][:3]
+    # 2026-12：下一年日程還沒公布時（例：12 月會議開完、2028 年還沒排），只剩兩個節點——
+    # 用最近的「季末」會議（3 月／9 月以前的最後一場）補成三個，依日期排
+    if len(out) < 3:
+        have = {c[0] for c in out}
+        extra = []
+        for y in sorted(by_year):
+            for hi in (3, 9):
+                q = [d for d in by_year[y] if hi - 2 <= int(d[5:7]) <= hi]
+                if q and q[-1] >= today.isoformat() and q[-1] not in have:
+                    extra.append((q[-1], f"{y} 年 {int(q[-1][5:7])} 月"))
+        out = sorted(out + sorted(extra)[:3 - len(out)])
+    return out
 
 
 def fedwatch_path(rates_series: dict | None, cfg: dict | None, _get=None,
@@ -3405,10 +3435,11 @@ def fedwatch_path(rates_series: dict | None, cfg: dict | None, _get=None,
         prices[m] = round(100.0 - imp, 4)
         if imp_prev is not None:
             prices_prev[m] = round(100.0 - imp_prev, 4)
-    if abs((100.0 - prices[cur_m]) - mid) > 0.15:
+    tol = cur_month_tol(cur_m, fomc)
+    if abs((100.0 - prices[cur_m]) - mid) > tol:
         log.warning("FedWatch 前推：當月合約隱含 %.3f%% 偏離目標中點 %.3f%% "
-                    "超過 0.15，判定報價鏈品質不佳，整批不採用",
-                    100.0 - prices[cur_m], mid)
+                    "超過 %.2f，判定報價鏈品質不佳，整批不採用",
+                    100.0 - prices[cur_m], mid, tol)
         return None
     imps = sorted(100.0 - p for p in prices.values())
     if imps[-1] - imps[0] > 1.5:
@@ -3418,6 +3449,15 @@ def fedwatch_path(rates_series: dict | None, cfg: dict | None, _get=None,
     path = meeting_path(prices, fomc, horizon, today, fallback_rate=mid)
     if path is None:
         return None
+    # 2026-12：當月檢查放寬後補一道——用合約反推出的「目前利率」要對得上官方中點。
+    # 會議剛開完、FRED 目標區間還沒更新的兩三天，容許差到兩碼。
+    if path["r0_src"] != "目標區間中點":
+        just = any(0 <= (today - dt.date.fromisoformat(d)).days <= 3 for d in fomc)
+        lim = 0.15 + (0.50 if just else 0)
+        if abs(path["r0"] - mid) > lim:
+            log.warning("FedWatch 前推：合約反推的目前利率 %.3f%% 跟目標中點 %.3f%% 差超過 %.2f，"
+                        "判定報價鏈品質不佳，整批不採用", path["r0"], mid, lim)
+            return None
     if any(abs(m["move_bp"]) > 100 for m in path["meetings"]):
         log.warning("FedWatch 前推：有單場會議隱含變動超過四碼，判為壞資料")
         return None
@@ -3485,7 +3525,7 @@ def futures_curve(rates_series: dict | None, months: int | None = 13, _get=None,
         if imp is None:
             break
         pts.append({"month": m, "rate": round(float(imp), 4)})
-    if len(pts) < 2 or abs(pts[0]["rate"] - mid) > 0.15:
+    if len(pts) < 2 or abs(pts[0]["rate"] - mid) > cur_month_tol(ms[0], fomc_dates):
         return None
     if max(p["rate"] for p in pts) - min(p["rate"] for p in pts) > 2.0:
         return None
@@ -3511,7 +3551,7 @@ def outcome_name(bp: int) -> str:
 FW_H_IDS = ("fw_h1", "fw_h2", "fw_h3")
 
 
-def fw_chips(fw: dict | None) -> list[dict]:
+def fw_chips(fw: dict | None, hz_fallback: list | None = None) -> list[dict]:
     """
     升降息 chip（第十八批）：
       fedwatch      下次會議：機率最高的兩個結果
@@ -3522,8 +3562,11 @@ def fw_chips(fw: dict | None) -> list[dict]:
         return f"{int(d[5:7])}/{int(d[8:10])}"
 
     if not fw or not fw.get("next"):
+        # 2026-12：抓不到時仍標「至 X」——原本三顆都只寫「累計升降息幅度」，看不出哪顆是哪顆
+        hzf = list(hz_fallback or [])
         return ([_mk("fedwatch", "下次 FOMC 機率", "—", "本次擷取失敗", "", "")]
-                + [_mk(c, "累計升降息幅度", "—", "本次擷取失敗", "", "") for c in FW_H_IDS])
+                + [_mk(c, (f"至 {hzf[i][1]}（{_md(hzf[i][0])}）累計" if i < len(hzf) else "累計升降息幅度"),
+                       "—", "本次擷取失敗", "", "") for i, c in enumerate(FW_H_IDS)])
     nxt, prev = fw["next"], fw.get("prev") or {}
     when = (f"沿用 {fw['stale_from'][5:]}" if fw.get("stale_from")
             else str(fw.get("date") or ""))
@@ -4661,7 +4704,8 @@ def build(rates_series: dict | None, offline: bool, cfg: dict | None,
                        "當天的市場焦點一段。")
         out["text_source"] = "offline"
         out["chips"] = build_catalog(rates_series, liq_series, yields,
-                                     offline=True, election=election)
+                                     offline=True, election=election,
+                                     fomc_dates=cfg.get("fomc_dates"))
         out["topic_map"] = chip_topic_map(topic_specs(cfg))
         return out
 
@@ -5028,7 +5072,8 @@ def build(rates_series: dict | None, offline: bool, cfg: dict | None,
     try:
         out["chips"] = build_catalog(rates_series, liq_series,
                                      out["yields"], offline=False,
-                                     fw=out.get("fedwatch"), election=election)
+                                     fw=out.get("fedwatch"), election=election,
+                                     fomc_dates=cfg.get("fomc_dates"))
     except Exception as e:                         # noqa: BLE001
         log.warning("chip 目錄組裝失敗（%s），退回預設呈現", e)
         out["chips"] = []
