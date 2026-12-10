@@ -1120,7 +1120,44 @@
   "p:us_china_truce:ffe5018b367f": "2026-12-09",
   "p:us_china_truce:4deef71f8cea": "2026-12-09",
   "p:us_china_truce:2682e5b935a5": "2026-12-09",
-  "p:us_china_truce:9a03702365f5": "2026-12-08"
+  "p:us_china_truce:9a03702365f5": "2026-12-08",
+  "6e2523bda376": "2026-12-10",
+  "5df1e70317c8": "2026-12-10",
+  "p:fiscal_cr:dced9dd4ade2": "2026-12-10",
+  "p:fiscal_cr:6d43c51e548c": "2026-12-10",
+  "p:fiscal_cr:8c1db57d82c3": "2026-12-10",
+  "p:fiscal_cr:15408b528c8d": "2026-12-10",
+  "p:fiscal_cr:17a1fd0b8fb6": "2026-12-10",
+  "p:fiscal_cr:1c48a8886b62": "2026-12-10",
+  "p:fiscal_cr:8b46e1d558cc": "2026-12-09",
+  "p:fiscal_cr:090bfb776d22": "2026-12-09",
+  "p:fiscal_cr:380f0388dde2": "2026-12-09",
+  "p:fiscal_cr:8de784b260f3": "2026-12-09",
+  "p:debt_limit:730cf0f12e7b": "2026-12-10",
+  "p:fed_cook:d18bb1a3a021": "2026-12-10",
+  "p:fed_cook:41f2852d47ec": "2026-12-09",
+  "p:fed_cook:c589ff118d6f": "2026-12-09",
+  "p:fed_cook:467c63b0e69f": "2026-12-09",
+  "p:fed_cook:36cc86f62965": "2026-12-09",
+  "p:fed_cook:f6d4d50b3ea5": "2026-12-09",
+  "p:fed_cook:4942e847c226": "2026-12-08",
+  "p:fed_cook:43bb394a742a": "2026-12-08",
+  "p:fed_cook:b0261143c8e9": "2026-12-07",
+  "p:h200_china:10fac91e4602": "2026-12-10",
+  "p:h200_china:3bd8da80a93b": "2026-12-10",
+  "p:h200_china:3b216fa20cc1": "2026-12-08",
+  "p:h200_china:f2096fc94d61": "2026-12-08",
+  "p:h200_china:a64b1bcdd9b8": "2026-12-08",
+  "p:h200_china:b6d9f1583cff": "2026-12-08",
+  "p:h200_china:4bf8fe1defb3": "2026-12-08",
+  "p:h200_china:99201af537dc": "2026-12-08",
+  "p:h200_china:84eacee26beb": "2026-12-08",
+  "p:h200_china:a0a79cb01744": "2026-12-08",
+  "p:chip_232:ccfd16b3a2bf": "2026-12-04",
+  "p:chip_232:7c910592f370": "2026-12-04",
+  "p:dc_grid:1139aa762ebf": "2026-12-04",
+  "p:us_china_truce:ea69533a2e54": "2026-12-10",
+  "p:us_china_truce:82020d4bc707": "2026-12-08"
  },
  "items": [
   {
@@ -1404,11 +1441,11 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2026-12-10",
-   "note": "Reuters報導眾議院已投票通過延長政府撥款，暫時撥款可能已進入協商階段，停擺期限可能已改變或已避免。",
+   "note": "眾議院已於12月9日通過臨時撥款法案，政策已進入「協商」階段，參議院正在權衡更廣泛的計畫，預計在12月11日截止日期前達成協議。",
    "links": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSUowRDdVbWJTVU5Ed2dwRXZ0ZzRmb3BTa01zN09NckhPS3JlZnlBdzdfeWRjWW5VYVRteVBrSjRiMDFoM0dlWXVrVHFMMmE5M2ZMRUJQdXdfc1JMeGVrYXJ2SXh1YVBWZ1hONXZOQ3pidV8ySzBtVVY1S2pfcUVoWC0xWnIzWHVKNTRydk9kQm0wSEc5MlBQbEcyNUM0cWhZRW9NX0hqZjhiNW14VEpLdmZpTFkzaUREaUQtcUU3OVZYWUU?oc=5"
+    "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBtOVVWRjVJX2tMY0lGTGx1MDFBbEtYM3ZKYmoyM2JYZ2xWd3lfUHJqUWp5dGhmamZNZGFB?oc=5",
+    "https://news.google.com/rss/articles/CBMijgJBVV95cUxNT3hMb0R6Z1Z0UFNld3FqeTk1WUR4NjFWR2RpbUVQekkxUEhvUzFMc09od1hFOXNNSXlwdGhRZHR5SEUwa0NHYmp5SE9EZVFWRUZqZGZhbXdlTkV0b2tPMWFDSktDc3lvdGJGbHJfT2VMRnRNSXNWSkE1UERuT0x4YnRGdHk0Zk8tVV8zRHNHemNmYTV3RUk0a2N3MFJORjNxTndnYmU3N2hlb0kxMzFUNlZrbjFuYUhUMXJwQmt5T0I2VEttTGlBdVlrM0hwTmp3NmZCdzduU1M5Z0NMU3ltR3REZTFxYXJ4TThhbnhXaFR0SzRNWlpLMEtpam0xc1pHSlJJYURoelU3eVpOTkE?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcWEtUThBcDN2VmtQd0NyTnJQdm9LTXVBTWliVTlCeV9HX3doS1hVWGk5Rk5fbm9vZDluMm55VlhnUEQxeTFfM0FNeWNrMHVIc3lqMFYwWE5xdzdyd29uZDFuZERhdG5hTHRzNXpNLXpFTXN6eEFHbjM4ejJfSFhHN3doUkNxNHA1b2tBdWtpUkxKMFpQM251NlgzdC1WaWlZdHotQ1dnSFd4MmV0cGlTXzlad0xUWkczNlFqYkJtWnJNSnBCN1JUbXFHX1VZc2NsbzQwcNIB6AFBVV95cUxOY1NMMmVDN3hMOV9MYzJMemNGUEUxUUY4Y1VfbDBRMzJxcTB4RmNfX3VUYWZrQkdmNkVCS0NYR0VDWWE5eldEN1VWUURHQ211M0lPbGVvODlHS3pHdWQxTmRaWDZIempTSmk1ZHFLUGdWaUNDbWUzN1FTTTFET3h3bVRhLUFuTlN1aHd1cm1BTXhmUE9xSlQ3ZVNqd0xzaVdVUDZfakxnN0dzWVNuNGJRSi1kYl9WT0s0Ymp3RGM3b2NacWwyTERhUkhwMm5JTEFBaDZmbEJ0dzdBWmZTMHkzb05VaGhtYjJu?oc=5"
    ]
   },
   "debt_limit": {
@@ -1422,11 +1459,11 @@
   },
   "h200_china": {
    "date": "2026-12-10",
-   "note": "CNBC報導晶片出口管制已納入國防法案，暗示國會限制法案可能即將通過而非仍在審議中，政策可能進入『國會限制』階段。",
+   "note": "多則新聞顯示國會審議加速推進：Howard Lutnick出席國會作證、DOJ起訴晶片轉運中國案件、參議員質詢Nvidia捐款與中國銷售關聯，這些都表明「國會限制」階段的審議已進入實質性聽證和調查階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw?oc=5",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnhSZ2g2UXhnM3VNd2tfZkF3azctbDVoeThaTzF1UmZpMm9pbzdteG5ZUEFobmdwTF93SFVFV2lMdTlod2dFVmNtM01mR1RkV2NiZWs1RGVSUURHbzFjOXlZUU5EVGZpcHVCMlR3MnVqamlnOFRUWkpURE42eEh3RHh4Tzg3Z9IBiwFBVV95cUxQVXZtZ2l3NGFDX3AxT1UxM21Zc3JMQW9ZZEFscllDdUhYQTZOaVBUYXlaRm5tU3RJLVhuQ3d1UWRfWmNGZEJqVlNyRkNNX0ltV2NJckpLSFd4YUM0d29PV3dHX2ZpU2dmTHRhdzkwSzZpR3VPTTZGRExOeWtlcWE5SHg3aTh5aVlVaEY0?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOGttdThnSjBib0NxMnVOV3dZM3Rsa1gzVUdpNmNFZnF6RFZGU0YxTXFmNzh3aUNmcGJsN3ZQNzBXMjZsQ3djS1ZZQ21GRlFDT1l4RmhhV1FwUEhVNW15OC0zRUR5VjlyVUVTRWs4Rko0aHhSemFtT0hEZzk1MHJlYUhKcXlDVFN2VEdyVWxiWEVDNk1yV0hzREJNLTRnenN4X0pPMXB5TkYxVFBZWnBON0lvSlBHaWU2c1doVFNfX2JudmlDckhiU3lGRHFoY1lEZ2FtaGxrSUsxSTBM?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRXdrQVhJdFVlZ1REU1ZkQkFYT1YtZ3pSR25VbXlOVWNrVlcweGN0UVNYVkhMZTk4SEhDT3lSSjhZd2tfZEV4WGMzdTZ0c2ZhRWhCRGFldVBVTUphcFU5THJPSUNpUmpMMGxBNFRSNFlBbWx5VnJWd1FwUDQ2aE10a0ktMm0wOU11NmRlanZtUFpQWGlOdEFlOUljNlZnN000WVRxanVMOHVIQkhTM1I2ZWU1ZnVPclpmb0ZVNUlBaF9ocXhX?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV2tjMGM3T0NER05iUlFxLTNJeTI1UW1pOVdvT2VoVDVKVTdlWE5zam9qX1diM3gtSXYyMDJDWDhBMmVsUldHS2drRUR6N21faHZDNjFWcmJoN0hmSl9qdFJZYmxmS3lRYTExRTRxSlBlNmhGS3hNMnFMVTlpeTlZZGMxRDFKeGwxeUZhWEIyajUyMGxCc1N2ajJfb1doVTFnU05DSVVfcU56VkVZVEhtZDJNdmN0Y090Z19Bd3lVNzdLZw?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcEkyaGNNajZGVExHVVV6aEYyV3UzSlRZUUZyUnRORHBvNk9Pb3N2NHEtU1M1TnZJZEVDeUV3TTZyVUM5WmwyWjE4NlVOdzNEeHNPZlFiVUlzVE5XaDBCbjBWVTJQd1lTRHVoOThSZWVIMmVRMkZYTmZWLUhTcnBOc2JPSVR5aWpWQk90UVFuMjRNM2JYUXBjQ1dwTFY?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1449,9 +1486,10 @@
   },
   "chip_232": {
    "date": "2026-12-10",
-   "note": "ChemNet News報導美國232關稅於12月4日對多晶矽及衍生產品生效，稅率15%，顯示第二階段已公告並開始生效，政策進展到「第二階段生效」階段。",
+   "note": "美國12月對多晶矽衍生產品實施15%關稅，顯示第二階段可能已公告並開始生效，涉及更多晶片相關材料。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1CbldmU0dsR3plU0h3b1lldWY0ZC00NUdTeGFkck9IVGZYQ2tLMVc1VDJoS2xHc0V2X01CNDhjRWRpaG1oVjltc19WSWtqZ1NVOFE?oc=5"
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE1WNk1qVXZSb0ZEM3RTR1N4ZmVxNUF2WEtKY1lqbVR5NEdRdDByNk8ycm4wUWxwaDhxNUk4RVVWQmpvbS0zSlJQNXpRN1JORXMxbUk4VkJxRkttQWJTMEpHVlZ0UjJKOHN0LWNvLTY5OFpINjl2YXFjWlU4LTVqZw?oc=5",
+    "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYzZ6UkV2VWlmYTJ0QnA2VkxjZzlteWpZNHZvSWptR0JRYzNXRk1weHhzOEMtdWhVbGxUaTdGUFp2VVRNMnVqTWlPRlE0N3FETy1wa2xyWGkwTkVCYWp1OFU1TktfSHlYVTJpQXpPYnBzYUxiZFNQeHphR0JoX0FtMDVmUWVCYmdkM3hWcm51cUMyMXVCeVFwU0ZzRy1SRUFmVEZCUk9XdHZ2NHJlTThLaHFB?oc=5"
    ]
   },
   "fed_cook": {
@@ -1464,5 +1502,5 @@
    ]
   }
  },
- "at": "2026-12-10 20:14（台北）"
+ "at": "2026-12-10 22:12（台北）"
 }
