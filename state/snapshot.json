@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-09T22:08:49+08:00",
+  "at": "2026-12-10T08:39:59+08:00",
   "modules": {
     "labor": {
       "current": {
@@ -464,18 +464,18 @@
     },
     "fomc": {
       "current": {
+        "vintage": "2026-12-09",
+        "released": "2026-12-09",
+        "focus": "inflation",
+        "focus_label": "通膨優先",
+        "decision": "升息一碼，全體一致"
+      },
+      "previous": {
         "vintage": "2026-10-28",
         "released": "2026-10-28",
         "focus": "inflation",
         "focus_label": "通膨優先",
         "decision": "維持不變，2 票主張升息"
-      },
-      "previous": {
-        "vintage": "2026-09-16",
-        "released": "2026-09-16",
-        "focus": "inflation",
-        "focus_label": "通膨優先",
-        "decision": "升息一碼，全體一致"
       }
     },
     "claims": {
@@ -718,7 +718,7 @@
         "metrics": {
           "dgs10": {
             "label": "10 年期殖利率",
-            "value": 5.01,
+            "value": 4.92,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -726,7 +726,7 @@
           },
           "dgs30": {
             "label": "30 年期殖利率",
-            "value": 5.38,
+            "value": 5.31,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -734,7 +734,7 @@
           },
           "tp": {
             "label": "期限溢酬",
-            "value": 0.672,
+            "value": 0.615,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -742,7 +742,7 @@
           },
           "ig": {
             "label": "投資級利差",
-            "value": 0.96,
+            "value": 0.95,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.05,
@@ -750,7 +750,7 @@
           },
           "exp5y5y": {
             "label": "長期通膨預期",
-            "value": 2.13,
+            "value": 2.08,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.03,
@@ -820,8 +820,8 @@
     },
     "scenario": {
       "current": {
-        "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-10-28",
-        "released": "2026-12-04",
+        "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-12-09",
+        "released": "2026-12-10",
         "name": "傾向緊縮",
         "grid_name": "傾向緊縮",
         "regime": "inflation",
@@ -829,8 +829,8 @@
         "inflation": "高"
       },
       "previous": {
-        "vintage": "labor:2026-10|inflation:2026-10|2026-10|fomc:2026-10-28",
-        "released": "2026-11-25",
+        "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-10-28",
+        "released": "2026-12-04",
         "name": "傾向緊縮",
         "grid_name": "傾向緊縮",
         "regime": "inflation",
@@ -971,6 +971,14 @@
     {
       "at": "2026-12-09T22:08:49+08:00",
       "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-10-28",
+      "name": "傾向緊縮",
+      "regime": "inflation",
+      "labor": "中",
+      "inflation": "高"
+    },
+    {
+      "at": "2026-12-10T08:39:59+08:00",
+      "vintage": "labor:2026-11|inflation:2026-10|2026-10|fomc:2026-12-09",
       "name": "傾向緊縮",
       "regime": "inflation",
       "labor": "中",
