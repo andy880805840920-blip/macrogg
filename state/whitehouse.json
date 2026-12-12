@@ -1,54 +1,27 @@
 {
  "seen": {
-  "13c250a411e9": "2026-11-28",
-  "ede72b14eb40": "2026-11-28",
-  "40717e178384": "2026-11-28",
-  "3c1fb43b0c31": "2026-11-28",
-  "61f9b9f58a87": "2026-11-28",
-  "b49ae2a159d9": "2026-11-28",
-  "91946a50fd99": "2026-11-28",
-  "6f8acf9347cd": "2026-11-28",
-  "ed8be0b0e568": "2026-11-28",
-  "d7b2e1a4db31": "2026-11-28",
-  "0626ea59cca0": "2026-11-28",
-  "a8412d164974": "2026-11-28",
-  "p:fiscal_cr:886c330363d9": "2026-11-28",
-  "p:fiscal_cr:2385275da14b": "2026-11-28",
-  "p:h200_china:79bedea77f1d": "2026-11-28",
-  "p:h200_china:c5f88aae3176": "2026-11-28",
-  "p:h200_china:9bfa6537244c": "2026-11-28",
-  "p:h200_china:49fbe0a608fe": "2026-11-28",
-  "p:h200_china:207c8e639377": "2026-11-28",
-  "p:h200_china:98ab6fa8b81d": "2026-11-28",
   "59cf4720866b": "2026-11-29",
   "2c2b0d7bbc81": "2026-11-29",
   "b5e08e093ced": "2026-11-29",
   "edf3a988d9ec": "2026-11-29",
-  "7312a98c0921": "2026-11-28",
   "p:fiscal_cr:c8508c3f1852": "2026-11-29",
   "p:fiscal_cr:3e4867809298": "2026-11-29",
   "p:fiscal_cr:f29cda4f46ae": "2026-11-29",
   "p:fiscal_cr:1b748437e5aa": "2026-11-29",
   "p:fiscal_cr:3889e667169b": "2026-11-29",
   "p:fiscal_cr:e7e08564c054": "2026-11-29",
-  "p:fiscal_cr:4586221f32a2": "2026-11-28",
   "p:fed_cook:05e88b674be4": "2026-11-29",
-  "p:fed_cook:b37d0f701de9": "2026-11-28",
   "p:h200_china:49023e77f35b": "2026-11-29",
   "p:h200_china:2c2b0d7bbc81": "2026-11-29",
   "p:h200_china:bbe5ab04c998": "2026-11-29",
   "p:h200_china:c7942778b5ac": "2026-11-29",
   "p:h200_china:41722149a968": "2026-11-29",
   "p:h200_china:3cf6969f993c": "2026-11-29",
-  "p:h200_china:1d88da9e0a75": "2026-11-28",
-  "p:h200_china:98580946db52": "2026-11-28",
   "p:ai_preempt:8237a98f2fb4": "2026-11-29",
   "p:ai_preempt:4772fefd67d7": "2026-11-29",
   "p:dc_grid:a9c87f5d81fd": "2026-11-29",
   "p:dc_grid:a011178a860a": "2026-11-29",
-  "p:dc_grid:d9137d67822b": "2026-11-28",
   "p:us_china_truce:df7bfec269f7": "2026-11-29",
-  "p:us_china_truce:1abb55b87f60": "2026-11-28",
   "cd47cebf26cc": "2026-11-29",
   "8a46e3607e5b": "2026-11-29",
   "p:fiscal_cr:6c756c5fffec": "2026-11-30",
@@ -70,7 +43,6 @@
   "p:dc_grid:494f6ed39f8e": "2026-11-30",
   "p:us_china_truce:d5c706b3fd01": "2026-11-30",
   "e732bd220eee": "2026-11-30",
-  "da30a402f1b2": "2026-11-28",
   "1dce68f38523": "2026-11-30",
   "f3ad17a99384": "2026-11-30",
   "4f0353c7288b": "2026-11-30",
@@ -98,7 +70,6 @@
   "p:h200_china:e543110b4d22": "2026-11-30",
   "p:h200_china:042921549f75": "2026-11-30",
   "p:h200_china:b8c12fefcfdd": "2026-11-30",
-  "p:chip_232:93b28c57f49b": "2026-11-28",
   "p:ai_preempt:f02e3d47c30d": "2026-11-30",
   "p:ai_preempt:91000a01c47c": "2026-11-30",
   "p:dc_grid:4bf3fedf0230": "2026-11-30",
@@ -110,7 +81,6 @@
   "b81457ccb635": "2026-11-30",
   "f8ed1be8e44a": "2026-12-01",
   "c51bcd766db4": "2026-11-30",
-  "c50b143a9f25": "2026-11-28",
   "0177c400ca59": "2026-12-01",
   "p:fiscal_cr:4f7a8bd76528": "2026-12-01",
   "p:fiscal_cr:b47c4be7adc5": "2026-12-01",
@@ -131,7 +101,6 @@
   "p:chip_232:1eb4730bf692": "2026-11-29",
   "p:ai_preempt:24bb284c3728": "2026-12-01",
   "p:us_china_truce:1750c1e00c35": "2026-11-30",
-  "p:us_china_truce:404f730b4203": "2026-11-28",
   "4083d4346b80": "2026-12-01",
   "63305ee49ba5": "2026-12-01",
   "48b0cffdf6e4": "2026-12-01",
@@ -238,7 +207,6 @@
   "05cdd2e0da0b": "2026-11-30",
   "8c6234b2035f": "2026-11-30",
   "3f8445762f76": "2026-11-29",
-  "04dc5cdd136f": "2026-11-28",
   "p:fiscal_cr:1de284df790f": "2026-12-02",
   "p:fiscal_cr:e2fdd9e99f38": "2026-12-01",
   "p:h200_china:4d72d7c31201": "2026-12-02",
@@ -1218,9 +1186,101 @@
   "p:dc_grid:7ef89cd23fb1": "2026-12-11",
   "p:us_china_truce:d4cf405766b2": "2026-12-11",
   "p:us_china_truce:27775adc5e1e": "2026-12-11",
-  "p:us_china_truce:de7141ce1ebe": "2026-12-11"
+  "p:us_china_truce:de7141ce1ebe": "2026-12-11",
+  "904997887a3f": "2026-12-12",
+  "cba387928fee": "2026-12-12",
+  "836fa9fce7a2": "2026-12-11",
+  "280a103646c0": "2026-12-11",
+  "3509ec026167": "2026-12-10",
+  "f93168964bba": "2026-12-10",
+  "5c3a0e3046fc": "2026-12-09",
+  "9e4621a978e4": "2026-12-09",
+  "c3f635f1ff31": "2026-12-08",
+  "82206c79d113": "2026-12-12",
+  "23311acbaa53": "2026-12-12",
+  "ebfdca93f59b": "2026-12-12",
+  "74430543dc1d": "2026-12-12",
+  "c93710fa593a": "2026-12-12",
+  "1f3215375db8": "2026-12-12",
+  "d91c1ea728ef": "2026-12-12",
+  "30ab8bb332bf": "2026-12-11",
+  "c6667e4fb1c7": "2026-12-11",
+  "ae6d41a42207": "2026-12-11",
+  "d72ce8c34e96": "2026-12-11",
+  "4fb4240e6c29": "2026-12-11",
+  "6e4adefe53c7": "2026-12-11",
+  "42d86d4d01a6": "2026-12-09",
+  "p:fiscal_cr:737d4974b37a": "2026-12-12",
+  "p:fiscal_cr:6b0c62d4f67e": "2026-12-12",
+  "p:fiscal_cr:8cb03f8b331a": "2026-12-12",
+  "p:fiscal_cr:e91f5dd2430d": "2026-12-12",
+  "p:fiscal_cr:3ca191caac87": "2026-12-11",
+  "p:fiscal_cr:7d33c8fc752a": "2026-12-12",
+  "p:fiscal_cr:eaf03c3da898": "2026-12-12",
+  "p:fiscal_cr:b504684e41af": "2026-12-12",
+  "p:fiscal_cr:01802095f6a6": "2026-12-12",
+  "p:fiscal_cr:963d0aacb6ee": "2026-12-12",
+  "p:debt_limit:61af348d8d59": "2026-12-09",
+  "p:debt_limit:e7715bf6734f": "2026-12-11",
+  "p:fed_cook:81c1383278e4": "2026-12-11",
+  "p:fed_cook:8a07850deded": "2026-12-12",
+  "p:fed_cook:3348a6418b7e": "2026-12-12",
+  "p:fed_cook:ee685394ed80": "2026-12-12",
+  "p:fed_cook:7c72ed06851e": "2026-12-12",
+  "p:fed_cook:2fcd9ab4c7dd": "2026-12-12",
+  "p:fed_cook:5eb6ce0596f6": "2026-12-12",
+  "p:fed_cook:658e6addc214": "2026-12-12",
+  "p:fed_cook:73978a9a2b86": "2026-12-12",
+  "p:fed_cook:274e8fb558ba": "2026-12-12",
+  "p:h200_china:3b8de5b6beee": "2026-12-10",
+  "p:h200_china:3b1a56f6713c": "2026-12-10",
+  "p:h200_china:ebca5cf91785": "2026-12-12",
+  "p:h200_china:f51a6ff22270": "2026-12-12",
+  "p:h200_china:88a1dc3a9ba9": "2026-12-12",
+  "p:h200_china:6c48ccf59a10": "2026-12-12",
+  "p:h200_china:1f10801dac2d": "2026-12-11",
+  "p:h200_china:5822e27da42e": "2026-12-10",
+  "p:h200_china:2435308489f2": "2026-12-10",
+  "p:h200_china:3e732a71ec61": "2026-12-09",
+  "p:chip_232:5cdefd664b9d": "2026-12-11",
+  "p:chip_232:3ae6c2c68153": "2026-12-09",
+  "p:chip_232:6398c8692272": "2026-12-08",
+  "p:us_china_truce:4eb4e5ac441b": "2026-12-12",
+  "p:us_china_truce:7a4bf802ef5f": "2026-12-12",
+  "p:us_china_truce:614e04bdae8b": "2026-12-12",
+  "p:us_china_truce:3dcf52a0d6da": "2026-12-12",
+  "p:us_china_truce:aaeb5caebe2d": "2026-12-11",
+  "p:us_china_truce:96970a645852": "2026-12-11",
+  "p:us_china_truce:c02c9102e770": "2026-12-11",
+  "p:us_china_truce:d0b27582f9d9": "2026-12-11",
+  "p:us_china_truce:09fc583b0941": "2026-12-11",
+  "p:us_china_truce:7d7f1391b007": "2026-12-09"
  },
  "items": [
+  {
+   "id": "4b9cc45a6c98",
+   "topic": "財政",
+   "channel": "行政命令",
+   "zh": "川普簽署支出法案，避免政府停擺。",
+   "date": "2026-12-12",
+   "links": [
+    {
+     "title": "Trump signs funding bill to avoid government shutdown",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5"
+    },
+    {
+     "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
+     "source": "Time Magazine",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTd1TE1BdHVXV0lRUGhieHRjaFFTUDdsOUplUHVYTzZPSWYzV3JfSFdFWG43MEJNTEx2ZEtCWGxseFVxR2w0WWtDUDBPLS1rNk5HaXF4NzJqTnRsXzFnN1lfYXN1VGRLUExOOWlNbktmZjVIbUtCR21MWGw1UlpJc1BOc0x4RE95QUVXZHluNEpvdGNGYU5URFNZdTNSLVdlbG5qVQ?oc=5"
+    },
+    {
+     "title": "Trump signs spending bill, averting last-minute government shutdown",
+     "source": "Al Jazeera",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcXZ3NWhubllNamtBTFR3blVOYWF5dk8teXBmT0doM0JDT1RuY256NDZVUjU0azdKeDVDSHVvOVlhQXFQYVltczVDOHV2YmRBZnl6NFF5c1NNNUNsb004RXdrajMyc3k4a01wS2tBNnc0YklmVnRhRlBBbzVDd1JDLXJBYTdPQ0Y1aUhXQW1uZGlFS3JsU0hsVHpmZmFDdXp6RGFiQ0xEQmpXQUVJ0gGyAUFVX3lxTFBkeXJPamMxN080RG5SaFE0TTBRRkxiWFAyanJUdzhFWnVVV3plbWh5UHo5WUduNlFFdGxqLUdMRFU2cnprUnVjRXhxNlpZMlRkdTV6NTRsQVJ5S2VoUWZKc0tBQWZhOVdjcHNFVmswNjVPSG5vSjh2SjZjMldWd0tqWDlMZjM0c29nNjFiZzBuXy1TbW5XSERXRUJ1MEtfN0dDNHdxT1l6cHNQWkdXel9yLVE?oc=5"
+    }
+   ]
+  },
   {
    "id": "2d1fcac10472",
    "topic": "聯準會",
@@ -1445,6 +1505,20 @@
    ]
   },
   {
+   "id": "7ed6a27494f4",
+   "topic": "聯準會",
+   "channel": "其他",
+   "zh": "川普以電郵向聯準會官員施壓要求降息。",
+   "date": "2026-12-09",
+   "links": [
+    {
+     "title": "Trump steps up pressure for rate cut in email to Fed officials | CNN Business",
+     "source": "CNN",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xTm9vbDhCN2taX0xwQ1JtVWNXM21ERDJZZmZtejFiZU00dXk0SjlDUU9GUTc5U3FiaUYzNlhiU2VicFNiWHB2SnNsN0JXMl9LTjdzOUJEV3BEREZBNGd4U0Q3QUVEdnlpdDU0b2hGdEVPckljdHJwNg?oc=5"
+    }
+   ]
+  },
+  {
    "id": "97bd63dc8ef7",
    "topic": "聯準會",
    "channel": "受訪",
@@ -1522,18 +1596,18 @@
   }
  ],
  "summary": {
-  "hash": "9dee2e3aa3ef",
-  "date": "2026-12-12",
-  "text": "本週焦點：川普連日批評聯準會升息政策「瘋狂」，要求降至全球最低水準；同時宣布美中貿易休兵延長至2027年1月10日，並準備對60個貿易夥伴祭全面關稅。近期關鍵日期為美中休戰協議到期（1月10日）及科羅拉多AI法生效（1月1日）。"
+  "hash": "270a861529e6",
+  "date": "2026-12-13",
+  "text": "本週川普簽署支出法案避免政府停擺，同時批評聯準會升息政策「瘋狂」導致股市下跌。另宣布與中國延長貿易休兵協議至2027年1月10日，並準備對60個貿易夥伴祭出全面關稅。近期關鍵日期為美中貿易休戰到期（2027年1月10日）及科羅拉多新版AI法生效（2027年1月1日）。"
  },
  "suggestions": {
   "fiscal_cr": {
-   "date": "2026-12-12",
-   "note": "多則新聞顯示參議院已通過臨時撥款法案（12月11日），政策可能已進入「兩院表決」階段，下一步為總統簽署。",
+   "date": "2026-12-13",
+   "note": "Trump於12月12日簽署法案，聯邦預算已完成兩院表決和簽署階段，政策進度應更新至「簽署」階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMicEFVX3lxTE80WkNNa3c3ZjhEcURrcmo0dU55eWp4cnNVZDc2a012aGpZNGJubWRvaFlqYzhmamxkNV9MbmRpQlBZY0hHVmdLX0VTWG5ZLU9lM250aHdyWkJRWThSd1VfcF9YZmg0bXhWeDZmbjROS0TSAXZBVV95cUxPSWxGYklCdjh2cEVuTWZQcXBKYzVkY1VzTmVlel9lRTFRUWF0Qk5uRDljMFFQQll4eDN1dTBXeGlWWGNTT3l1WFBIN1Y2SE9WYmJqRURyYnpvZkh1c3RHbW42TWh4TFdwWm14dUItbV9JeG5yM1Jn?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMVI4ZVFJNktReDFmTk5vRUdyTEVuN2ZJNzd3NTcwMW4zeE9BRlVZc1JMMVdMLXZ5MWoxczJHVldXY3lPMTNNVjYzNDhQVXM2ME9oRHRqQ2hyYlJBM2lJdGNMV2FiMU5NRjVTLVhsTW1aVlUwR1UtZU5YUHY1SWVMaE0zTnRncDhKU25jaUFCSG1TOXdFQ1FQR0VHeFJrNzRzbU9kTE1sQm02WVFFeThBOUJjTEZLcGJsLXYtblJLT0QwMHBsT1BWUmowOWJ5T241aTN2MUVlMzU0OU0?oc=5",
-    "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ3AxbHRwODRpRG52Z2hZWHdTZXkyeURCaUs5REUySHg0eDBTaHhsZWNMM2VfQnBlTTdBbEl4YW1HNlRyb05vY2tzR3VZVlNnSks2em9ueVhWdjB4ZUR5dXJWWDFlMmtqMjFrRVpQS2lpZEZoOFY0TVdzVmx4YWZWM0VsRjVySnlQQXRUbkFHUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTy03Zm56NWRzQ3E5R3VRU1ZseEo4LV8zazFKeExRTHdQeHdIeHE4VGtsVkJBUzBSUWJyNmN0TzJhTzVfLXU0U25MQmxpamc4MlY2eVljZWVrWm5GLUVHUW9VV3NhN0JISEZtcHN6MUdmYnFyWGctcEc1cWZSLTJXdF9iYzkya043LTZnUTV5RFBCdnNZQkRMTnFaSC1SMFNRQWw1QVg3czB1RGRkUWRCVEtOQVRCYzZBMHlNLXNWdGc0d0xD?oc=5"
    ]
   },
   "debt_limit": {
@@ -1544,21 +1618,21 @@
    ]
   },
   "h200_china": {
-   "date": "2026-12-12",
-   "note": "美國眾議院國防法案遭否決威脅新的晶片出口管制，同時商務部長誓言加強中國晶片打擊，國會限制法案審議可能面臨延遲或變數。",
+   "date": "2026-12-13",
+   "note": "12月10日Yahoo Finance報導Nvidia CEO向眾議院情報委員會陳述新出口管制措施，顯示國會限制法案審議已進入具體政策討論階段，可能接近表決。",
    "links": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZ2FDUDZsaW43cW00NHVPakxyN242a0FGSjQ3UDVTTXBOeUlDR2RFMnZ1Y2NlSUNZbm80Xy04eV9qYmN1UGRUVXBtSlctOE9JbVhhemhNemNXcHNGQmw3ZERHN2U5VGxzWXJQQy1QUmJ4YlBsZzZXNGpsNS1pUWV5VjVyNVNlZHQ4Q3FibGhKYnlTLWhOUmlTSjJmR0x5b2E5c2FFRm42VGtLS1Y3QWRSUXV5UXY?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNWI4cTk2X01xUE8yQWZtQXFBLTJlX252eEtGN28wRlh2eTFvdEtkZkE2YjdfQUdISzM3UThkbDFUbk1yd3pIMXZmY3VORlp4YkIxT210UzRBVjJvdlVnaUd5SEtkZWJWeF85MDJ6OExJVmV5aDRMMmxpQndXaENOZUR0a2g1aHc?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxPejlJT0VIajZ2Mms0MkxIUV9KMDJMZEtzbDJGWV9oc0x0bUh4N3d4ZVY1eDZVOTNvNU02NWI1UDlfb3NSd1dTSzYzV2MxMHNYZjJidVR0LXE5VUZsZ1lLRzczajFTSkJZMXY4T2Q0dU5DMXJFU2hYaEpWM3dOMmthVzc5WkRPUTFURzd4a2lCUk83ODZQTElOcTBfTnRpUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOT0Zwd04wTGVTX2lhaG5LTGg3c0pQckRYVldiaFliU2xNcnRRaWJyV192UDJpMmJZVXd1OTMzX0tsWWh0endjczlVcE92b2RGNHlBbHB2TFBZYWNjT1JOaERQR0RQSi1vQ3RfUFl0M1VEVzE5UTNXT204bVM0YU5sUkpWaElnVHJIWWc0Z1NxekdZLXRHMnNJWkZBQmNIM3E5UzBpUkJfZGFseWxsUG1zSTRKVXNBVXU2NnFSaHJLdER1bU1YOW5wQWZnZmlLaDJzNkFmVEtoRmdOckJObEZsUEFpcmRvdTlGQnJoNkpTYw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0sxOVFnOTZqSm10YUJic3B4d2Mta1J1azJYMUxXY203QU5WYUdWam04dFA2eWJfRE1tUUN3a1I2TFZDUWwwMWhvRWZVS3FDRDh6QTg1TlJWTzNodUVGZThSUFdQUHNJYTUxNTB4d2pCYWdzMWh0ako4NnV4UTBMMElMZ05HVlFTY1BnWTIxNmFGUGFyejJHak9TdThMR3Y0cGEyQ25xM0F5T1ZvSkk4VzRfU1BUN1lGM0VOYTNTaHI?oc=5",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdV9HMXlXOXdBUzdMeGNpR3RIQjFET29VVjhPeGRvdU84aWlDS042NDN6d0RXTkR2WF9mbHBLZV96M214b0c1NUpvRndkZ0ludlZhZktIVWEtcWc2UHFJSXl1Y3lUNHBGSmlRbC12WV95UmdYX25QU0tCN2ItLURlQjQyMnI0cGNKeHFIbkJKNDJWZ3hyU0hhZk9YSlY?oc=5"
    ]
   },
   "us_china_truce": {
-   "date": "2026-12-12",
-   "note": "Yahoo Finance報導川普表示美中將延長貿易休戰，顯示政策可能進入「延長」階段，而非繼續框架談判。",
+   "date": "2026-12-13",
+   "note": "習近平確認將出席邁阿密G20峰會（12月11日），川普將在峰會期間簽署貿易協議，美中框架談判可能在G20峰會期間取得進展或達成正式協議。",
    "links": [
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTWJTaGF0dDdwcG4zdnZEbkp0djVnRk9VZmQ5X2MwdF9MT1hsSXM2cmtUcDJNMTdVa09uajY5Uy1kVGE3andlZVV1UzBRcTdQTkNwU3NOM1hDRkZWR3hQbHc1Z3JvckFzMjhOV1FxWWFDemJxUjFoSnoyVU5Xd1ZxWk8zcWNlMDNpRWEzdU5jVFFxWEFsdTF2N0sxUEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNb3FNalEyRllxbi1MeE1taUk2UUVHQ2lSRmVMSjF4QVdCcjM2V1VFdVdYYUFSd3ZQaWxiVXBFb1lLTXFUWElodUJQUDJGaGFYbkJxZXc3R2JkWGVPU2Jlbmg4OTNzclNpd2YydWJKcmFRUEtfYVJXNDl1RVFOOFN0bHp2RFZfMzZpdDk5ck13dkNSVHBJTkp0NkYwUmZvTG5SUzQtQUlNdjlGYmUtVTZ1V1VxX29ZNkN20gG4AUFVX3lxTE5ndjE0cUxjWFlsdVJGZVVMQ3d3RGthTmUwOE5kYjdsLWZET1FhMDVVeEt1bkpZQk93SGZoTkUyaG51dzdYcHVTX1VIUzA3ME1mYXBSNWJISG03NFg5TFA3WmhJTHRBcW5lOVdGcTB0S2pTcy1QdloxT0kzZ0VWNk9wa0pCSG1wUDlWVTlfX3VNc2VNajVxOFlxOXRzdU5YYjZuWkhIMkJHY291bS1Bc1lsSHhrNWdYVWo?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGkzMzRER1ZhS2RGM21aRkVPZjJ2WXhxOHpvNTBFYW5rSno5MWUyNXNEb3ZNdzRmakp4dG82UktwWUQ1cUFWeWprQl85NjJRYXZ2aHF0QzduLWNMUkFIOFdsclp6ZUhzMzYzOGxtZTFlMHFoY3BqUVl2Vko0TjFSOXBnMjdkbWloeXBCRk5Sa181bDQ2dVBrUk45eUV4aW85aTJsWjF6ZWZma0RhbG800gG2AUFVX3lxTE9KMVlPQUI3Zjl1aExIblJtN3RST1lGN3FmanBYUG5QYl9KYjZ1OWk4TXNaN3RVb3Exb2kydDFNSFpXVU5NUHBDNmMwWE9wekx4VDRZRjJjUmRfOEdqN1ExUUtvb2tjQUVyRDYtaHNWU1phc21kME1oTHUtUDJIU1Vod0tkSEVzb1lKc1F2dUpMbHZubnlqVk55WmNWazdrZVRmSm8wc1U0NUQtODRHcjBNOFExRDFn?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+    "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeUN1Wk9RejdtTDFFYVIxSHJDOHE4My1QLTNlLUtKLTN5RlQ4b2t0TDFDUXN2c1VEdjNOcHhuQU9qWW14Rlc4YkNSekstOG1zTTJyQklCeHliaVB3U2hLeWhGWGIzZEpIYVlqMVNjSTV4SXdiV08xZFAteFUzbTdBTGFnUmZsR01IRU9sVGNtd2NORG1kd0t1RTlOVXNEbU1vQ1N4NGVmTV9WTHU2WTFGYkgtaG4xQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWG5zMTMzckFsblVpZngtZG9TckRPeHRUNlkzZWx4cTJRZndJd1pVYWZ0bUpYOE1OanhQN29MMUptRzFjWjQ2MUVHSGRYTEdJNk1UdkduOC12bXZFWTVTaWJaVWtVTTFZVnBJdjRxRC1MeHBhRjQwaHMydUV0Um1kZGQ5QXRLS3BJbTVtdHFkZG94UUpGZzE1bklYUE9BUk9oWklvbW1pTFlhVXUydXhOSHJXMjQ?oc=5"
    ]
   },
   "dc_grid": {
@@ -1579,14 +1653,14 @@
    ]
   },
   "fed_cook": {
-   "date": "2026-12-12",
-   "note": "多則新聞報導白宮委員會聽證會即將進行（2026年12月11日），表明下一階段「白宮委員會調查結果」已有具體日期，政策進展到聽證會階段。",
+   "date": "2026-12-13",
+   "note": "Hoodline報導白宮聽證會將於12月14日舉行，顯示白宮委員會調查結果聽證會的日期已確定。",
    "links": [
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWFk1bjFXc05Fa2pMQUJBOUxhN1BPU0s5ZHdtMFFLYWRTZ0pfTkZfLW5EOUlhVmZwS3o4dzZEUjV4ZGJZMmh4WWZlbDJ1a1hHY0tHTFdZQTdQd2JKYmotN1JPNHJKWFVQVEdVOGVnR3I0QWlaTzVsNHZBZU9yajJjM0dKTF9VV2p0c29iVzFmaV9rcnhVMlhyeWM4amJWczdDUnM2Rm5Ta09lZ3h1di1RakRXUk1SbFJBMlNMV0t1NzJOc1MwSFpQclUwME1MU3lMTnc?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFV6ajJXdjZOV1ZrbFJ1WlZVOXlnVHdEcUdRSUp4QzFvaGNFbzAwMC1DeVpQNHlDVXBmUEhiZGpmWThsOGtad3FuWkVWMmJzM2RYOUV4Z0pTdVB5Rlcwb19MSFBqdm56OXNIdVUzaWM3REtJT01PXzE5UXk0RXpaNVRxRDhESlpmRVhtTlhkYjQ1NEc5YjZxOFNpSXN6QU5FT2RYejZNV0R1OUxOWl8xYmNZckJURWlLdGo2X3ZQNA?oc=5",
-    "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcW9vdXR4VnlweEo1MGNEcmZfQmhyM29xclFLalp2UUJkTmpJS1FQZ0h2THFpUXhidFpoZTYzSHhqaWJYRV9BWG9hR1lfNnBWeEU5MDZuX3VPSEVUUUJtWTd6MndOVjlGVzIxaTNQaUFjOXlkbTdWSVl3ZEE5MUM5YnFHRldBUXF6bDlta29adWVNbm55Q1BFNnRLVXp3LU96SUh1b1JaYTVwd1ZDMHMzc3ZURXF2Zw?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcTQ5ZEF2Um9jaUtiVVlNT0U1Nk8zUWN3aVhaV3BVVHlVcHNTODJUT2w0Rzk5dVl0YjZxTEI5NDBmc1Y1VFI4Z0hITzVVMTREUmlQek1KaVVvNnJXSEdzMjJDb3o0dW9adkJBV1cwZUVFenNSNVlyYVZBUVVhUkUxWHBNcl93SkxjeHQzWE16aDFSM1NNcWdWSHJxVGVUY2J0UVVXcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSGJkc191SVhKalFibE5VcDJaVXQzM1AzUEFPVjlDVXdiMWN3Z1JWQTBBTWMtSEY3a1hwSzR5ZGswSEJBV0ZTZ3JoMzAxNEpOR3lhVkhLeHd0LU01SE1oUVZxNGVMNGlWb0ExMjlWUDRycDVfWnF6UUNIcDAzZG1HUWgxdkd0d19XOVFYUlJxVzltZ29VTTVkMWo4WjdOcTZGRHc?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkltblhDWVhEbE9CblFHNHlxbmZZeThxeHdaTTR2WmxGYnRmTy1GZ0NESlBTbTY3Z09JbWFuZ2RqWFo2WlFJbEo4R3ptcHhGWXFyTnozSUVYUzhqdkVYQm9MaENXVE10OExJZG44bDVCUnU5YkM2YVlXUkFTZzJkNnAzM0xxTDlGYUQ3N2luVHJhdmxOMWlrQ1FKa1d2b016ZnMwZw?oc=5"
    ]
   }
  },
- "at": "2026-12-12 07:15（台北）"
+ "at": "2026-12-13 07:11（台北）"
 }
