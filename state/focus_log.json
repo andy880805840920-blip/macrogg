@@ -1,107 +1,5 @@
 [
  {
-  "at": "2026-11-25T15:43+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "pce",
-   "gdp",
-   "claims"
-  ],
-  "locks": [
-   "pce"
-  ],
-  "clusters": [
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Trump announces new tariffs, undeterred by midterms defeat - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "US inflation rises further in October - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "BOJ’s Faster Inflation Indicator Backs Case for Another Hike - Bloomberg"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "US proposes higher tariffs on Brazil imports, including 10% duty on aircraft - Reuters"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "China Dismisses US Tariff Prospect as ‘Political Maneuvering’ - Bloomberg"
-    ]
-   },
-   {
-    "score": 11.5,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+1.5、熱度+4（有內文）",
-    "titles": [
-     "Fed’s preferred inflation gauge accelerated to 3.8% in October, raising the 2027 stakes for the central bank"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed policymakers at odds over causes of high inflation - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 3,
-    "why": "主角+4、時效+2、熱度+4（有內文）",
-    "titles": [
-     "通膨熱加新關稅 那指開盤崩近4%",
-     "〈美股早盤〉AI賣壓、通膨與關稅夾擊！那指跌逾4% 台積電ADR挫逾7%",
-     "Dow Craters Over 1000 Points, Nasdaq Slips 4% As AI Trade Unravels – Investors Digest PCE Inflation, Fresh Tariff Proposal"
-    ]
-   }
-  ],
-  "background": [
-   "通膨熱加新關稅 那指開盤崩近4%"
-  ],
-  "main": "創近3年新高！美國10月核心PCE超預期年增3.3% Fed下月升息箭在弦上",
-  "main_why": "鎖定事件 pce",
-  "second": "Trump announces new tariffs, undeterred by midterms defeat - Reuters",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 229 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 214 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "美國10月核心PCE年增3.3%創近3年新高市場押注12月升息"
- },
- {
   "at": "2026-11-25T23:15+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2704,5 +2602,111 @@
   "at": "2026-12-12T23:11+00:00",
   "mode": "weekly",
   "result": "Warsh 頂著川普壓力再升息一碼，殖利率曲線逼近倒掛"
+ },
+ {
+  "at": "2026-12-13T23:13+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed’s Kashkari Says Officials Will Work to Bring Down Inflation - Bloomberg"
+    ]
+   },
+   {
+    "score": 11.5,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+1.5、熱度+4（有內文）",
+    "titles": [
+     "Fed's Warsh may not be able to avoid the Cook case much longer"
+    ]
+   },
+   {
+    "score": 10.5,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+0.5、熱度+4（有內文）",
+    "titles": [
+     "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "聯準會緊縮推升美元攀21個月新高 金銀等貴金屬承壓下挫"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "甲骨文美光財報來襲！Fed升息衝擊美股　AI交易能否扛住新一輪考驗？"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "外媒曝本週日本將升息1碼！消息人士曝日圓匯率關鍵數字"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters"
+    ]
+   }
+  ],
+  "background": [
+   "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "UBS Expects Two Further Fed Rate Hikes in Early 2027 but Forecasts 15% S&P 500 Earnings Growth",
+   "台美關稅談判 提升台灣供應鏈地位 鄭麗君：2025到2028年美對台採購投資逾15兆"
+  ],
+  "main": "Fed's Kashkari says he is not seeing signs AI industry is a bubble - Reuters",
+  "main_why": "最高分",
+  "second": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 239 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日、週一），請改寫成月/日"
+    ],
+    [
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "出現材料裡沒有的數字（4000、600、4600、15.1）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
+     "主軸 178 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ],
+    [
+     "正文寫了媒體名稱（Reuters），來源會列在下方，直接寫事實"
+    ]
+   ]
+  },
+  "supp_dropped": [
+   "12/13（美國時間）本週美國將公布通膨…：用了相對時間"
+  ],
+  "result": "Cook案聽證逼近 Warsh 恐面臨去留抉擇"
  }
 ]
