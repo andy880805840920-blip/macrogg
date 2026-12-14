@@ -1321,7 +1321,46 @@
   "p:us_china_truce:57b6f77ad06d": "2026-12-13",
   "p:us_china_truce:3a4a44eb740d": "2026-12-11",
   "p:us_china_truce:d4e62399aeef": "2026-12-11",
-  "p:us_china_truce:bdbbc52be2cb": "2026-12-10"
+  "p:us_china_truce:bdbbc52be2cb": "2026-12-10",
+  "bc1f0c1a4d9a": "2026-12-11",
+  "5da7af754a97": "2026-12-14",
+  "1569742e2274": "2026-12-12",
+  "p:fiscal_cr:0685a154d552": "2026-12-14",
+  "p:fiscal_cr:12788e1fb8a8": "2026-12-12",
+  "p:fiscal_cr:0ee369a2095c": "2026-12-12",
+  "p:fiscal_cr:21604f7a4079": "2026-12-12",
+  "p:fiscal_cr:544483233ad3": "2026-12-12",
+  "p:fiscal_cr:354c0ef12d70": "2026-12-12",
+  "p:fiscal_cr:e81f5646c4ea": "2026-12-12",
+  "p:fiscal_cr:bb5e092e820e": "2026-12-12",
+  "p:fiscal_cr:c0469211608f": "2026-12-11",
+  "p:fiscal_cr:116e0ab3f493": "2026-12-11",
+  "p:debt_limit:a0371d95b5c8": "2026-12-14",
+  "p:fed_cook:3f3ef164ec81": "2026-12-14",
+  "p:fed_cook:f49b7ed2c72b": "2026-12-14",
+  "p:fed_cook:658800d9a7ef": "2026-12-14",
+  "p:fed_cook:243240e8c5eb": "2026-12-14",
+  "p:fed_cook:9f6823b39e2f": "2026-12-14",
+  "p:fed_cook:a687f8fcf39f": "2026-12-14",
+  "p:fed_cook:13032fe2367c": "2026-12-14",
+  "p:fed_cook:a4035be5869f": "2026-12-14",
+  "p:fed_cook:4ed8ece8fe95": "2026-12-14",
+  "p:fed_cook:c1f4320f5ba2": "2026-12-14",
+  "p:h200_china:f8240fd4a9c3": "2026-12-14",
+  "p:h200_china:0e062322ccfd": "2026-12-14",
+  "p:h200_china:2d8d2f9b9523": "2026-12-14",
+  "p:h200_china:cc706dd35a93": "2026-12-14",
+  "p:h200_china:cbabbe2a5602": "2026-12-08",
+  "p:h200_china:b15e1d3c06e1": "2026-12-07",
+  "p:h200_china:dcebde5d7774": "2026-12-07",
+  "p:h200_china:776a8e698a85": "2026-12-07",
+  "p:h200_china:14b5016b2d89": "2026-12-07",
+  "p:chip_232:c8a979efedd7": "2026-12-14",
+  "p:ai_preempt:29bc594ddda8": "2026-12-14",
+  "p:ai_preempt:652ccbb0dc3d": "2026-12-14",
+  "p:dc_grid:85ea3ad19d6d": "2026-12-11",
+  "p:us_china_truce:3ff3710a788c": "2026-12-13",
+  "p:us_china_truce:4fd15122d44d": "2026-12-09"
  },
  "items": [
   {
@@ -1646,11 +1685,11 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2026-12-14",
-   "note": "Trump於12月13日簽署暫時撥款法案，將政府停擺期限延至2027年3月，政策已進入「簽署」階段，下一步日期更新為2027年3月。",
+   "note": "多則新聞報導國會於12月12日通過繼續撥款法案（3個月期限），暫時撥款階段已完成，政策進入協商階段，下一個暫時撥款到期日應為2026年3月中旬。",
    "links": [
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
-    "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQ1U4d05HQXk4ZFgxYzNFbjRuWGJkUml1WVFOM2lXc1JBYXRYSFFXT2VUSGlya1pMY20ycHQwbjNNWWFmbjdHcEFQa2RPSGxmaEgzaFVUem9DRUxsTnFZS1llVWE4TWhiOGE3WXQtVnRuRVJEaUtkdkJLeUE1YlNEbTI0VXdJUUdld1pSV3hfTDg3SDBLc05SUE1ZM1RsQWhnRmhjLXh6SFVtYi1uUXJVdHN6MXVjc3RhNVY1YTQ1X1RLNExBZG5QY3A3Wml6ZFBvajA0U1VDdUd0cWYtMFVCVXpvaWtZMUs5ZHI1VlF1X3VtdTNEb2c?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNTlPRzdSNHQ2a1VOQjBPdjVsWTByNG9kN3M3UDhvT090M2R4MmhSRVhrUGFjclpWdHRqZzg4d000Y0MwZHNRRGdBaVBiR0s3MzFrWXoyT2J0RlNKUVA0MmhXMnlVaE4yakNyai1kSWJVX3Z4M3J3cGJDS0lBc3hIZjM3bEF1cTZERlBZ?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQNUJOSkJYUVV6U2FyQmdmZXZyZHA2VFl6QWxvakhOdnlQZ3N1WXFkZmxTbS1tWTVWdXZocExubUwtRUFYVXBZdWdXcUYyNGloejlMZWNNYmE4bTRMUDJhcGgzMUIyMkJIQWItUjNpTTVKdkNEVDZ0blpuMU53bGFIUm15WkVYVzl6dFFTazZNclI3NS1uU1lkUnBEaTQ0bVk?oc=5",
+    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSHBVZ3lqb09RWU1Tejc3OF9mSE84d25Rb0lUdEZ0enJKb1REMVp2MWRiRkN5c0V4RGNDS1BQNTBCS1dvSGc2NTNydjRVZWp3SU1HelE4OFdTcHl0bHNLd1Z6T3lBVUJZbDI4RFFJdEdPSk50TG1KenYzQmRuS2NXNHlpLWJRWTgy?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hSGRKWXRjMjJ5ekl0dlBPNnV0WThYTndqNk1FQnJ4VzIxVGdUcXRXVU5Cdmd4X2V0WVhvaXNRNXBNOFZ4T3Q0V3NlR3hxSFM3MmNWMXhhdGUtbHlLQnRxQ0dwTFk4LWZseHNsZncwTmgwV1Z4d2R4RmtB0gF_QVVfeXFMTkNodmI1MkVVQVJMVmNjYUFMXzFORC1venlmdEEzT2x2WmNQTHF0WEFJa2dNc2QzcUphOVRtSld3ODl4aHdDV3JIUXlPOS01TDhKMXJ1dXd0QTBLZGxQUEFvVmlfQ3lLOVN4bHRrRkVzcWxMNWNQTWhrVjZpUkZ2VQ?oc=5"
    ]
   },
   "debt_limit": {
@@ -1663,11 +1702,11 @@
   },
   "h200_china": {
    "date": "2026-12-14",
-   "note": "多則新聞顯示國會正推動對H200出口管制的行動，包括參議院可能傳喚內閣領導人作證（12/14 Azat TV），以及涉及晶片走私到中國的刑事起訴（12/9-12/10），這些都表明「國會限制」階段的審議已進入更具體的執行和監督階段。",
+   "note": "12月14日參議員提出Nvidia晶片出口管制提案，顯示國會限制法案可能進入更具體的立法階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmRVelZoQURTcUs1a0dBdGFlN0ZGV1kzcUJBMTJoOUFmZFJ3R2xnQzFqUGFTcUtSdXBvUWxqcFFnQU91bnpYTXNUaWp6MW1McEhuR1BiVG8waWxFcEpwd2VjSkZ4UHZ3dVFpamZVaEdVQ1BBSnNlYzN0dVZCUy1KUE9UTjRNNUF0bWtrZS12Ujl0ampzR0RyLTQwMjB4U0U?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzBLNUdGb1lMY0lpV3hjUllKQmRPZGpqZHJjeVBqR19zTWRwMmNlTkhJdFVzTWtlWHZsanNKbWhsdGJ2NThuZnN2R0U4dHdjM1E1Szd0N2NydjJ4QjlKci1vdEhFby1yS0c2RmlPazZTQVczZ2xNLW5aemIzNDNGbTZLN2U5OWMzT1lZ0gGQAUFVX3lxTFBhNjE5NVJnVWM4V3hkR0dFTEREdmJDRE92OUhRbTNtNDRuOFdEMTI1ZGYtVmhOVlBVbDM4eldmS2RNS2VPMklnMFpCdGFhUS1XR1lLTVBMNkN2QjhlTWFTUi1uSkhwQ3IyQ29rY0YwVzI3cEgzVnlUWUw1ZGpKVUZnT0E1S2NTcGdUNDhTeXR6cA?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTmVBSk8yelM1LWw2TzdiQWpOSWNiam9lRnhpbXZqWlVJdzVKWDdxYjJ1MDVqeHpMVERTb0xDQndfdWoydzk5SURpTmktT3RPWTd0c2pxaDQtbkpLN1FDN0VyTnhVU2F6dlBDZ2pqUVBpMzV0cWxPc1VMUURZNVp4bFZESmVKdENqODJpaTdxbU0?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTkNhRnhOQXdqQ2dqMnhwZ0VzUUI2V1puZjkwcFhoMHM5MEFONTh4Y3MxM0hmUDIta2Y5ZThCYjZDMjRacnQwb0kxR2psMGcwXy1QeHRYQkVjaExfUHMtdTNUX0U1dU03MEswTFo0TTVmdGJ5X2l3R1VlcVJwZlU2NlFqWE9wS3NySUg2WG54Qk9UY2hKRTRlVEdVWGxXd0xzdEhFdkZlX1pYRFlnaEpVZU9SaXg5UU0teVBqTnhTZngxdUs5?oc=5",
+    "https://news.google.com/rss/articles/CBMifkFVX3lxTE54elV4UWh2dUlCZmF1bXc2ZW54VG8wc0hPTUZBUWRQbWZiY2cwXzRtRi1GUkhoUE9sU0c2NkZER0tqOWs3enZOV3ZsNTNTSjhBT0hwbDRKcG03RG5FTHlnX3JvS19DS2dlczlJZ1ZYdzVuNGJ1QVNsOGIwSFNodw?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOalhkRWNmMjl4QnNRTHFFYXpWV0lVY2RvODZnOEdRYTlDY2p1djVEYXBSa1BBbjFzbFBPYlg0RjNUZ1hEdG1wcXVZaVNOWWlBOU0yczMzZzlxbUhnRVpTZVQ3UHEyaDhUalEwZ1pHTVZPWEQ1aEhXMkNxODZwOTJyM0hCQXktd1BPU2VnTjBLWnNYWmNHbW9nRG1hNk5UYTRJQUVVSTNubVNSR216SExYbnhyOS01dU9wUTRVdW5tWlFSRzUweUxjTEtKb1daNUMyZkZIU3gzRUFvZ1JKdkM4?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1699,13 +1738,13 @@
   },
   "fed_cook": {
    "date": "2026-12-14",
-   "note": "多則新聞顯示白宮聽證會已排定進行（12月11-13日），標誌著白宮調查進入具體聽證階段，可能即將進入「白宮委員會調查結果」階段。",
+   "note": "多家媒體報導白宮聲明DOJ對Cook無刑事調查，顯示白宮調查階段可能已完成，下一步應為白宮委員會聽證會決定是否解職。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNdS01Y3ZvQWRWVjVXUlhwNmhDRU1lUTVmTWdMbFc5Q1JZT0dKRVV1ODZqcDlRSldTMHI0UUJXM1dvb1ZVNHVPaU13UzJuQ0VqVGJtcUczellsS1Z6ZjUySmtZdG80cVQ1VWJnelZhTF9icGlRT1V1QlJ6U1QzSlMtT0NqYnk0NVF5UUHSAY8BQVVfeXFMTnRCWXdQVDBLczI0c256dXVZeEtFU1E0a1JTOGxmZTQtVGh2emR6bmFEQU1ZSHZlLWxXVnFLS0RsZXFqbGFHQ1J2Q0p5M0ZoTVhqTklHUC05SzFraWJqZUlNVTdYeWU0dmljLVlTTkZIay1GUG9KT2RjQktyNEYxWEdmNDItVFNOSzZPUTdPVEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PT2NrMVRIZGFfRjRVUXFVRXk3T1RDdXZVakM5ODE5aVJhMUd6V21IWm5ucXhFdkhXb3UwMkdza3BGYTNHa0JfSi1OTlZmeGxXVTExLVVrem1GRVU?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tUURWOXZLQk5kM3RmWUxvSGtUMjRNVHdJWDdoLS13V1Q4TDZiVFhTRGZCTk1TRnUzWEZ4bVppX1BIdmZVOGhlN2lBZ1lCUFhtTHV5TXllLWVvNU1BT3lYNFhDcDZoU1dwa3ZYVHJ2LVZrT2lp?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGEycHZCOGFYX3JxbEg2SGVDZ3VIemI0U1hfVTlZWUJXXzJFTEtTUnhiX0VlTXh3RjFKSm9ZajFvTmtBeFRQYVZ1NHVYOXBNY3JiTEc2N2tveTdfUlN1Y3MwcF9rV2tXOHhXQWVuNFI1Q1ZIVExDNW5nakxIOHNjRHdMMnVIeGpNQVd2UGtFaURtUktmeTY0NnNNdjhadVlqSnNydnRpTmZWR2gyZFVSa0hxcXg?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSUdTVkRJQWF6UVRfMklWVFlNUW9vaks5cXFVdFViWXNYcmlTVjNHdUdvVlNkVnJIN1BOLWtkNDZqWnc4N2ExYjFGZUFGNHh2ODF5bDI5NUdBRWlQVmg5eVpPMTlweHRfaXM5RFJYejExZ2FkVjQ4cUMtdG15TkoteHFIVGQ2aEZDNXlMYW1hMzJpVllpT1ZodkYxQ1FYSjc3czN0WXh6WVQ4SkZhdWRPMVRGLWJtNGtGa3prYUJ4ajhmMGFNUG5oSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR3RuYW5YSzhESWlmelBTX01vVHJJeHR5ZmhGUGFtdThjR1FwVzE1VWRRYzF3ekx4VE9KSERiQWxLWndXbjFPU0c0NlB4OE5GMko4VmRweGZhMmFjaGxsQ2FEeURwOHFMWmhrWGJ1eWNURUE4NXo1QVZYcEFqdzFXbzU0LUJGUTBYamtveldSNlphUHpfV19J?oc=5"
    ]
   }
  },
- "at": "2026-12-14 20:11（台北）"
+ "at": "2026-12-14 22:16（台北）"
 }
