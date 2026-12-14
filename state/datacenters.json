@@ -1181,179 +1181,6 @@
      }
     }
    },
-   "IN": {
-    "lvl": {
-     "2024": {
-      "mw": 0.0,
-      "h": 0.0
-     },
-     "2025": {
-      "mw": 626.0,
-      "h": 471450.2273875695
-     },
-     "2026": {
-      "mw": 1388.0,
-      "h": 1404583.1227892877
-     },
-     "2027": {
-      "mw": 1733.0,
-      "h": 2421258.211217787
-     },
-     "2028": {
-      "mw": 2966.0,
-      "h": 4890050.530570995
-     }
-    },
-    "sites": [
-     {
-      "name": "Google Fort Wayne",
-      "owner": "Google",
-      "users": "Google DeepMind",
-      "now_mw": 173,
-      "now_h": 383022,
-      "end_mw": 863,
-      "end_h": 2940879,
-      "end_d": "2028-06",
-      "ms": [
-       {
-        "d": "2024-03",
-        "mw": 0,
-        "h": 0,
-        "f": false
-       },
-       {
-        "d": "2026-12",
-        "mw": 173,
-        "h": 383022,
-        "f": false
-       },
-       {
-        "d": "2027-03",
-        "mw": 345,
-        "h": 823648,
-        "f": true
-       },
-       {
-        "d": "2027-08",
-        "mw": 518,
-        "h": 1399697,
-        "f": true
-       },
-       {
-        "d": "2028-01",
-        "mw": 690,
-        "h": 2066700,
-        "f": true
-       },
-       {
-        "d": "2028-06",
-        "mw": 863,
-        "h": 2940879,
-        "f": true
-       }
-      ],
-      "note_en": "Estimated operational date of Building 2.",
-      "note_d": "2026-12-01",
-      "note": "第2棟預計投入運營日期。"
-     },
-     {
-      "name": "Anthropic-Amazon New Carlisle",
-      "owner": "Amazon",
-      "users": "Anthropic",
-      "now_mw": 1037,
-      "now_h": 818428,
-      "end_mw": 1925,
-      "end_h": 1746038,
-      "end_d": "2028-03",
-      "ms": [
-       {
-        "d": "2024-02",
-        "mw": 0,
-        "h": 0,
-        "f": false
-       },
-       {
-        "d": "2025-06",
-        "mw": 398,
-        "h": 300152,
-        "f": false
-       },
-       {
-        "d": "2025-12",
-        "mw": 626,
-        "h": 471450,
-        "f": false
-       },
-       {
-        "d": "2026-03",
-        "mw": 910,
-        "h": 685912,
-        "f": false
-       },
-       {
-        "d": "2026-10",
-        "mw": 1037,
-        "h": 818428,
-        "f": false
-       },
-       {
-        "d": "2028-03",
-        "mw": 1925,
-        "h": 1746038,
-        "f": true
-       }
-      ],
-      "note_en": "Buildings 17-18 are operational. This is an estimate based on a rule of thumb of \"operational 5 months after roof is complete\", assuming the roofs took one more month after 2025-12-23. Also added four more months to account for commissioning and adjacent cooling units not being complete yet.",
-      "note_d": "2026-10-19",
-      "note": "Buildings 17-18 運營中。基於屋頂完成後5個月運營的估計，另加4個月用於調試。"
-     },
-     {
-      "name": "Meta Jeffersonville",
-      "owner": "Meta",
-      "users": "Meta",
-      "now_mw": 178,
-      "now_h": 203133,
-      "end_mw": 178,
-      "end_h": 203133,
-      "end_d": "2026-06",
-      "ms": [
-       {
-        "d": "2024-02",
-        "mw": 0,
-        "h": 0,
-        "f": false
-       },
-       {
-        "d": "2026-06",
-        "mw": 178,
-        "h": 203133,
-        "f": false
-       }
-      ],
-      "note_en": "Building 1 and 2 are operational.",
-      "note_d": "2026-06-04",
-      "note": "Building 1 和 2 運營中。"
-     }
-    ],
-    "add": {
-     "2025": {
-      "mw": 626.0,
-      "h": 471450.2273875695
-     },
-     "2026": {
-      "mw": 762.0,
-      "h": 933132.8954017182
-     },
-     "2027": {
-      "mw": 345.0,
-      "h": 1016675.0884284994
-     },
-     "2028": {
-      "mw": 1233.0,
-      "h": 2468792.319353208
-     }
-    }
-   },
    "OH": {
     "lvl": {
      "2024": {
@@ -1361,20 +1188,20 @@
       "h": 232693.2794340576
      },
      "2025": {
-      "mw": 875.0,
-      "h": 844582.4002021223
+      "mw": 1105.0,
+      "h": 1118457.261243052
      },
      "2026": {
-      "mw": 1662.0,
-      "h": 1757512.8852956041
+      "mw": 1819.0,
+      "h": 1949401.9706922688
      },
      "2027": {
-      "mw": 2439.0,
-      "h": 3113726.9833249114
+      "mw": 2992.0,
+      "h": 4352403.890853967
      },
      "2028": {
-      "mw": 2852.0,
-      "h": 3947237.0389085393
+      "mw": 3251.0,
+      "h": 5010562.051541182
      }
     },
     "sites": [
@@ -1382,70 +1209,76 @@
       "name": "Meta Prometheus",
       "owner": "Meta",
       "users": "Meta",
-      "now_mw": 676,
-      "now_h": 770146,
-      "end_mw": 1022,
-      "end_h": 1164337,
+      "now_mw": 833,
+      "now_h": 962035,
+      "end_mw": 1421,
+      "end_h": 2227662,
       "end_d": "2028-07",
       "ms": [
        {
-        "d": "2022-04",
-        "mw": 0,
-        "h": 0,
-        "f": false
-       },
-       {
         "d": "2025-10",
-        "mw": 76,
-        "h": 86624,
+        "mw": 306,
+        "h": 360499,
         "f": false
        },
        {
         "d": "2026-01",
-        "mw": 368,
-        "h": 419442,
+        "mw": 544,
+        "h": 631768,
         "f": false
        },
        {
         "d": "2026-08",
-        "mw": 471,
-        "h": 536343,
+        "mw": 646,
+        "h": 748669,
         "f": false
        },
        {
         "d": "2026-11",
-        "mw": 676,
-        "h": 770146,
+        "mw": 833,
+        "h": 962035,
         "f": false
        },
        {
         "d": "2027-01",
-        "mw": 740,
-        "h": 843092,
+        "mw": 897,
+        "h": 1034981,
+        "f": true
+       },
+       {
+        "d": "2027-02",
+        "mw": 995,
+        "h": 1146601,
         "f": true
        },
        {
         "d": "2027-04",
-        "mw": 804,
-        "h": 916038,
+        "mw": 1059,
+        "h": 1309073,
+        "f": true
+       },
+       {
+        "d": "2027-05",
+        "mw": 1213,
+        "h": 1699629,
         "f": true
        },
        {
         "d": "2027-07",
-        "mw": 868,
-        "h": 988985,
+        "mw": 1277,
+        "h": 1862101,
         "f": true
        },
        {
-        "d": "2028-07",
-        "mw": 1022,
-        "h": 1164337,
+        "d": "2027-09",
+        "mw": 1421,
+        "h": 2227662,
         "f": true
        }
       ],
-      "note_en": "Socrates South and Socrates North gas power plants are fully operational, enabling the operability of Buildings 11-12 and 16-21. This completes the 2 sets of 6 tents associated with Socrates South and Socrates North. This is based [on](https://dis.puc.state.oh.us/CaseRecord.aspx?CaseNo=25-0188-EL-BGN) [documents](https://dis.puc.state.oh.us/ViewImage.aspx?CMID=A1001001A25E29B42006E01696) [stating](https://www.williams.com/wp-content/uploads/sites/8/2025/03/Socrates-North-Fact-Sheet-Final-1.pdf) \"late Third or early Fourth Quarter of 2026\", \"late 2026\", \"November 2026\", \"third quarter of 2026\".",
+      "note_en": "We estimate Socrates South is fully operational, enabling Buildings 11-12. Socrates North is partially operational: thermal drone footage from [RAAD](https://raad.com) on 2026-12-01 shows 3 Solar Titan 130 and 1 Solar Titan 250 turbines running (~73 MW of nameplate capacity, about 36% of the plant's 200 MW rating), enough partial power for about 2 of the 6 tents in Buildings 16-21. Williams' [Q3 2026 10-Q](https://www.sec.gov/Archives/edgar/data/107263/000010726326000036/wmb-20260930.htm) expected Socrates North in service later in Q4 2026. We estimate EdgeConneX's Phase I (Building 32), a war",
       "note_d": "2026-11-30",
-      "note": "Socrates South和Socrates North燃氣電廠已全面運營，11-12棟和16-21棟建築可正常運作，完成2組6帳篷。"
+      "note": "Socrates South 已完全運作，啟用第11-12棟。Socrates North 部分運作：4台Solar Titan風機（~73"
      },
      {
       "name": "Meta Bowling Green",
@@ -1684,20 +1517,193 @@
     ],
     "add": {
      "2025": {
-      "mw": 485.0,
-      "h": 611889.1207680646
+      "mw": 715.0,
+      "h": 885763.9818089944
      },
      "2026": {
-      "mw": 787.0,
-      "h": 912930.4850934818
+      "mw": 714.0,
+      "h": 830944.7094492167
      },
      "2027": {
-      "mw": 777.0,
-      "h": 1356214.0980293073
+      "mw": 1173.0,
+      "h": 2403001.920161698
      },
      "2028": {
-      "mw": 413.0,
-      "h": 833510.0555836279
+      "mw": 259.0,
+      "h": 658158.1606872156
+     }
+    }
+   },
+   "IN": {
+    "lvl": {
+     "2024": {
+      "mw": 0.0,
+      "h": 0.0
+     },
+     "2025": {
+      "mw": 626.0,
+      "h": 471450.2273875695
+     },
+     "2026": {
+      "mw": 1388.0,
+      "h": 1404583.1227892877
+     },
+     "2027": {
+      "mw": 1733.0,
+      "h": 2421258.211217787
+     },
+     "2028": {
+      "mw": 2966.0,
+      "h": 4890050.530570995
+     }
+    },
+    "sites": [
+     {
+      "name": "Google Fort Wayne",
+      "owner": "Google",
+      "users": "Google DeepMind",
+      "now_mw": 173,
+      "now_h": 383022,
+      "end_mw": 863,
+      "end_h": 2940879,
+      "end_d": "2028-06",
+      "ms": [
+       {
+        "d": "2024-03",
+        "mw": 0,
+        "h": 0,
+        "f": false
+       },
+       {
+        "d": "2026-12",
+        "mw": 173,
+        "h": 383022,
+        "f": false
+       },
+       {
+        "d": "2027-03",
+        "mw": 345,
+        "h": 823648,
+        "f": true
+       },
+       {
+        "d": "2027-08",
+        "mw": 518,
+        "h": 1399697,
+        "f": true
+       },
+       {
+        "d": "2028-01",
+        "mw": 690,
+        "h": 2066700,
+        "f": true
+       },
+       {
+        "d": "2028-06",
+        "mw": 863,
+        "h": 2940879,
+        "f": true
+       }
+      ],
+      "note_en": "Estimated operational date of Building 2.",
+      "note_d": "2026-12-01",
+      "note": "第2棟預計投入運營日期。"
+     },
+     {
+      "name": "Anthropic-Amazon New Carlisle",
+      "owner": "Amazon",
+      "users": "Anthropic",
+      "now_mw": 1037,
+      "now_h": 818428,
+      "end_mw": 1925,
+      "end_h": 1746038,
+      "end_d": "2028-03",
+      "ms": [
+       {
+        "d": "2024-02",
+        "mw": 0,
+        "h": 0,
+        "f": false
+       },
+       {
+        "d": "2025-06",
+        "mw": 398,
+        "h": 300152,
+        "f": false
+       },
+       {
+        "d": "2025-12",
+        "mw": 626,
+        "h": 471450,
+        "f": false
+       },
+       {
+        "d": "2026-03",
+        "mw": 910,
+        "h": 685912,
+        "f": false
+       },
+       {
+        "d": "2026-10",
+        "mw": 1037,
+        "h": 818428,
+        "f": false
+       },
+       {
+        "d": "2028-03",
+        "mw": 1925,
+        "h": 1746038,
+        "f": true
+       }
+      ],
+      "note_en": "Buildings 17-18 are operational. This is an estimate based on a rule of thumb of \"operational 5 months after roof is complete\", assuming the roofs took one more month after 2025-12-23. Also added four more months to account for commissioning and adjacent cooling units not being complete yet.",
+      "note_d": "2026-10-19",
+      "note": "Buildings 17-18 運營中。基於屋頂完成後5個月運營的估計，另加4個月用於調試。"
+     },
+     {
+      "name": "Meta Jeffersonville",
+      "owner": "Meta",
+      "users": "Meta",
+      "now_mw": 178,
+      "now_h": 203133,
+      "end_mw": 178,
+      "end_h": 203133,
+      "end_d": "2026-06",
+      "ms": [
+       {
+        "d": "2024-02",
+        "mw": 0,
+        "h": 0,
+        "f": false
+       },
+       {
+        "d": "2026-06",
+        "mw": 178,
+        "h": 203133,
+        "f": false
+       }
+      ],
+      "note_en": "Building 1 and 2 are operational.",
+      "note_d": "2026-06-04",
+      "note": "Building 1 和 2 運營中。"
+     }
+    ],
+    "add": {
+     "2025": {
+      "mw": 626.0,
+      "h": 471450.2273875695
+     },
+     "2026": {
+      "mw": 762.0,
+      "h": 933132.8954017182
+     },
+     "2027": {
+      "mw": 345.0,
+      "h": 1016675.0884284994
+     },
+     "2028": {
+      "mw": 1233.0,
+      "h": 2468792.319353208
      }
     }
    },
@@ -4581,43 +4587,43 @@
     "h": 1065713.381000505
    },
    "2025": {
-    "mw": 5736.32971,
-    "h": 5204232.611335876
+    "mw": 5966.32971,
+    "h": 5478107.472376806
    },
    "2026": {
-    "mw": 14617.32971,
-    "h": 16584533.825266074
+    "mw": 14774.32971,
+    "h": 16776422.91066274
    },
    "2027": {
-    "mw": 21284.329709999998,
-    "h": 30394348.77046821
+    "mw": 21837.329709999998,
+    "h": 31633025.677997265
    },
    "2028": {
-    "mw": 31632.329709999998,
-    "h": 56808698.075550586
+    "mw": 32031.329709999998,
+    "h": 57872023.08818323
    }
   },
   "missing": [],
-  "epoch_at": "2026-12-14"
+  "epoch_at": "2026-12-15"
  },
  "reg": {
   "TX": {
-   "hash": "630b46257062",
-   "policy": "新州長傾向對資料中心設限，副州長當選人支持資料中心管制；電網調度機構暫停18個AI項目，考慮向大用電戶轉移電網成本。",
-   "impact": "若州政府強化資料中心審批管制，偏向延遲Oracle、Softbank、Google、Microsoft等項目完工時程；電網成本轉移政策可能增加營運成本。",
+   "hash": "1cd4046d79bd",
+   "policy": "德州官員研議將更多電網成本轉嫁予資料中心及大用電戶；電網審計指出容量與環保許可成為主要政策關注。",
+   "impact": "若電網成本分配政策改變，則可能增加建設成本；電網延遲與許可挑戰偏向延後完工時程，尤其影響2027-2028年完成的項目。",
    "risk": "高",
    "links": [
     {
-     "source": "Bloomberg",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbGRnTWlHR3dxbGhwbjNqV1c0d3piOVpQX1hCOGxGNFVaSXNwbEgtVzVXcjVlamN2cHpLSTZuUk5TQjIxUlc3X2xSMFhtVUlJTDh0ZXAtcVhRblRpMmZPTmxWNnZKRUtWR2xRTFJLejhHdE54NzZuY04tRjNpdzZnOFp3dDU2a05QVlJyQUN6cGljS1FuUENFZ0lKbDJpY29QcmfSAacBQVVfeXFMTjZ3ellBMUl6aGRsSG11LXBJTEJFSHJ0YjI1RVRCME1JTEV6NHZZM3N1Vkc4Y1lWY0NzcWRNM2VsWlE4bVljeHFTUWJ3ZjdHZW5FT2xzOURHRFJ6WnhRN2xZQmZrbFh0VjFCMUgxYVROeHFMclRwTkJ5d2QtVXlHTkVwdXcwVlZUc1pPN09QQjVSVUE5bUJBTG1DZkg1b0Z2WXkwSEJHeEE?oc=5",
+     "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+     "date": "2026-12-14"
+    },
+    {
+     "source": "Bloomberg.com",
      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOVlxZXJLMF9SaEVOblI4UnpZd3E5T1ZjMzFSSWVNeENBZXN6bjh3SEwtcVQydUNTSnZNdzN5WVZnX0J3eEhxU2hKZ3VBWVFwUlBKVDQtNXNtbjE1YVV3c1JMUktlajFnUGFxdHZFOEl1Ui10UmNfYUhyVWVQZ3Q2bHVLY2RrbmdXTlpGRElkQXFuNmlXX0FMcUR0Nl85c3dUOU5CVWVLcU5GOWMtbmZZSA?oc=5",
      "title": "Texas Grid Delays 18 AI Projects, Adding to Data Center Concerns",
      "date": "2026-12-11"
-    },
-    {
-     "source": "Bloomberg Law News",
-     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeXdqMmtwUVFUNDlSNE5TY1pnTXF6TVEyT3RjOW4tT05IdWw5V3JqQ25UTzdiYWxrMjRVUU9YZmlES05JM2NtXy1zOHZLR2ZPd080SEZaSktqZTRvNUpnMUp6bHpUTjc4Wi1DcUxhRnhoYVBpSzAwTWYxSGZRclVNeURoWk9KeWlFQVRDQWdiaVRSMm9hWXJURFN3?oc=5",
-     "title": "Texas Lt. Gov.-Elect Backs Data Center Curbs, Voucher Repeal",
-     "date": "2026-12-10"
     },
     {
      "source": "The Texas Tribune",
@@ -4626,7 +4632,7 @@
      "date": "2026-12-14"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "WI": {
    "hash": "38363949edd8",
@@ -4704,22 +4710,22 @@
    "at": "2026-12-14"
   },
   "LA": {
-   "hash": "417654df48f5",
-   "policy": "州長全力推進資料中心建設。新聯邦法（BAAJA）要求公用事業委員會重新審視Meta燃氣電廠擴建提案，環保團體據此提出法律挑戰。",
-   "impact": "若環保訴訟成功，則Entergy電廠許可延遲，可能影響Meta Hyperion與Anthropic River Bend的電力供應時程。",
-   "risk": "高",
+   "hash": "60d85523a800",
+   "policy": "州長全力支持資料中心建設。新聯邦法（BAAJA）要求公用事業委員會重新審視Meta燃氣電廠擴建提案，環保人士據此提出挑戰。",
+   "impact": "若環保訴訟延長審批程序，則Meta Hyperion的電力供應時程可能受影響；Anthropic River Bend因規模較小，受衝擊程度偏向較低。",
+   "risk": "中",
    "links": [
-    {
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1lPRFY5LVN6ZDZBeVZHTzFkaGF3azJQMENQaE1WMS1VNllVQ0tyZEpYR0Jrb3JYTnlSVmgzV2poTGxPQl9BeWlMRi1rWEM4bi1GckFJdFN2N1ZzNUZESHp5MU1uWFZOSktPUS1jZGNkMzJGLTQ3TkhuOERoZXpPZW5DYTA1NHpGZDd5R0V4NmE5eHktNEVNVE9wc0d4Zw?oc=5",
-     "title": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
-     "date": "2026-12-11"
-    },
     {
      "source": "WSJ",
      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM0dHMFFmZkQwZmllTHllZXVDd1RsZ2FmWXFQVFdpZFE1NzVoS0VYS28zbFlPb0tMQnV1VGJhVTFmekFSTmJfVzVtNEItSW1BVVVURXY1Q3NoTHRKcUw4akJmYTY1cDlUZy1iaGo5cTJRanpOekoxTkV6Qmk5LW4yMEtqWGVOWGhQMWZLNWRqYy1tcFdkdVJwbkVScGxoV0ZoU2c?oc=5",
      "title": "‘I’m Not Stopping’: Louisiana’s Governor Goes All-In on Data Centers",
      "date": "2026-11-30"
+    },
+    {
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1lPRFY5LVN6ZDZBeVZHTzFkaGF3azJQMENQaE1WMS1VNllVQ0tyZEpYR0Jrb3JYTnlSVmgzV2poTGxPQl9BeWlMRi1rWEM4bi1GckFJdFN2N1ZzNUZESHp5MU1uWFZOSktPUS1jZGNkMzJGLTQ3TkhuOERoZXpPZW5DYTA1NHpGZDd5R0V4NmE5eHktNEVNVE9wc0d4Zw?oc=5",
+     "title": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+     "date": "2026-12-11"
     },
     {
      "source": "Energy News Beat",
@@ -4728,66 +4734,66 @@
      "date": "2026-12-11"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "OH": {
-   "hash": "b63f1b52576a",
-   "policy": "俄亥俄州議會討論限制資料中心稅收優惠與銷售稅豁免，州長批評部分公司態度傲慢，惟未能在年底前通過相關法案。",
-   "impact": "若州議會通過限制稅收優惠法案，可能增加營運成本；若電力供應持續緊張，則可能延遲後期擴建工程完工時程。",
+   "hash": "1bcaa073efdd",
+   "policy": "俄亥俄州議會討論限制資料中心稅收優惠與電力費率政策，州長批評部分公司態度傲慢，惟未見新州長Acton明確政策方向。",
+   "impact": "若議會通過限制稅收優惠或電力費率管制，偏向延長Meta、Google、Amazon、SoftBank等資料中心建設融資與規劃周期。",
    "risk": "中",
    "links": [
-    {
-     "source": "Ohio Capital Journal",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUxXNFlnYTg0WFpqYTdNb1NvYXIwMzBQV3Q4NFhXVWlpMWVNRHlQeENCaGw0M083WkpTV0N1aUtRY0d6dkx1LVBTdEZVWG1IQWU1TmRBTXdEZXdmbDJJUUYzVnpqeWtjX09udlFZTkdkWEJ2aUpwUEVIcl9BMGV5Z1R2ZGlNNU5ody1Yc01XTWtWM1pqUjQyRGJCUDdESktMTFlDNzVR?oc=5",
-     "title": "Ohio stakeholders discuss data centers’ impact on power bills",
-     "date": "2026-12-14"
-    },
-    {
-     "source": "Cleveland.com",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOXzVzMEFWNWNNNnNVaTVIbExHeW1lSTQtN2gzQUlvb1dVc0dJRWlnZGtQekxMc012MEp4ZWg0TE9Nbzg4eEw2aGVrQWFRcll1YzFaeWZFZ0tyNGk2aWtsaHMtRmNNZzdaOERfcGdqMGVTVWdoS0V3emZkN241dmVUWXRwdlA3eHNGUzVJOVV3VDFiVlU5R1F4Tk00NjRYOVAxZ04ya0VpWWl1S2laLWEteFVaMDgyT0tVU3lSRA?oc=5",
-     "title": "Will Ohio rein in data centers this year? The Wake Up for Monday, Dec. 14, 2026",
-     "date": "2026-12-14"
-    },
     {
      "source": "Cleveland.com",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOT1FHbW8tY0x3OE9ZVXBZaVZGVExPSFNNak9UWFkwSjRDV25MUWdEelBFM05hWWJiMWJfcUhGTHd6WjJsTjNuV1ZpWmV1WnF4VnB1dVg2aEsxYlFiRkVYczZ6TURvcmt5MHkyMi1NV1BaVmhfWlpiYjJwS0V6MktGRFhQLWdibFItdHJkUTFIOERnb1c2d3JrdDduV2V5RlFHV1ZfQVFUNjRzSWVvNm5ob09KSkhpV05waDd0Vw?oc=5",
      "title": "Ohio Republicans scramble to pass data center bill with one week left to act",
      "date": "2026-12-13"
-    }
-   ],
-   "at": "2026-12-14"
-  },
-  "MI": {
-   "hash": "b1f35c9979b4",
-   "policy": "密西根州推進環境保護規則與公用事業監管，共和黨議員提議削弱資料中心環保規定，州政府制定相關管制措施。",
-   "impact": "若環保規則強化則審批延長，若削弱環保規定則加速；部分地方實施禁令與反對輸電路線，偏向增加許可不確定性。",
-   "risk": "中",
-   "links": [
-    {
-     "source": "Detroit Metro Times",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVGtad0JKSVp4T1JvXzR0TXVWcGgxdzFvYnlNdlhoTkJSZUU1dnI2cmY3b180TzVpVWp0UExtS1BWcTBDNHAtLUlBbGZhQXVkdlNYV1VLcERIWVh2c1lXelpFM05uRlhXVnNZbGstOE84T2VrdENDWTJvQkV5WnBmYVVRMWdBbjZM?oc=5",
-     "title": "Michigan Republicans vote to advance bill that would weaken environmental protections for data centers",
-     "date": "2026-12-01"
     },
     {
-     "source": "Latitude Media",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS1VJZ3pkMU1YTDNzNS14eENodW9sRzNaTEtrZ3E2NGxSeUcwd3lYWnpsaUd4aTN2TnpwQVY4ZEhZZWQ4WVloZGpYb3AxY0NYZUtNZGtnYjZSbFZ5V1pNQzlZV04zQnZjc1ZzRzFpWnZkbUdJMEN0LTljVFhPdWtQbFVtNjJKLUV6SW5ZMU5kWV9UVWp4OFdDdHFUbzNnVDczcmZtWg?oc=5",
-     "title": "Michigan is readying rules to rein in utilities and data centers",
-     "date": "2026-11-18"
+     "source": "Ohio Capital Journal",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxORWFuSUUwekxCaEw1dmVqWURnQk1lRDRqWnRiTnI3Y2xvcEk4aVBjRjBOdFFkMl83NHZWcTBEZWdxM0RxNUlHNHlidmdvZWJlUURCSmd1Q0hyT0FkVkVtOVhCUl9ZLThxN041SXN5c1BKTXVZQmJtS0tyelFBbkJnTDlrbDFyT1c3ZEI3d2JlWHo2UlJFLS11dW5XV1ZTOFd0M1pwTW5IUGc3ajl3a3hxR0RXdnVnNE1nenVsbUZTaERDZC00NFRUbHlRcTItTDJsaXFGWlREejhoUzlyNmNYN1puVjloU3dCWm1NSw?oc=5",
+     "title": "Ohio Gov. DeWine calls some data center companies 'arrogant,’ lawmakers yet to pass data center bill",
+     "date": "2026-12-11"
     },
     {
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVjZNXzB4dnhFSDRWWjFOTy02VmNzd3B1RHpuYnNmNzR0ZVRXaWJINWdabFZzamxKMWpMMW84ak4wQngzNjlzNFZ6MlozcDZ3dDQ4MXBXblNING5JTEhWNWlxSW1BS0tkMk5nVXIxQmw2MXFQSVRON2paajJVQW92N0V6RUdpRklFeTR3RENka3NyaWo5Q1E?oc=5",
-     "title": "Michigan township extends data center moratorium and opposes proposed power transmission routes",
+     "source": "The Statehouse News Bureau",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONGVvdDVVekczLXZwVWdOcm1Tb0FtWE5LWWt5aU9UeEhxRmtGaEIzS2hBVEFUTS1QRnBEeXRZY21kNDNTN21UYUNlMUExR1RCeURXOEV1MWhudmVmbjZBZ0p0ZVJrQjdrNWtmSjE2UmlZUXM1NGxTbU5RLWF2N3RKNkF5bkdkMXNKMWdnVmY2LVIza0R1VENvYUJxZUtJOVBHQnlZVjBJMEhNbWlWWEZjWmFHNGtyakR6d2pCVV9zS0Itb2JsVERjV0NKYXdvNmdvY1k5ZDM3YWhlVlBa?oc=5",
+     "title": "Draft bill Ohio lawmakers are discussing would put limits on taxes paid by data centers",
      "date": "2026-12-10"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
+  },
+  "MI": {
+   "hash": "06b72b6778b9",
+   "policy": "密州檢察長推動資料中心暫停令；共和黨議員推進削弱環保保護法案；州政府制定公用事業與資料中心管制規則。",
+   "impact": "若暫停令生效或環保規則趨嚴，則Oracle Stargate專案許可與電力接駁時程面臨延宕風險；現場施工進行中，惟許可問題已導致其他專案停工。",
+   "risk": "高",
+   "links": [
+    {
+     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWFVCemtuOUY3Uk5ubmxRMDRPb2pXZTgzXzJyLUxzUEhCVm40MnM4ZExvTXd3SHc2VmNrQzFUa1FMN2JtZDlmTW1laUpucXI1MmVvZ1NKQnYxVEdSdThwWXJETEszWm9zdWZyVGUxR3hlUE92OVo2QkRrdlNWcmJrWmFGb2s5VnFLTmJOeXNabEJYczAtWHJLM2F1OElCNm5mdVZoYUJZQ3pUdmo5UDVDX0xSMHFSWjQtaXdQTzROLVFraHd5T3RBNi1Sb2w0RkFMczNDWUkzaWh2dw?oc=5",
+     "title": "AG Dana Nessel pushes for data center moratorium in Michigan",
+     "date": "2026-12-14"
+    },
+    {
+     "source": "MLive.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSVMxQ3hGRDJ5WmN5eDVnNVZSUTcydmkzYXFnemZ2ZFViMEYwQkt0Q3hUMFoxelU2NDEyNElLR3hRTnpDR1cydzlJNjBtVjFMdkZ1SHlEcWRNdF82NnpkaG43SFR4WHNfTHc3X3Z0dzE4MzZGQUFmN0I0WUZzMkZuNUVnR2FCLVFtXzdPYnA4dUhsa3M4bU9admU5MGhmaUFGNE5oNHR2NG9qSy1Fa0RsOEd1aHl1dm9CVmNERXhPSWt4Zw?oc=5",
+     "title": "Drone shots show dozens of cranes at work on Michigan’s biggest data center",
+     "date": "2026-12-13"
+    },
+    {
+     "source": "thelivingstonpost.com",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGJHTUp4allFNmUxbElIdkxwM1ZBS0NsMU9HaUE4Q0p5ZHc5d09HWVhwTGJ0Z2xzcUt4MlA0NnpBbEV5SGdVdWo0d18wemJWUURBTU5ma0x1U1ZYSzYxRjNJVURzVERKMlVCN3AzSnk1MDVWZ0g1WjZoMUJTX3liNHloVHlQV1NpZlRrbHU2czFkNmVuYUFRSW02RXNwTW5ObkZZa0pn?oc=5",
+     "title": "Public can join Michigan webinar on environmental rules for data centers",
+     "date": "2026-12-11"
+    }
+   ],
+   "at": "2026-12-15"
   },
   "TN": {
-   "hash": "8a87a47c81d4",
-   "policy": "州議會提案凍結新資料中心稅收優惠，多縣實施或考慮暫停令；州政府未明確表態支持或反對。",
-   "impact": "若稅收優惠凍結通過，SpaceXAI 與 Meta 現有專案可能失去激勵；若暫停令擴大，Colossus 2 與 Meta Gallatin 用地取得與施工許可",
+   "hash": "9704a6574d0c",
+   "policy": "州議會推動凍結新資料中心稅收優惠，部分縣實施建設暫停令，審視現有稅收減免成本。",
+   "impact": "若稅收優惠凍結通過，偏向延緩新項目審批；暫停令可能影響地方許可進度。",
    "risk": "中",
    "links": [
     {
@@ -4803,13 +4809,13 @@
      "date": "2026-12-09"
     },
     {
-     "source": "WATE 6 On Your Side",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSk1mdkZKWDlNd0VvdlA0dm93aUN1cVd1cFlXNTdySUU3dlJ0UndsSEhiXzRXdk1jQTctYlFnRENadDdUWEtjcER0WlM5V2NXeDJJVEdkS1p4bVktbmpqOElhTTdyRFNKX0dHNFQtUlB1Ml9XOFJzUW50cEpHZXcwcGNIN3U3bnllTFBYZG5ORHV3UDlkbXR3Q2dkMHMtTWJUVzV0Vi12WWo2R0xzc09kYmpMeFo5YVBOVFJSNURXWGzSAcYBQVVfeXFMTmpmR0JudjY1Qzk2Zkl5V0tEVjlUMmV5V1piZ1UtdThGTXhPYVA0RUJ6am45TjRhbS1WMk5jVncyNHNNYXBDb3VReHVoOVRtbUZ3aFhtNExGRFUxYmNINjE4UVdHLW5XUjdZaTZGZTZBS05xVXAtRDZTWko5MTFSY0dQcVZQaGtsX21Ua2t2aVh6dkV0eHZseFhNZEFEaFBEVE5wSFFBal9vSWpvdFFhNHh5aXBzNktYaXRXWDFwckNsSGtnaV9R?oc=5",
-     "title": "Tennessee lawmakers target data center tax breaks, locations in newly-filed legislation",
-     "date": "2026-12-06"
+     "source": "WSMV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNazh0TXlQcXZKU05TbzZ2ZXphLVBzQ1BjcUtPM25IS0FuOWxqbVNWenM0SDZvTThTU2JqdV9MOFNrMTRIY0V5UnFfbExITGFubmhxTWtkRHh3aVBOQTB3YWhFbC1ucWRZeF9CRktJWHh5NUlCQ0oxd2dmOFZtZkYtNEk4REdBc0dxMXFUZWl2dE5DQQ?oc=5",
+     "title": "Data center moratorium extended in Dickson, Tennessee",
+     "date": "2026-12-08"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "NE": {
    "hash": "3cd4231a4869",
@@ -4827,9 +4833,9 @@
    "at": "2026-12-14"
   },
   "VA": {
-   "hash": "e16866a82f01",
-   "policy": "",
-   "impact": "若AI運算限制與暫停令實施，則QTS Richmond系列、STACK NVA02、CoreWeave Chester等擴建計畫面臨審批延遲；Google Br",
+   "hash": "d4ccb1e19dfe",
+   "policy": "州長提議對AI運算能力設限，包括對危險AI模型的電力切斷權與日罰百萬美元；議員推動資料中心暫停令與稅收重分配方案。",
+   "impact": "若州長AI管制與暫停令推進，偏向延遲QTS Richmond系列、STACK Infrastructure與CoreWeave的擴建時程；Google Bris",
    "risk": "高",
    "links": [
     {
@@ -4851,12 +4857,12 @@
      "date": "2026-12-10"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "OK": {
-   "hash": "2cdb886a9500",
-   "policy": "俄克拉荷馬州政府與水資源部門正評估資料中心需求對水電供應的影響，部分聲音主張暫停資料中心建設。",
-   "impact": "若州政府實施暫停政策，CoreWeave Muskogee 專案（2027年12月完工）面臨延期風險；Google Pryor 已近完工（2026年9月）受影響",
+   "hash": "fdba5036288c",
+   "policy": "俄克拉荷馬州政府與水資源部門正評估資料中心需求，州內出現暫停資料中心建設的討論聲浪。",
+   "impact": "若州政府推行暫停政策，CoreWeave Muskogee 2027年12月完工時程面臨延遲風險；Google Pryor 已近完工可能受影響較小。",
    "risk": "中",
    "links": [
     {
@@ -4878,13 +4884,13 @@
      "date": "2026-11-29"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "GA": {
-   "hash": "e819f0b687fe",
-   "policy": "州長更替後，州政府未見明確 AI 資料中心政策調整。Google 宣布 170 億美元投資獲批，惟地方層級出現暫停令與分區管制討論。",
-   "impact": "若州政府維持現狀，Microsoft、CoreWeave、SpaceXAI 專案進度偏向穩定。若地方暫停令擴大，可能延緩電力基礎設施審批。",
-   "risk": "中",
+   "hash": "bdda4c80e3ff",
+   "policy": "喬治亞州面臨資料中心暫停令推動，新州長上台後政策方向待觀察。Google宣布投資170億美元新建資料中心園區，承諾支持電費補貼。",
+   "impact": "若暫停令推行，Google新園區及現有Microsoft、CoreWeave、SpaceXAI項目完工時程面臨延遲風險。電力成本承諾可能緩解州政府疑慮。",
+   "risk": "高",
    "links": [
     {
      "source": "Yahoo Finance",
@@ -4893,77 +4899,64 @@
      "date": "2026-12-03"
     },
     {
-     "source": "The Business Journals",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcXJwS0l3cmxVUVQ4UUVZXzVmd1pVeDNpVXdBSkQzb3NhYy05NWw3Z1duMS1jLW5hNTcyaDg0UV8tLW5xbGVjWHBYSDQtRVRTWDdTamNlT2UwQ0MwNEN6eEl4eUw2STdNbENuQndnSEJlMXhVZl9FSlRHUHdVR3Bid3dmSHp6NnR0cTZHa3FPeTk?oc=5",
-     "title": "Google to spend billions on Georgia data centers even as state politics shift - Atlanta Business Chronicle",
-     "date": "2026-12-08"
+     "source": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkEyVjM4X1ZzdlBpS3JfNndlWjQzc09mdUFwaWJMS08yY1pGTEVsY3d6b2xyb2JHNHVfSjItYW1laWdjTEFLVkZ1eTZLeXFWRmlrMFBvQkpTWnhYZnV4MnNLSG1tNUlySzBfeE9qQUhUX3NyQ2pKUXZzRVlqcFR0N20xRVhkb1hJUElkVVk3YTFFYjM3TzJlbmpwdmhxdmNGX002Mk45bFpGZw?oc=5",
+     "title": "Google to Invest $17 Billion in New Georgia Data-Center Campus",
+     "date": "2026-12-02"
     },
     {
-     "source": "WTVC",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZEZ3UmJfck4zWXFET0RJaGE0Sy15b2Y3OGxsOUg4cUxGNUM4cko0TWJqQzU1SEFhMGJGWVhHQ0ZYT3BucnBfVFl6UjVZWFVZX3pNUTFENWMwYWNNMVlnQjhQaG1nMmRBM293MlVkWU1nN05OeUdJXzdhVmRPeEY0YkxXck9pbVRmMVVpdjhLWmdDelRQd3hhaVNsb0VPUmxpWTJfenh1UnpHWXE1NTc1aG41SVRaOTBxUksxZzg0WTk?oc=5",
-     "title": "Counties weigh moratoriums, zoning rules as data centers spread across Tennessee, Georgia",
-     "date": "2026-11-18"
+     "source": "Bloomberg",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
+     "title": "Google Invests $17 Billion in Georgia Data Center Campus",
+     "date": "2026-12-02"
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "_fed": {
-   "hash": "aadd2da0ed8e",
+   "hash": "9591aeb78f0a",
    "points": [
     {
-     "zh": "微軟總裁敦促國會加速AI監管，目標於2027年中前完成。民主黨控制的新國會偏向推進聯邦層級AI規則制定，回應科技業加快立法的呼籲。",
+     "zh": "民主黨控制新國會，微軟等科技公司呼籲加速AI監管立法，目標2027年中前完成。白宮考慮投資2億美元強化AI安全研究所。新國會偏向推進聯邦層級AI規則制定。",
      "links": [
       {
-       "source": "Bloomberg",
+       "source": "Spectrum News",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFNGTGhZeW5iS3dIZEdURFIyTnRjSFRXaUpJMmw3cUFKa3VMNnR3bTVSd3FqdjBwS1pMMmJ2LXd5NThwTS1NNVlLRU9PS0FLZGI3a0xyT1V3dFd6X0JIcWhrQ3c5UnRIY3kyV0d5cEVqdjk3SFdVYU5EMzF5RVdDWDFCS2E1ZFhzYWtuSm9DZnNaYkE?oc=5"
+      },
+      {
+       "source": "Bloomberg.com",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3UybWVjbnNkQ1o3WW9tRTV5X1FyZnRQZ3hPZkRaY3MtRWtLZ0VRdW9OM1pZZnJNNWtyVWVsVTNEd0NiRFVLdGtrMkFYZFF1MzhLclpVM1hHZ0pIbDNseUxuZ0ZlLWZ6OGV2aW9jQ0Y3VjhlaXhMX3FhVFJOMEZrd1VsTGtxM0gxYzhXYWM0dGdNdEJUS0FwZ1NGajVWYWpXZUlDNHlEbi1WMFBicEtPeHhnOVNuZw?oc=5"
-      },
-      {
-       "source": "A News",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaGFhcDN1NUxwOGZreTlzMjR1ZjFJVWJONG9LSHdRX29ncGhMZWllVjJPSGlSanhPREJ6RjNrOTR3eDlwNEw0SVdZMUdwSzJ6T0diUF90Uk1rT3doVTB3VVZkSWhxVUNTVU1NeFdQVi0wbG5sMjRyWS1BSVZ2dkN5eG5Lem5MNnZMZlJvWTI5S3R4NDBaYVl1bWJvdGVoSkZxTEoxX3c2S2xrd0k?oc=5"
       }
      ]
     },
     {
-     "zh": "參議院民主黨人考慮核能式AI監管框架。聯邦機構採取介入立場加速數據中心許可，與州政府數據中心管制形成多層監管格局。",
+     "zh": "州政府與聯邦層級就數據中心監管產生張力。加州Newsom行政命令N-16-26設緊急關閉機制與加密期限；參議員Hawley提議一年暫停令。新國會偏向在州法與聯邦",
      "links": [
       {
-       "source": "Digg",
-       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBCM2lHQmZ6ckh2OGNpR2ZGT2p3T0gwOEtreWlHZ05oN2NhVnVQRWgzRjVtc3I3Y0c0Y3c2ZkdCSDZmMXZp?oc=5"
+       "source": "OpenTools",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ1VaN2p2SGdhUThiLVlqa3BiejRCcFRzX2hUUm5RR043Y21jTjF0RHpiQ3pyQ2EtM2FZRk9ENlNPWkFjMkEteFNMa2JyZnhPSE8wTnNmbDY2RDV4VHhkN044NHRXYmRvVWNMMWRzN2VNUENIdXMtbWppWGVQTnRQaTcyNEtocXNkc2FUTUVtUm9vU1BQUFlfdk5mTEdKaDRlZC15ZW1rNlJ2QQ?oc=5"
       },
       {
-       "source": "EnergyNow.com",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnd3WmlXcVpnQ1UtYklyTGl4V3pZMVV4cjRXLW5VcnhWcjFTZDBfb1FDZl9qYUp6U19JV0lSb0Nac0YyYXNmUFVMaXNPUlU2ZmFUSjJsLVBYWjRLTS1PaW9XZ3h4Yng3YTM4ZW5kd0xKcnM1ZWdmbzItVzhHcWRiVUNpT2NncTZ3TWFqWTRzZ2hLSFkxcGJrag?oc=5"
+       "source": "NewsOne",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAzX2hCMWxQZFIwMFdmWUdBVzZCYjFET0pqU1M0QlN3V21nQkRmNDRFTTRVd19XbVVDTEdSMVQxbGlaOXNEaXY4UFZzdFJDOEVnX2hpcW43VFA3al9lbmhlMlV2MkJTb1FMVnM5NHlRVW9ZZTZxdHRJ?oc=5"
       }
      ]
     },
     {
-     "zh": "州層級對數據中心用電與許可的管制升溫：加州州長簽署行政令強化AI監管含緊急關閉機制，南卡州與聯邦參議員推動數據中心暫停令。",
+     "zh": "數據中心用電與許可成焦點。州層級推動透明度要求，打破科技公司保密協議。新國會面臨州法優先權與聯邦統一標準的權衡，偏向傾聽州政府關切。",
      "links": [
       {
-       "source": "KCRA",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkcwZ3hSbWJnajk4YVVmNmVydEY1Y00yeWpYSEZUcHV5eHhyNGJPME9XanNabWJUUTd0VkpRSmxxRi12VFN0VGFnMENPMVVINE54cDNFY2ZtbVNWVEJYSzI2RFBOSy1ndTBTYmtDVUxra3daTnlKNU5QRlVxUnZTbWtKcXh5VFU?oc=5"
+       "source": "Foreign Policy Journal",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNckMtaXBQSFJKbEdqN3Rmdy03Rl8zU0NGQUEzcHlWZXJiUUY2aEl1dFplYlNNU0tMR0tRYmkweHRDS1dPWlRrekhvRldGUnUxSTRHOVpHN0tiWVRmanJERFN6NWpiUHQ3M2xhTWxjYVo4Q0JVUVowSEtVV3NtZkFkX0FZNlBraWxkR25LaUs1RWc0dHRURGhOWGlSLTF0TFo4cHZ5cmo5V0VGa3ZLMm9KNU9pcllwRTZnXzA1WXhEc0RHZw?oc=5"
       },
       {
-       "source": "Times-Standard",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNDVycWxqUU83ZS1XOVV6cWFrcTluLXhYVF9tTm02OU91cEJKdkVZQTMxN1c1T2xkY0J5Skd4dENRSWp2NmhtU0twalVCZ0ctNEFDTkw1MFQ3OVFBUjZlWTVQUUNrTWFGcHdVSUMyeXR4eVZka2w3VmJwX3FobTBGRGxiSW91UDltVlRVdE5mRFA5MnpUY1Y4dVk4SDMzZGVfaE0zUllvSW8?oc=5"
-      }
-     ]
-    },
-    {
-     "zh": "聯邦與州監管衝突浮現。加州警告不當AI監管傷害州與國家，新國會偏向平衡聯邦統一規則與州權，但州法優先權議題仍未明確解決。",
-     "links": [
-      {
-       "source": "Orange County Register",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0VJaWtUd3huc1M0LUJ3aW9FYXdzV3VrVllhLUp2bUkteDZCVlFBLUdmRHRyLU5aR1I3SkpjLTFRRnRXRUNDT0dBelE1UzlaLUpfV2xoWUNtWDg1cWczekxQQlBiSVM1UHVxXzNURGxsVkxNdmkxNmVDUmpyME1hTjJ2TnFfRHdJM3hjNGFKR1owajR1S3EwdjJoVkpVM28?oc=5"
-      },
-      {
-       "source": "Legis1",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVOVJHMl8yQ1VPcVpwRmdzeVF5eUNTR0JCblFyZ0FhZFhiYjRmOHEtQmk4MTBqTzFmVUxKcFdKYXlWWlJ3aFZiSjA2OEZHWUVKNlk4cFltV3JhZXhWUGpjMGh3a2twcUN3QWMxT0tLMlc0MHA4X3ZkZUhkRXlxdw?oc=5"
+       "source": "WBUR",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE45dUZVQnpfeWtJaHdoOXliY29YRDJHNDhMUl9HMUt5aThJcHg2cHJTRUlVRW5IMW1NX3pCSkFGaTdaZ2xseTljQUMwdHNlcW03WjFNQ3VibzRnelItbkJsWVBkREJuVU5ETmhRY0xMZnJEUQ?oc=5"
       }
      ]
     }
    ],
-   "at": "2026-12-14"
+   "at": "2026-12-15"
   },
   "IA": {
    "hash": "adab1dac591d",
@@ -5116,8 +5109,8 @@
    "zh": "Building 1 施工完成，周邊土地已清理用於變電站/發電機。Building 2 仍在土地清理階段。"
   },
   "Meta Prometheus": {
-   "hash": "f4128bb9216b",
-   "zh": "Socrates South和Socrates North燃氣電廠已全面運營，11-12棟和16-21棟建築可正常運作，完成2組6帳篷。"
+   "hash": "5f0d68f98c4d",
+   "zh": "Socrates South 已完全運作，啟用第11-12棟。Socrates North 部分運作：4台Solar Titan風機（~73"
   },
   "Google Columbus": {
    "hash": "80829f21d532",
@@ -5332,5 +5325,5 @@
    "zh": "Building 1屋頂約90%完成，施工進度良好；北側變電站施工進度良好但未完成。"
   }
  },
- "at": "2026-12-14 22:16（台北）"
+ "at": "2026-12-15 07:12（台北）"
 }
