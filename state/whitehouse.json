@@ -1392,7 +1392,33 @@
   "p:us_china_truce:2cc30710ff1b": "2026-12-14",
   "p:us_china_truce:8ef1eb3f10d3": "2026-12-14",
   "p:us_china_truce:9bc0057f337f": "2026-12-10",
-  "p:us_china_truce:44ccb10a43da": "2026-12-08"
+  "p:us_china_truce:44ccb10a43da": "2026-12-08",
+  "p:fiscal_cr:53291b4dc456": "2026-12-14",
+  "p:fiscal_cr:2651b8cad009": "2026-12-13",
+  "p:fiscal_cr:562a2f591788": "2026-12-11",
+  "p:fiscal_cr:1bd41139e303": "2026-12-11",
+  "p:fiscal_cr:69ec852cd15e": "2026-12-11",
+  "p:fiscal_cr:0520ba038c01": "2026-12-11",
+  "p:fiscal_cr:a5cd2ad12721": "2026-12-10",
+  "p:fiscal_cr:6776ddccc712": "2026-12-09",
+  "p:fiscal_cr:955230e13c3c": "2026-12-09",
+  "p:fiscal_cr:a9deb84ffe16": "2026-12-09",
+  "p:fed_cook:c9ee0a64db75": "2026-12-15",
+  "p:fed_cook:b1423d434341": "2026-12-15",
+  "p:fed_cook:1a47c2a6a21f": "2026-12-14",
+  "p:fed_cook:1a04cc136625": "2026-12-14",
+  "p:fed_cook:b9c3d5e77bd9": "2026-12-14",
+  "p:fed_cook:c95daab87c05": "2026-12-14",
+  "p:fed_cook:7fadf5110d65": "2026-12-14",
+  "p:fed_cook:0fc1d3ce4108": "2026-12-14",
+  "p:fed_cook:2f5662470235": "2026-12-14",
+  "p:fed_cook:54b3efdbc814": "2026-12-14",
+  "p:h200_china:a6639a855e1e": "2026-12-15",
+  "p:h200_china:a45ab58aaade": "2026-12-14",
+  "p:h200_china:291c6456f595": "2026-12-14",
+  "p:h200_china:9bb1a0c65c62": "2026-12-12",
+  "p:chip_232:f0fbb74e58f7": "2026-12-14",
+  "p:dc_grid:c78f946e7889": "2026-12-15"
  },
  "items": [
   {
@@ -1726,11 +1752,11 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2026-12-15",
-   "note": "多則新聞顯示川普已於12月12日簽署短期撥款法案，政策已進入「簽署」階段，暫時撥款延期至2027年3月19日。",
+   "note": "12月14日新聞顯示國會已通過繼續撥款決議案，政策已從「暫時撥款」階段進入「兩院表決」階段，下一步應為簽署。",
    "links": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWQxSlNtZm1lc193TzBUXzc0NWs0LVpENXJSVEZ0SGt0ZE1ZbmxvY1hIZGhVTDE0d3dka0dmU3R5TXN5UGt2eGdzQmE0dEcxVE9Nb0pPbzh1ODNYUTVhaDI2cXlxc3h0akJwb2JibXpDYXUwMzBIRHdFY1haMk9CdkdQaDFxZU9xS3lsc2s0dzVOd9IBogFBVV95cUxPYk16NjhlSmhjOGkxSFU5bHJPR3ZWOFBNSjk5VjlPZnYzdXg0aHRVTFdGTGZOTmMzRHZHbzJjX1NSU04yTkYxTTBMeUc2enhrajhicHVTZ29JbV9EaFlfVExKZ3MweDFmY3k2a2NwZ1BZX21JdDV1aDI5SlFuNGdSZEdLcnFEWGFwNnBtVXFXdU5qejBGckpndVRqTWNReTZ1UGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTVYZVh4bUVBZHlMZ1JhUXNrZEl1b0lMRU5IMWNFTV9qTVEtclBLdU5USFRMMC1lamd4QnkxWUtCLTBkRlVtZ0hteGo2UEU1NlhGVVJpRFdrREs1R1gxZXJDUjdqcDdWWE5nRXMtUGFQREpPZmpOYTBYY2NhZ05EQUVDNVI0ejV4MUFuTUttQ3FVUUxDLWRvU0t3bEVpNmxrN2NKOXpLZUpYMlJPVlZ6WVVLNF9NSnUxYVl0U21fYi14Y3pvOElHcWFOOA?oc=5",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV0JMblZ2elJWQXVoUm9ENXBRcUR3WTZ6MEMwU0o2bEYzLXFEbDNaUXE5b29CdkJFTGdqdi1JUUY0Q2JXT0piS0tWUi1qcjhRRnhDemJ1bUdVUWlHM01ENU5jN0dXZnhNRTRFNTNSelBIU3hONnBsMFRITFJObkNhRkxiaGFHRHUtQ1I1My1ERU1Qang5M2h1Z05MSXJFNkJFQTlJemJrQkk2NDh4QU5KZFdUd2NYLUlD?oc=5"
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWZPT01RdkIzUEtkbVZwdjJNVDRsc183YWYxcXVHb2lEaFpSdnR4cVM2MzhZaHdkRV9LQmVBWEw5UTFJZ01iTlF3UHV5QldDcmZCUmU2UGlEbVNGZUZweTBEazk2bklmWUpUaUY2R1dhWWs1NTY3Wk5pRlJVSGZUb0EwQnhiRWZKMnZqTHduQ2pjTjJCMWlFbEpITVJ2TFZsSy02VEYyVTBGQm16dl9pc2kxcjJOSTd5Tll3VFlRX2xUdw?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX1p4M1VFNl9MdjQ1bndzTUpSU3R6TTVOM2hEUGt0VUpfLThIOVpNZXl4dzctdGNPdm5ZcnQ5RWtDcXBrNzNSS1NzekptYklSX1M2MERrZmdlWEpyYTFaSTJ4bVhjdFpiVjdVOUhxbHY4VGNic0dFYURKU254NkNKd2E3MjAzUnA3Z0MyME9RTGJZd3hvc2ZraWpsVEZjcWhCV3Q2YVlSTmc3X0N2?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGdQOW9NdHFPanNKbnpkSzRJZnFJdUJmUk10amhpbXFFWE1YWlhoS29qOGZIcWtyMmprbzVrTGFJN3dGdzZKQVpPZlpjbDVZNEU3anJoakVRb19CVDBXTEVfUlRzQnZnSGtSSGFpMzFtNlROMkRzU28tOVBWdjNyd1daQmpZcmZMTXROSmRBMkpKd0tlUmlQM2d5Z0dTQXVhSlNCS1VhVXYyT2JvMlN3?oc=5"
    ]
   },
   "debt_limit": {
@@ -1743,11 +1769,11 @@
   },
   "h200_china": {
    "date": "2026-12-15",
-   "note": "Nvidia主動暫停符合美國出口規則的晶片對中出貨，顯示政策可能已進入「國會限制」階段的實質執行，而非僅停留在法案審議。",
+   "note": "12月14日新聞顯示中國大學已成功購得H200晶片，表明出貨管制可能已失效，政策可能需進入國會限制階段以加強執行。",
    "links": [
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5",
-    "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcUNqenBBLUlZQVFMRDNzX1BwVHMyUTVqc2JQQnFiNlNkdDVER1RvVnc4VWh3RUkzTUxMSGZqMXNzMDgwZ09RTmgtYUk1cXphcEtWQ0NjVC1OQVRMaWJVQTZ4T1piMHZYdXgydlN5emhyN3VoM0wtMkRMXzJ5T2w4cllJQ09LVWhCX3FsMmtqZl94WDdkU2JwT2tCdkhMbzNLdEh5b1FGRjc2UjBnV01tYk5tZkdTbnlTQ09XdnA1cUI0S3BBQy1WY3kxQXlxaTFWaDVnZm14dFlvOFhkaks3bEdRck9rZGxUaTRUTVJfbDFjLVg2V002eV91U3NZaXl1T1c00gGIAkFVX3lxTFBsRTNQYWdPRlVNc09SQkZmRTlybU41SmdrUEFuU2YtNk5jMTNoOFFYWGk0WE5uMXJfb3pBOUJnWGxHaVBHWjFGWmphUkdQLUlzMHNoZTdkYzBVakp4clJyVlJ2OFRRWEZqUU4tYW03ZlQ2TzQzRXB0WmRoVG5ZUUJlZTctRVpUeG8tY2wyaV9lZkhxRWtZNlZXbVZxWERyNTdJMlVPeGNhcVV2Ql9DT196WGN6S0FFdjVEdVRhOGZSRlVhWm5SV21CMGZSdjBISUtCQ3AxcXZDRVNRZXJuMXpjNldkRmk4NlUwZjVQS1FtX19rSE1rZGZLbFNBX25GdkhOLTVocFVwLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRER6UnFaVVpKTnNyeXhvcjJLcG9GN0Nmek5NVHFLSE5aN0xDM0xTck9TVE9nNlE2MW1abGtiejQtUURsMktMSjl6NTVmM2xSZzRhQ1cwNlVsWWRoSURmRjQyRTJXX3FZZ3BXdw?oc=5"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVlNhMUNaT0NCN2dBMjhkNnVrSk8tajZvQS1OWmZMTEpOS0JQTnJQb21tLWtfdXZkNF9heHVQN3Q3aWcwenc5U0NFTjdOUlNNMDNWbkgzQ0Vpc0lEQ2c4RVNZcmtBcFBfMDhtOXJ0ZG4yYkJYSFBMelVJUVBLdXNuVWFoaWYxUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS1RRbnFEWFVFVTVhdkpsNzY3Qkh6Vi1ocTZtemNULXlIYmxzREpBanNqR3I4RkdiLTVDdXhFcUJJYzd6djBxOWhTblNXMDgtMVM4UGhndjl6U29pQThrN3hWS2lhSVhRSmNaNUJGM3FjVEp6eDlWUGI3eWFDUlJJQllTU1Jkb3A2b3NFcXJqdXNBbzI1ekh2dmJoUnMtN0IwQUlkZXozbkVUNFVGeC16dXR6ZzIxd2txdjVzQ1FDdE5RY3c?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE83U1lucm9MZkJhUU5RaUM0QkJHcEtWNjZBUE9YMGdScTlxLUM2RDFfVEprZ1lpZGdWbC1ESjFYakxrOW4wd2xMaGFjQk5YMVJSQ1QyS04xZld6VG9RSkRYM3I0MVhCekhKcERqN2ZxbXQxbFh6cW5HV1Ruaw?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1760,12 +1786,10 @@
    ]
   },
   "dc_grid": {
-   "date": "2026-12-12",
-   "note": "《兩黨美國可負擔性和就業法案 2026》重寫資料中心規則，可能表示已進入規則草案階段；FERC 回應表明主管機關徵詢可能即將完成。",
+   "date": "2026-12-15",
+   "note": "FERC 對六家 RTO 下令進行改革以加速大用電戶併網，顯示政策可能已進入規則草案階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVhVUE1YclJzR2wzYm82QUlCMEtxZS0zLTgwT0RCU1ZKVGk5R2wzcVhFcldUYXEyRk84YWF4WnI4WUVha1V1aktKVmdwcUt1UGpENjFZcWdNU3VKQ3VKMWhIcmFRMXdpTV9VbVVKRjdUQkMySDNqRlAwSWEyQkkzN2E4dUJQOFg1WEJTYy1qb2k5YTU0eUZMZW9hRmRUR1VTOHRTT0EyMkJ4dkNaeVZXcG9B0gG3AUFVX3lxTE5tdktRMlRsOGxHUldrY2toMWs4dFlnNlI0bTVsLXFPU0pfcU9pVTMtUG05SHlDMkxwcXRnS3ZzU0R6VFQyYlZNV2ZUeXVsSXFWd2E1MjlFaW5acHNQMDFfeHRJQ3ByNXI0S1BkUTdST0FqVHJZbEJLWFloU2hsSDhhTkFDMjNNOVJoa2JVSXA1enBfOFFYRFlVbjFjTFFGeVloNUlJTkJiUWtBcU1nbGxHNk1ma20taw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLVhJUlQ5Y2dEM2FsZl9oVnZwY25wSDRhZWJOVlhuTkJiTFhnbG5PQjMxdjJjOWc2cnBwVUxmbXJZNmFYS21fazA4Tlp6ZkxlaTFoNW5ZbkNxX0Y5SnV6WHp1UlRFcnAtbmJkQkRlYXctN1pDUk5UMnZBdndKMVJabzFNYm13TmhwS1Byd2t3OEkxQ1p5TDB1MFhVSW1jLXB2aktHZHl6eU95Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVEtUN2U1bnNXYjNkdzdyTlZ6TjNOaHc4WnpSeXgxdkFXLWIzZzdCbVdyalQzM0VMREZTMUZmRl92TUdUakNtcVB2QkZ5QTBiazF3c1gzNnI3MFhiN0ZzY0cweF94SXIyRllxN2ozRUtYdHhobTVINTNJV1hiQnpZenJFT3NZeTVFNmo1SVMtNjU?oc=5"
+    "https://news.google.com/rss/articles/CBMitAJBVV95cUxNWDdoZWFXUjg0amx6eDBMOGpkd1ZlWUlxMFlFTGswQ1RjTzVWd29taFk2WUhTU2ZmVXZNbUhXa1QxYmZDS1dRNjBfN1FNS2thOUdIU08yaHhTb3ZGSjViSktxeDJZcXpaQ2xPMzBpZmZPdFU0QjhESjhMUEZEOEl3eGlwcEdISGFkZDdSRDhweTc1Z1k1QXN4NlpPY2thR2I4QnRjd3Y1dklwbmJhYUd3RnlrbEdiWUZtU0VXb2dheEMxS0d5SVVHUTNQUHpjWWJvaU9GZFFCWFA1Nlh1cHNtZThVOXNPZHhWTVBuMGtJaDQ3WEk0a1FkWGxweWFNM28yTUlkdmRxeEYzSVJHQWxiYVVRYVNxRl9veElxVTNxZmtsY29yWm1ZT0JXc090ZmxrS0RVdQ?oc=5"
    ]
   },
   "chip_232": {
@@ -1779,13 +1803,13 @@
   },
   "fed_cook": {
    "date": "2026-12-15",
-   "note": "白宮已於12月14-15日舉行針對Cook的聽證會，表明白宮調查階段已有具體進展，可能即將進入白宮委員會調查結果階段。",
+   "note": "12月14-15日多則新聞報導白宮召開聽證會審查Cook，顯示白宮委員會調查已進行中，可能即將出現調查結果。",
    "links": [
-    "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1VFU2cXpqOUFiSHB2ejRaV3lKUllRNW5mRkUweEgyaTEzQTFQUElRVXZNWUU4TXEtVVI4TXA0RjZ5MDF1ZzhLZENsdzYwSm1OcEtoY040UGlfbWtVbS1mLTQ2MGpic0NzSlZIOHZBR2lUdlhBc0J1UGd1OVA?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnpvWUFrR1lIbDRWSUxYSlBneG43bklZZ1Aza1ZKVFNlRGJySDh2WWhoMm9USERGTjYxQWFYdzl1ZnJNbDQ1LVctWWF4c3hHQUEwRGgtVFd0WjBOZ0h0ZkdzbEx1UUVNOWR2aDFJc1dMRkZYSmRrbEprYVJkdXdveXFTak9jMWRjT2NQQmxCS3dFMzNCLXlwQlk5NDh6SE5fRk5YWXVCRDVwWHcwcXc?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUV6bU5KbTNHeUZFTmJPSWZ3eDVuVWN2ZTdOTERnNmJWSjBBSm9PMTR0bWZBWm9nVm5GcHA0bU1rWldRSmctaGlnS0s4OHVBd09rVl9XYVlqWFNLQVhLSllOMFZORml1aUZ1NmFOQjFzeTRkYVg1aGNNQ2lDTkFkRXJ6QlhJX0k0Y1RYR2tjSFp6MHBZM3c0TXhDbjVqOXBLX0RWTDhXY2gxYm5DTVVybXZ0QXpnaXM?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORE05QXlCTlRzYVhOUi1DbkloRjFtb1lHR3NwRHd3a2twMHdnbjB4RUhWdVV3aGNiRjNLWTRYb19BcXQxQ0RjRm9MVzBYZXBrUnZvUVQzUjIzWElxMncxUkRDWld2RUNOSkVWZHhNRHZRb20wb2Vuc05KQ2JhelRXNDFiSjZzUG9BTlhOQmFISmdieGZoNjhGblhjVXR3MXJOVE9iR0NkdW4?oc=5",
+    "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUkdlVTZMUW1LdFFFd2x6RWszMDdrakRLelRYUjh2S3pyYlo4amYyMTJxUEFfaWpNdjZkcDdQcTJ3cG1rUGVzVWRsaWUzM2xkR3NHTHlFLUVWUEtVUWFFVm10OHpBRHlVMmxMUWV4a1pfUnRDbjhYNjFzZ2JfQjgxZDBrRXRTSllxWWpXbUVpLTJxS0tFU1VyZHJR?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeHZMUGtndm9PZlR1V09ZaGJZOXlLLVliR2JJQ1d1d2huemYzOXcyNHpveEM2OFJBZ2pEYzFEdWR0TndMazIxMlJsRjA2QXpROTVLX1FreHhYbUV2M0wtOVI2MW53TXJjdkN3MVc3TEVmbFNYZ1UtQzhaMEpmSHJ5UmZvS3ZNVTRKb1lhZF9RWmdzU2NyR19xM1lVRdIBoAFBVV95cUxQb0RIRWNqNGU4RHExeWRsQW1pVmRwbnZJaERPUUVXUm9PY0V5a0NFX1NhS0VDVXRpbnVodms0aWlLNXdCUDE5eGdSZ2Z4eER0YV9IVlkyZnM3aUw2U3Bka2ZnaFd0YUlURjBlNFo2UEIzYW5jemoyc0Q3ejR0SXcxOFRzVmE4UmJqTklNU2RFUmpaUDdiSV81QnUxeGg4N0xL?oc=5"
    ]
   }
  },
- "at": "2026-12-15 20:15（台北）"
+ "at": "2026-12-15 22:09（台北）"
 }

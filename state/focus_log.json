@@ -1,106 +1,5 @@
 [
  {
-  "at": "2026-11-29T23:12+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+3（有內文）",
-    "titles": [
-     "黃仁勳重掌輝達面臨國會聽證 聯準會升息陰影加劇美股波動"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Brazil’s Wall Street Revels in Getting Its Banker on the Inside - Bloomberg"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Most Gulf equities gain on global rally, gold rebound; Houthi threats keep caution high - Reuters"
-    ]
-   },
-   {
-    "score": 8.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+3",
-    "titles": [
-     "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 8.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+3",
-    "titles": [
-     "Amazon Angles to Take On Nvidia With Its Own AI Chip Business - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 8.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+3",
-    "titles": [
-     "Nvidia's Huang to Testify, US to Tighten Export Controls, More - Bloomberg.com"
-    ]
-   }
-  ],
-  "background": [
-   "銀價強彈逾 5% 面臨就業數據考驗 美債殖利率居高不下成反彈阻力",
-   "本週操盤筆記：美國非農就業報告、黃仁勳聽證會、邁威爾財報"
-  ],
-  "main": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg",
-  "main_why": "最高分",
-  "second": "黃仁勳重掌輝達面臨國會聽證 聯準會升息陰影加劇美股波動",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 217 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ],
-    [
-     "主軸 204 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "【對利率】100 字，超過 90 字，請精簡"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 154 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "正文寫了媒體名稱（彭博），來源會列在下方，直接寫事實",
-     "用了相對時間（本週），請改寫成月/日"
-    ]
-   ]
-  },
-  "result": "11月非農就業報告12/4公布市場關注數據強弱牽動聯準會升息路徑"
- },
- {
   "at": "2026-11-30T14:16+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2788,5 +2687,106 @@
    ]
   },
   "result": "聯準會連兩度升息摩根大通警告政策恐成股市最大風險"
+ },
+ {
+  "at": "2026-12-15T14:09+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "ppi"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+1",
+    "titles": [
+     "Don't bank on the Fed's interest rate forecast, market expert says - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "US stock futures up as Oracle results boost AI sentiment - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Positive Oracle earnings result does little to ease AI jitters - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Bloomberg"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Alleged Nvidia Chip Smuggler Resigns Following US Charges - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "The US Must Give Nvidia a Hand in Tracking Chips - Bloomberg"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Alibaba Executive’s Firm Was a Client of Alleged Nvidia Smuggler - Bloomberg"
+    ]
+   }
+  ],
+  "background": [
+   "輝達市值蒸發近3兆美元！謝金河嘆跌掉台灣3年GDP：從溢價變折價",
+   "數發部推動AI風險分類框架勞動部搶頭香 發布勞動權益保障指引"
+  ],
+  "main": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg",
+  "main_why": "最高分",
+  "second": "Treasuries Rise as Gains Fade for US Stocks and Oil Prices - Bloomberg",
+  "points": 2,
+  "thin": [
+   "",
+   "重點二"
+  ],
+  "retry": {
+   "重點一": [
+    [
+     "主軸 234 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（彭博），來源會列在下方，直接寫事實",
+     "用了相對時間（今日），請改寫成月/日"
+    ],
+    [
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": []
+  },
+  "result": "輝達市值蒸發近3兆美元，AI支出疑慮拖累銅價"
  }
 ]
