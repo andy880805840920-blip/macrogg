@@ -1335,7 +1335,64 @@
   "p:ai_preempt:eb742fa389e0": "2026-12-14",
   "p:dc_grid:125264b061f0": "2026-12-14",
   "p:dc_grid:3bfc7eaa2d93": "2026-12-14",
-  "p:us_china_truce:79b0eb3432ed": "2026-12-14"
+  "p:us_china_truce:79b0eb3432ed": "2026-12-14",
+  "e50fb62ac9bb": "2026-12-14",
+  "f0d4091c9aec": "2026-12-10",
+  "ab247b248db9": "2026-12-15",
+  "bbadfb48e5ea": "2026-12-14",
+  "958b3ae3e836": "2026-12-14",
+  "03fbf9cb716d": "2026-12-14",
+  "b06d43d00774": "2026-12-14",
+  "815ba986e9fd": "2026-12-14",
+  "ffff7f4453f8": "2026-12-14",
+  "f49718cddfbf": "2026-12-13",
+  "b3f696ed1409": "2026-12-10",
+  "p:fiscal_cr:ec6f0514c8d0": "2026-12-15",
+  "p:fiscal_cr:ca9833589c07": "2026-12-14",
+  "p:fiscal_cr:7964bed72d9c": "2026-12-14",
+  "p:fiscal_cr:0cb1abd499b9": "2026-12-14",
+  "p:fiscal_cr:1f3215375db8": "2026-12-12",
+  "p:fiscal_cr:6770f044f045": "2026-12-11",
+  "p:fiscal_cr:220db9338193": "2026-12-11",
+  "p:fiscal_cr:dc084ae71ad3": "2026-12-11",
+  "p:fiscal_cr:0e1ca6293d28": "2026-12-11",
+  "p:fiscal_cr:de0fa0c6ac31": "2026-12-11",
+  "p:debt_limit:e4e35e04cffb": "2026-12-15",
+  "p:debt_limit:dcecba065aea": "2026-12-15",
+  "p:debt_limit:cc449d9385fe": "2026-12-15",
+  "p:debt_limit:f8512cd3c87e": "2026-12-14",
+  "p:fed_cook:e9f87e797bc1": "2026-12-15",
+  "p:fed_cook:f0a86a9a8714": "2026-12-14",
+  "p:fed_cook:b9be1e95a7d3": "2026-12-15",
+  "p:fed_cook:4b0111cfcc42": "2026-12-15",
+  "p:fed_cook:958b9012cf70": "2026-12-15",
+  "p:fed_cook:f86e0ce3ffe3": "2026-12-15",
+  "p:fed_cook:88a7a424b6b8": "2026-12-15",
+  "p:fed_cook:6a62e36f035d": "2026-12-15",
+  "p:fed_cook:95ec983c29ca": "2026-12-14",
+  "p:fed_cook:b56671fac816": "2026-12-14",
+  "p:h200_china:23524beab95e": "2026-12-15",
+  "p:h200_china:6da899f0a84f": "2026-12-15",
+  "p:h200_china:ae5a9e6cd16d": "2026-12-15",
+  "p:h200_china:d726768ed5e0": "2026-12-15",
+  "p:h200_china:1b40fd1de71c": "2026-12-15",
+  "p:h200_china:c5c1a504550d": "2026-12-15",
+  "p:h200_china:dad74bdaf3b2": "2026-12-15",
+  "p:h200_china:b5d79af49f7b": "2026-12-15",
+  "p:h200_china:67b14921c491": "2026-12-15",
+  "p:h200_china:8d786c0b4dd7": "2026-12-15",
+  "p:chip_232:49102f7eaca8": "2026-12-15",
+  "p:chip_232:78fe338aaf20": "2026-12-15",
+  "p:ai_preempt:e723ef413b79": "2026-12-14",
+  "p:dc_grid:aca037e7f543": "2026-12-11",
+  "p:us_china_truce:06a70ce6bceb": "2026-12-15",
+  "p:us_china_truce:e90d72c132a4": "2026-12-15",
+  "p:us_china_truce:2d29eebf900c": "2026-12-15",
+  "p:us_china_truce:c6f4d5c13ec4": "2026-12-14",
+  "p:us_china_truce:2cc30710ff1b": "2026-12-14",
+  "p:us_china_truce:8ef1eb3f10d3": "2026-12-14",
+  "p:us_china_truce:9bc0057f337f": "2026-12-10",
+  "p:us_china_truce:44ccb10a43da": "2026-12-08"
  },
  "items": [
   {
@@ -1349,6 +1406,20 @@
      "title": "Trump says US working on deal to send oil to China",
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "4c419f8deec0",
+   "topic": "關稅",
+   "channel": "其他",
+   "zh": "川普貿易首席否認政府為維持中國休兵協議而在晶片管制上軟化。",
+   "date": "2026-12-13",
+   "links": [
+    {
+     "title": "Trump trade chief denies administration went soft on chips to maintain China truce",
+     "source": "Politico",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5"
     }
    ]
   },
@@ -1655,11 +1726,11 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2026-12-15",
-   "note": "12月11日川普簽署臨時撥款法案，政策已進入「簽署」階段，下一步應為暫時撥款到期（根據多則新聞指出延長至春季）。",
+   "note": "多則新聞顯示川普已於12月12日簽署短期撥款法案，政策已進入「簽署」階段，暫時撥款延期至2027年3月19日。",
    "links": [
-    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQnByd3d2RnhNcWtPZGtOX1pQQUd1bjdTMDVmVWZZZkd2aXhkdGwzdzl3ckoxbHpPSlRfb3hRRzhlRGdKNU1mZ2dVOC1WT1dzak5fOWczSXVfX1dOUWtpOVhkZVR5VzdkYXVVel9EZ1VkWjU5TENHckE5eVZUNVNjMTJjVU1XWlF6WUdGUWhsdV9YUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUc4ZzRhelVyS25ZLXBEcHpTT3lPN1M2aU1JY1ZSOXpnLXQ1dUtHaFZUSHU4QVJyaXduWWRWS2E5Qjk0cko1LVBkWVBnYjlnRzFMdjloRmo3TGljQnQwTGRKT1duampiYXZ1dXZqSThVMGhCVEo0c2pwcFcwSzdLcW1DTndKS2NWelk1VGRCUHljSGJydHU0Vlh0bXo?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxOMUF6bi1NazBnd2JWMkFtUUt3endOTXdiV1Uxbmt2LWF3SmRlZl9nd2lHMDNkSjIwQjliNWRDVWFVVkZSdHBIVXp4OWxENmZGMFg0Zkk4ME9SbnBHdlRJZTlPeDh6VmpsalVLZ0tPWlpCelloanQyejQzQ1JxYThUdmVUZzF4eXJaLTR4WGRqVDFPU0VNa2tXQmExeVVYUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbWQxSlNtZm1lc193TzBUXzc0NWs0LVpENXJSVEZ0SGt0ZE1ZbmxvY1hIZGhVTDE0d3dka0dmU3R5TXN5UGt2eGdzQmE0dEcxVE9Nb0pPbzh1ODNYUTVhaDI2cXlxc3h0akJwb2JibXpDYXUwMzBIRHdFY1haMk9CdkdQaDFxZU9xS3lsc2s0dzVOd9IBogFBVV95cUxPYk16NjhlSmhjOGkxSFU5bHJPR3ZWOFBNSjk5VjlPZnYzdXg0aHRVTFdGTGZOTmMzRHZHbzJjX1NSU04yTkYxTTBMeUc2enhrajhicHVTZ29JbV9EaFlfVExKZ3MweDFmY3k2a2NwZ1BZX21JdDV1aDI5SlFuNGdSZEdLcnFEWGFwNnBtVXFXdU5qejBGckpndVRqTWNReTZ1UGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcTVYZVh4bUVBZHlMZ1JhUXNrZEl1b0lMRU5IMWNFTV9qTVEtclBLdU5USFRMMC1lamd4QnkxWUtCLTBkRlVtZ0hteGo2UEU1NlhGVVJpRFdrREs1R1gxZXJDUjdqcDdWWE5nRXMtUGFQREpPZmpOYTBYY2NhZ05EQUVDNVI0ejV4MUFuTUttQ3FVUUxDLWRvU0t3bEVpNmxrN2NKOXpLZUpYMlJPVlZ6WVVLNF9NSnUxYVl0U21fYi14Y3pvOElHcWFOOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV0JMblZ2elJWQXVoUm9ENXBRcUR3WTZ6MEMwU0o2bEYzLXFEbDNaUXE5b29CdkJFTGdqdi1JUUY0Q2JXT0piS0tWUi1qcjhRRnhDemJ1bUdVUWlHM01ENU5jN0dXZnhNRTRFNTNSelBIU3hONnBsMFRITFJObkNhRkxiaGFHRHUtQ1I1My1ERU1Qang5M2h1Z05MSXJFNkJFQTlJemJrQkk2NDh4QU5KZFdUd2NYLUlD?oc=5"
    ]
   },
   "debt_limit": {
@@ -1672,20 +1743,20 @@
   },
   "h200_china": {
    "date": "2026-12-15",
-   "note": "多則新聞顯示國會正在質詢Nvidia並推動更嚴格的出口管制法案（Hawley推動晶片禁令、參議員呼籲Lutnick加強管制），表明「國會限制」階段的審議已進入更積極的推動階段。",
+   "note": "Nvidia主動暫停符合美國出口規則的晶片對中出貨，顯示政策可能已進入「國會限制」階段的實質執行，而非僅停留在法案審議。",
    "links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS01FMGpzekloV1FMUXZEQ0FHUy1GcUFLT3NtakVjenFUMGJaUzNGNUJsdzhISHZCQ2ExNVBuSXc4UVo4OUVGV0RqUHluUTkyZks5MUtQbW5jYzQ2N3dNakdiWl90VjBkTDNSOW80NTZWTUFvQzdRUzB2Z19HTUIybThMSDJfaG5XYmlFSHpmbHg0MmpKV0RoODAwNnh1bVZsZ3Y4?oc=5",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGFnSHlnakdfUERFMEw5RVpaeWJzZ2g5bEp5MmdQLVUzUGdGYkludEVHMEFhUno5VzN1Mm9mX2VTTkVQR3V2VjZtSTBwa0NzRHdZYXZac0JaRUl4S2FaUFJsZGJoSDBKVUk0ZTVPYjdoQzJhdUxBRm12YkdsWnZjNURIUkxQNVZWbVplQm54SDBhWmlxVjViamdzWXhLQUFaU3E3Y3p3?oc=5"
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5",
+    "https://news.google.com/rss/articles/CBMigwJBVV95cUxNcUNqenBBLUlZQVFMRDNzX1BwVHMyUTVqc2JQQnFiNlNkdDVER1RvVnc4VWh3RUkzTUxMSGZqMXNzMDgwZ09RTmgtYUk1cXphcEtWQ0NjVC1OQVRMaWJVQTZ4T1piMHZYdXgydlN5emhyN3VoM0wtMkRMXzJ5T2w4cllJQ09LVWhCX3FsMmtqZl94WDdkU2JwT2tCdkhMbzNLdEh5b1FGRjc2UjBnV01tYk5tZkdTbnlTQ09XdnA1cUI0S3BBQy1WY3kxQXlxaTFWaDVnZm14dFlvOFhkaks3bEdRck9rZGxUaTRUTVJfbDFjLVg2V002eV91U3NZaXl1T1c00gGIAkFVX3lxTFBsRTNQYWdPRlVNc09SQkZmRTlybU41SmdrUEFuU2YtNk5jMTNoOFFYWGk0WE5uMXJfb3pBOUJnWGxHaVBHWjFGWmphUkdQLUlzMHNoZTdkYzBVakp4clJyVlJ2OFRRWEZqUU4tYW03ZlQ2TzQzRXB0WmRoVG5ZUUJlZTctRVpUeG8tY2wyaV9lZkhxRWtZNlZXbVZxWERyNTdJMlVPeGNhcVV2Ql9DT196WGN6S0FFdjVEdVRhOGZSRlVhWm5SV21CMGZSdjBISUtCQ3AxcXZDRVNRZXJuMXpjNldkRmk4NlUwZjVQS1FtX19rSE1rZGZLbFNBX25GdkhOLTVocFVwLQ?oc=5",
+    "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wRER6UnFaVVpKTnNyeXhvcjJLcG9GN0Nmek5NVHFLSE5aN0xDM0xTck9TVE9nNlE2MW1abGtiejQtUURsMktMSjl6NTVmM2xSZzRhQ1cwNlVsWWRoSURmRjQyRTJXX3FZZ3BXdw?oc=5"
    ]
   },
   "us_china_truce": {
-   "date": "2026-12-14",
-   "note": "12月11日新聞顯示川普宣布將延長美中貿易休戰，可能表示休戰已延長而非到期，下一階段或日期需要更新。",
+   "date": "2026-12-15",
+   "note": "12月15日多則新聞報導川普與習近平在邁阿密晚宴討論延長貿易休戰，顯示政策可能進入「延長」階段而非到期。",
    "links": [
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdlRBSEQ4bzJTR3NwLWp1MmxkRkxEb1kwSUNKUEVteWxHQlBuVU1YamJhUEdqWTBiS2NFamZYRmVmaGNYWnhIYVgtVV8wbExwbGx3Q2JQS1k2V1JjZUF4UGVvdEphTlI2YXhlNTRBLWcwYTFWcHBvZHFsWjhySTIwWEdCUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWjBIUmh5RUlBbGJkVUhjeG9iamJPSTRJSGw5bFRHa1pEZUlPOGFnZTRFUG41SXJrVkI4S0cwaHI1WXJ3ZXpQQWtqUkU3S19VNjdZb203NmROdEc5RmRrYzF0YXBJOTRnODRzTUg2c0FlLW1jSmliXzBObG5waGhjVlNFNk5HLVVk0gGcAUFVX3lxTE03UWpQZ2RVNnRXaHVQYjY5WENQVXFVZHUzdzFBLVZvd3BBMEJ1NWtBSTZDNzJjV1lPNU9YU1NoV28yWURaaDhjRFJ1dlVhYWZva0lacGlfc0phOF9oR2NieVZFZXlGZExQUHVocU9BQ3l2ajNSeWUtRVU0MWNzMTlTVmNidDlPd0NzRWFBTVJqOURma3FnZ184SnctTA?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVOERIRnFaX01fdlVuUS1RUHMwdnh4aG1LT3Jmd1ZCYXVuem11Z0JYcjVyMWdlSjh4MFY3MU9WbGttSDFzMkVnYVR4NjZLdUM4M2stX0tsc0VWdFV5VHlXekVSa004TU1URE50YmZVNmxDSjloenc?oc=5"
+    "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8yTWZCQmNOWUxzVFJtc3ljdFN1RFZyalUtYW5QNEJJOG9lRE9YalVjaHMwQVNvT1FEdEpCUkZieS1XZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWhYSHRjeWtmOFRCa1JOY1VreGp5dURtSExIOXpCSF92Rm9UZXhGUVBFYVZ1UWs3VjVDOEY5X2dPUTN2alFHMExrc2c0dTQxaWlkbU5RRUpXckY0dk5uNnFpWUNQV1MzdHNpOEplYmhWeTJ3c3Zub0FvRmlxS1d6QWZsZjVsZTgtR0NYdmIyak9WOWtMR0pRTGVZRTZsUEZUR1h0R28xX2U0S0pRZ3lYVE1zcHctS3VoTXNETFlWdF9xSFh5cDhXWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiugJBVV95cUxOX05NeV9mZnVlc1JuOHE3TlphdDBjc0piRm96UFg5QmdiaUM0dWdEVURjdVROQW10aWRLaHlWMnVaZEpMSEdxNUdrdHRFYmxjMFJVRjlnSzdKUkFCWXdNNVlJc3VBY2VzaDBjSHFzaWgyelNZQXFvbm1SWUpNN2JzTHl3NXBJU2xLcGVFM3ZfZU1xRjlxVE1PRG02OEZFWUJlbXZVVFRfdWJ4ZVd5Ml9QaGNiV0VMVHdTdkhKemE3eG5RRXBWNFMwS2szRUo3N2RpcmtSZTg4aEZoOTc5cUc3RWZRNlRPZnVQQjB6TzFaMVJfWHYzM24ycEhqWDRGWXhLMk5TeFR0RmUtYzBIYVJnRHdwOF9XRF91MTNJRGMwUFVxNnBCMFBpb21uMVdMZnJodUFhN09zSGVWdw?oc=5"
    ]
   },
   "dc_grid": {
@@ -1708,13 +1779,13 @@
   },
   "fed_cook": {
    "date": "2026-12-15",
-   "note": "Barron's報導指川普對Cook的鬥爭進入新階段，白宮於12月14日舉行聽證會，顯示白宮調查已進行到聽證階段，可能接近白宮委員會調查結果。",
+   "note": "白宮已於12月14-15日舉行針對Cook的聽證會，表明白宮調查階段已有具體進展，可能即將進入白宮委員會調查結果階段。",
    "links": [
     "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1VFU2cXpqOUFiSHB2ejRaV3lKUllRNW5mRkUweEgyaTEzQTFQUElRVXZNWUU4TXEtVVI4TXA0RjZ5MDF1ZzhLZENsdzYwSm1OcEtoY040UGlfbWtVbS1mLTQ2MGpic0NzSlZIOHZBR2lUdlhBc0J1UGd1OVA?oc=5",
-    "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wTkl5ZVMtQzM1TkNGLVZVRmFfbWpUSUx1QTg1MURwbDJLOUtFdnNyRDJnOVhUZUNUd0pHZUlWbDlxQ1AzYWdMT2dZWDBQTXpjeDVxYmFCVFQ3UnNWX3lmQ1N5Y1lBTFNSQW5jR0NRZmFBWUlrb2RKenlNS09OUzg?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQb3hWUFN4MTRBS1l1N1ZHdWpMUmJMeG5uNk5SbW04RVZKLXJGZjhhOWR2X3NNM0VScnNadXQxREVOU1gzZ2t5Ym1PLUhMeHB0S19YNVpzck1ReUZoU3ZkNG93OGt0NUpSOTMwNUlNemIzbmlQUTJ4ZHc0WEJlZWxxMjRpbUJjR2RiVDZ2NjVSRGpHNjVsRDdTQkhuNjRXdHk0d0x1c0hDZWxlXzhsaHhOYVVBOWZQS055YkVrbTZicFJYOVJHN1FMQlU2RQ?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUnpvWUFrR1lIbDRWSUxYSlBneG43bklZZ1Aza1ZKVFNlRGJySDh2WWhoMm9USERGTjYxQWFYdzl1ZnJNbDQ1LVctWWF4c3hHQUEwRGgtVFd0WjBOZ0h0ZkdzbEx1UUVNOWR2aDFJc1dMRkZYSmRrbEprYVJkdXdveXFTak9jMWRjT2NQQmxCS3dFMzNCLXlwQlk5NDh6SE5fRk5YWXVCRDVwWHcwcXc?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRUV6bU5KbTNHeUZFTmJPSWZ3eDVuVWN2ZTdOTERnNmJWSjBBSm9PMTR0bWZBWm9nVm5GcHA0bU1rWldRSmctaGlnS0s4OHVBd09rVl9XYVlqWFNLQVhLSllOMFZORml1aUZ1NmFOQjFzeTRkYVg1aGNNQ2lDTkFkRXJ6QlhJX0k0Y1RYR2tjSFp6MHBZM3c0TXhDbjVqOXBLX0RWTDhXY2gxYm5DTVVybXZ0QXpnaXM?oc=5"
    ]
   }
  },
- "at": "2026-12-15 07:13（台北）"
+ "at": "2026-12-15 20:15（台北）"
 }

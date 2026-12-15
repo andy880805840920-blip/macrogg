@@ -1,10 +1,5 @@
 [
  {
-  "at": "2026-11-28T23:11+00:00",
-  "mode": "weekly",
-  "result": "10月核心PCE年增3.3%創近三年新高，市場完全定價12月升息一碼"
- },
- {
   "at": "2026-11-29T23:12+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2695,5 +2690,103 @@
    ]
   },
   "result": "G20川習交鋒關稅，川普簽署美越貿易協議"
+ },
+ {
+  "at": "2026-12-15T12:15+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "ppi"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+3",
+    "titles": [
+     "Don't bank on the Fed's interest rate forecast, market expert says - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+3",
+    "titles": [
+     "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.5,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+0.5、熱度+3（有內文）",
+    "titles": [
+     "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+3（有內文）",
+    "titles": [
+     "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+1",
+    "titles": [
+     "Treasuries Rise as Gains Fade for US Stocks and Oil Prices - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Positive Oracle earnings result does little to ease AI jitters - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout",
+   "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力",
+   "It's Not Just \"Trumpflation\" -- President Trump's Policies Are Driving Investors Away From U.S. Stocks. See What Global Pension Experts Had to Say."
+  ],
+  "main": "Don't bank on the Fed's interest rate forecast, market expert says - Reuters",
+  "main_why": "最高分",
+  "second": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 180 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 206 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "聯準會連兩度升息摩根大通警告政策恐成股市最大風險"
  }
 ]
