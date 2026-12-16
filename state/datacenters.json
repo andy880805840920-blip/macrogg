@@ -4635,9 +4635,9 @@
    "at": "2026-12-16"
   },
   "WI": {
-   "hash": "431ed788d970",
-   "policy": "民主黨新領導層關注威州資料中心監管政策，監管機構面臨聚焦。資料中心建設引發能源規劃辯論。",
-   "impact": "若監管政策趨嚴，偏向延緩Microsoft與Oracle資料中心的電力審批與基礎設施建設進度。",
+   "hash": "6d6d678748cf",
+   "policy": "民主黨新領導層關注資料中心監管框架，威州監管機構面臨規範AI資料中心的政策制定壓力。",
+   "impact": "若威州推出更嚴格的能源或環保監管，偏向延緩Microsoft與Oracle資料中心的建設進度。",
    "risk": "中",
    "links": [
     {
@@ -4710,9 +4710,9 @@
    "at": "2026-12-16"
   },
   "LA": {
-   "hash": "9d5fec2e5975",
-   "policy": "州長全力支持資料中心建設。公用事業委員會審議Entergy為Meta興建七座燃氣電廠方案，環保人士援引新BAAJA法要求重新審查。",
-   "impact": "若公用事業委員會核准燃氣電廠方案，Meta Hyperion電力供應可按期推進；若BAAJA法挑戰成立需重新審查，則可能延遲電廠完工時程。",
+   "hash": "ea2dd3dabcb8",
+   "policy": "州長全力支持資料中心建設。公用事業委員會審議 Entergy 為 Meta 興建七座燃氣電廠方案，惟面臨新聯邦法（BAAJA）要求重新審視程序。",
+   "impact": "若公用事業委員會核准電廠方案，Meta Hyperion 電力供應可按期進行。若 BAAJA 法律程序延長，則完工時程面臨推遲風險。",
    "risk": "中",
    "links": [
     {
@@ -4737,9 +4737,9 @@
    "at": "2026-12-16"
   },
   "OH": {
-   "hash": "2b76d97b8fac",
-   "policy": "俄亥俄州議會推動新版資料中心法案，擬固化稅收優惠、設上限並禁止秘密協議，同時降低房產稅負擔。",
-   "impact": "若新法案通過，稅收優惠政策明確化可加速Meta、Google、Amazon、SoftBank等企業投資決策；但電力供應限制偏向延緩完工時程。",
+   "hash": "7abc7013d6b0",
+   "policy": "俄亥俄州議會推動新版資料中心法案，擬固化稅收優惠、設上限並禁止秘密協議，同時降低地產稅負擔。",
+   "impact": "若新法案通過，稅收優惠確定性提高可加速建設；但電力供應與成本管制規範可能延緩部分專案核准進度。",
    "risk": "中",
    "links": [
     {
@@ -4764,9 +4764,9 @@
    "at": "2026-12-16"
   },
   "MI": {
-   "hash": "71fd941973d0",
-   "policy": "州稅務委員會核准資料中心稅收豁免，州議會通過43億美元資料中心稅收優惠；司法部長推動資料中心暫停令，共和黨議員推進削弱環保保護的法案。",
-   "impact": "若暫停令生效則施工延遲，若稅收優惠與環保豁免並行則加速建設；電力傳輸路線反對可能影響基礎設施完工。",
+   "hash": "c0583f478b42",
+   "policy": "州稅務委員會批准資料中心稅收豁免，州議會通過43億美元資料中心稅收優惠；司法部長推動資料中心暫停令，共和黨議員推進削弱環保保護法案。",
+   "impact": "若暫停令生效則延遲建設，若稅收優惠與環保豁免並行則加速；地方暫停令與電力傳輸路線反對偏向延遲完工。",
    "risk": "高",
    "links": [
     {
@@ -4887,9 +4887,9 @@
    "at": "2026-12-16"
   },
   "GA": {
-   "hash": "9cbfdc6d1da7",
-   "policy": "州長更替為民主黨籍Keisha Lance Bottoms；Google宣布投資170億美元喬治亞州資料中心園區並承諾支付電力成本；州PSC批准喬治亞電力公司實時電價協議；部分城市",
-   "impact": "若暫停令推行則Microsoft、CoreWeave、SpaceXAI等現有專案可能面臨審批延遲；Google大規模投資偏向吸引更多資料中心進駐，加劇電力需求競",
+   "hash": "f129f7c7f44e",
+   "policy": "州長更替為民主黨籍，Google宣布投資170億美元建設資料中心園區。州公用事業委員會批准Georgia Power實時電價協議。部分城市推動資料中心暫停令與分區管制。",
+   "impact": "若暫停令生效，則Microsoft、CoreWeave、SpaceXAI的完工時程面臨延遲風險。實時電價協議可能影響營運成本預期。",
    "risk": "中",
    "links": [
     {
@@ -4899,25 +4899,25 @@
      "date": "2026-12-03"
     },
     {
-     "source": "RTO Insider",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYXNwR2xIMGVTWm05MUtpeWZ3NXY0aWVRY0NEUFFTU05MLTBVWXAzVDBlTkJpQ3FVUTE4VWJIWEVkTmFLN2ZnUFQ0bENzdUM0YUQ3WEZhdTkyTkd5UkRSX1dMbDJaQVI2UWJqdE8zUEVJT0Z0NUl3ZUNNVzVtOG9nWU9DWXl4R25z?oc=5",
-     "title": "Georgia PSC Approves Real-time Pricing Settlement with Georgia Power",
-     "date": "2026-12-16"
+     "source": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWkEyVjM4X1ZzdlBpS3JfNndlWjQzc09mdUFwaWJMS08yY1pGTEVsY3d6b2xyb2JHNHVfSjItYW1laWdjTEFLVkZ1eTZLeXFWRmlrMFBvQkpTWnhYZnV4MnNLSG1tNUlySzBfeE9qQUhUX3NyQ2pKUXZzRVlqcFR0N20xRVhkb1hJUElkVVk3YTFFYjM3TzJlbmpwdmhxdmNGX002Mk45bFpGZw?oc=5",
+     "title": "Google to Invest $17 Billion in New Georgia Data-Center Campus",
+     "date": "2026-12-02"
     },
     {
-     "source": "TechRadar",
-     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOSW9OY1BzUkxqYW1ydDFSWjhQSjNDelplNnF1clFLOUwxbnQwNzFPYWdsaU9FM0dmZlFhVFhKMUJoSmJmMDM3cG94c3BnZjUxdnpTTjlUbFZ2NUJmeDkzdmoxNzZGUkRtT3BPcWwzbkg0c3lWOVZGenVMMGJHZ2poVVZ1SEhpMHQ1VThpQ2s5SWxiUkgwalEwS3ljRkdJT1FqcUpkVW0yb1BCb1ZuS2t0NVlVa2FvRFltZmJlamFfajRmeXFNYTNEaUJKUVIwNEJ4UEtaWDRKSmF6NzBhdnR5UmVYczJMMnR2MGEzSGg4dXdPRTlySGxsTmFRQTJTZHpNQXVmcks3UGtHS1dEbEhfSWZpQ3VUUEx3VW5sSlhhNXVUNW1XQnpv?oc=5",
-     "title": "'Reword this without sound[ing] like we broke the law': Georgia city manager reportedly drafted a data center ordinance with a zoning district that doesn't exist using ChatGPT",
-     "date": "2026-12-08"
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
+     "title": "Google Invests $17 Billion in Georgia Data Center Campus",
+     "date": "2026-12-02"
     }
    ],
    "at": "2026-12-16"
   },
   "_fed": {
-   "hash": "9f11715e4ea4",
+   "hash": "63195b3f8133",
    "points": [
     {
-     "zh": "民主黨控制新國會，偏向推動AI數據中心稅收與聯邦許可改革。微軟等科技巨頭呼籲加速AI監管立法，白宮考慮投資AI安全研究所，顯示行政部門積極介入。",
+     "zh": "民主黨控制新國會，推動AI數據中心稅收與聯邦許可改革。微軟總裁敦促加速AI監管立法。共和黨參議員霍利提議數據中心暫停令，顯示跨黨派關注電力成本問題。",
      "links": [
       {
        "source": "Bloomberg",
@@ -4930,7 +4930,7 @@
      ]
     },
     {
-     "zh": "州政府與聯邦層級在數據中心監管上存在分歧。民主黨州檢察長敦促國會禁止聯邦AI優先權，俄亥俄州與密蘇里州推動各自限制措施，新國會偏向尊重州法自主權。",
+     "zh": "州檢察長聯合敦促國會停止聯邦AI法律優先權，偏向州級監管自主。多州推動數據中心稅收與建設限制，反映州層級對聯邦統一規則的抵觸。",
      "links": [
       {
        "source": "Legal 500",
@@ -4943,27 +4943,14 @@
      ]
     },
     {
-     "zh": "數據中心用電與許可成焦點。國會改革聯邦許可程序，但成本分配未定。共和黨議員推動暫停AI數據中心，新國會偏向在稅收與環保間尋求平衡。",
-     "links": [
-      {
-       "source": "Vorys",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazJfWUgwc2t2Tk9vTnRSekJCb1NUTGdqdHdZQXJITGE1SHNyeFlIbWtCNC1wUG1pSWRDNEJVcUtibnVITUNEQ3RicEVmM1NJUjR4Mm9haVpQNTJZRThEOE9vdU1WT3psVHlSdi15VUdxRnNWRkgydGNrOFhqdXNGZ0Y0S3lQdDNZY0Y0My1DNjE5R2hwWXVJRUhNOTI4RXFySVJJcWtVNHJXTmcxZExvM3cyZGZPM1FtUTdJZnpHZw?oc=5"
-      },
-      {
-       "source": "Bloomberg",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZuNnM5SWpWc0lyMlhfNXNRTjRnaDdoR2o1WVBkMnpoRXNUSkhTNHRPZllBeVg5VmVPeXhpeXk2a1c5b2FXYWRQbFZ0a0NkdWRfOXFsX1hoN2dFMFdueHc0bTY2WWtaaUJxNHNLTkVMelI4RGh5YVppRlV3YzVBdldtc0g5NWlDN1NLM1dpMkdJMjIwZ0k0MHZ1aS1ER1BwRnQ5TXd6c29tRXBUY1FKbg?oc=5"
-      }
-     ]
-    },
-    {
-     "zh": "OpenAI領導人積極塑造監管方向，科技業與政策制定者互動頻繁。民主黨新國會偏向建立AI監管框架，但聯邦優先權與州權衡仍未解決。",
+     "zh": "OpenAI領導人試圖影響華盛頓AI監管方向。民主黨新國會準備推進AI護欄政策，但數據中心成本與電力許可問題仍未解決，偏向延續州層級分散監管。",
      "links": [
       {
        "source": "CNBC",
        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5"
       },
       {
-       "source": "Spectrum News 13",
+       "source": "Spectrum News",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRFNGTGhZeW5iS3dIZEdURFIyTnRjSFRXaUpJMmw3cUFKa3VMNnR3bTVSd3FqdjBwS1pMMmJ2LXd5NThwTS1NNVlLRU9PS0FLZGI3a0xyT1V3dFd6X0JIcWhrQ3c5UnRIY3kyV0d5cEVqdjk3SFdVYU5EMzF5RVdDWDFCS2E1ZFhzYWtuSm9DZnNaYkE?oc=5"
       }
      ]
@@ -5344,5 +5331,5 @@
    "zh": "Building 1屋頂約90%完成，施工進度良好；北側變電站施工進度良好但未完成。"
   }
  },
- "at": "2026-12-16 20:06（台北）"
+ "at": "2026-12-16 22:09（台北）"
 }

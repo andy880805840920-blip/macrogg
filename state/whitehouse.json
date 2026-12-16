@@ -1421,7 +1421,39 @@
   "p:us_china_truce:67b628593947": "2026-12-16",
   "p:us_china_truce:c583db0d8e6c": "2026-12-16",
   "p:us_china_truce:e82eb8d3dacc": "2026-12-15",
-  "p:us_china_truce:e59b8fc41ae6": "2026-12-11"
+  "p:us_china_truce:e59b8fc41ae6": "2026-12-11",
+  "99d3ceb63f58": "2026-12-16",
+  "4e19458f49fd": "2026-12-16",
+  "1b2644bb7e49": "2026-12-16",
+  "2dfc865f47c6": "2026-12-16",
+  "2a7effcc6241": "2026-12-15",
+  "f370d97ce50d": "2026-12-12",
+  "84cdd523890e": "2026-12-09",
+  "p:fiscal_cr:d458360f0de3": "2026-12-11",
+  "p:fiscal_cr:8deaa6eda34a": "2026-12-11",
+  "p:fiscal_cr:ba03aa390dd6": "2026-12-09",
+  "p:fiscal_cr:c6b980a6710a": "2026-12-09",
+  "p:fiscal_cr:b6e8ebb0ad39": "2026-12-09",
+  "p:fed_cook:ce75ff45bedc": "2026-12-14",
+  "p:fed_cook:d68e1340adca": "2026-12-14",
+  "p:fed_cook:f6f76f971245": "2026-12-14",
+  "p:fed_cook:1469f0bdcfc3": "2026-12-14",
+  "p:fed_cook:3b3651175654": "2026-12-14",
+  "p:fed_cook:212729707eca": "2026-12-14",
+  "p:fed_cook:6da120b56c4b": "2026-12-14",
+  "p:fed_cook:a4aa6da32081": "2026-12-14",
+  "p:fed_cook:ea3048031158": "2026-12-14",
+  "p:fed_cook:18f62ae7d715": "2026-12-14",
+  "p:h200_china:6b9d02072717": "2026-12-16",
+  "p:h200_china:12dfad761226": "2026-12-16",
+  "p:h200_china:b3e904f612c5": "2026-12-15",
+  "p:h200_china:d4255113ec84": "2026-12-15",
+  "p:h200_china:fe81745cc11f": "2026-12-15",
+  "p:h200_china:3a43ae1e1bd5": "2026-12-15",
+  "p:h200_china:449368060bda": "2026-12-15",
+  "p:h200_china:7795780030fe": "2026-12-15",
+  "p:h200_china:8a6d1d7abe93": "2026-12-15",
+  "p:chip_232:4d47f2104115": "2026-12-15"
  },
  "items": [
   {
@@ -1449,6 +1481,20 @@
      "title": "India and the U.S. ink an interim trade deal in a bid to repair ties strained by Trump’s tariffs",
      "source": "NBC News",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZldJakdlZFRyOWpRMWotUG5hbFVWV2ktNmtyZWxHYnRnak9LeXJwTXk1akVnR1Bnc3BnYUIxS2dhQnVHZW96a3B1SmdXQjFMQ3RCZlpWLXp4alNjUFpFWHJUTG5VOEc1Tmluck1pNXlOYUQ2OEJzTm9HSnVISnN3cjlNVTRGaWpQRFlPVHhBMmkycVNRVEpWSzJGWHhsMGRVLXVRNVVETWpfY001YUxmZ2VyTzRtaGk0?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "abeffaa12966",
+   "topic": "關稅",
+   "channel": "行政命令",
+   "zh": "川普對加拿大祭出50%關稅，加拿大承諾報復。",
+   "date": "2026-12-15",
+   "links": [
+    {
+     "title": "Trump's 50% tariffs on Canada take effect as Carney vows to retaliate",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
     }
    ]
   },
@@ -1783,11 +1829,11 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2026-12-16",
-   "note": "12月12日Roll Call報導川普簽署延長撥款，表示暫時撥款已進入簽署階段，下一步應為新的暫時撥款到期日期（根據12月11日報導延至3月）。",
+   "note": "眾議院通過臨時撥款案延至2026年3月19日，政策可能進入協商階段，下一步截止日期已確定為3月19日。",
    "links": [
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUi1zcGJMdms4S2FSWFBnaTVFbEZzVG5vMGJPdkZjX21wWG0xUTBXaUlieFF0Y0YyaldEdi1kdHBUeVpMSWJiNDVuU0dRVy03M0lQNkpLZ19FLVdaRlNjMVFEY0xUTm1ZeE5HNGs1aGoya05fNUI5RU1Rb3hHazJIdHlqWmt1RlFpZmRTV0dUUzJ1b1pZclpoOFMwTUtMa0hnTzg5eUNBa2RpcW9EeTdURnZDNlZkaHlZamdJMEtR?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMDdaUG43a1dQM2VtZkdnNVFMcjBHb2hGcjJlUlFGUzZRTlUwZlY2UGNpRm1IRkVzSkZMZFFncWFkak9SU1R3TUE5S3d5N0llemhuM2FFZk41Q3V3b3kzY2VzUFB0LWd4N3BXTmE2ZFhIY081U3hkcE5oS0JIa0RxUjRyb0pMQWQ1b1FfMzZtS1RrdVU?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnlHVGo4UVJyQm4xY3MtYVBHSFNvY3M1YTBKbl9JQmlZNTVDMXJsaG5hZnlWdThvUWhnQXZTMXNCcTR6NS1lQWthUk9pNUJwZXFaVlU0TjhTY1hFekU0VFF1QUd2M3hERk1ZN0I3UGFVMm5ucEdnZDdDOWJzNmpBYWhrV1VhM2doamE5X1Rab1B2cjY3Y255U21WM1dLVVJfSWk0RmZVTGRPT0k?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc0l4ZEpKMHNXYXlSb1I2bWl3S1lWQXExUkp0U2lMZHlwNTc0QzJHTUtoYkRnSUdad25Kc1VlZjJEdF9LQ1VRVnhsTTRfRmw5ODF4NHBvR1o1RVh5TndUMnNwXzJnazR5enZKRElEdF8tMGJIZkl6X1RkTlNQTlJnRzhuamV1d3d2UGlwVzlpOHl3Y0RXWWJrMnVBbTV2enRIUnFJdWxZN2l0R0ZtQnRMNElQUW84ZVk?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVzkzSDhuQzhEdGJDN2RFNVJRaXQ3cHZiN2FRaGtfajJZU2pDSUN2MTJFQ0w3SHhKQnRCVE52QUNkZWVaZDlfallRZmlIS1JzcDJfdTVLSDJmSWpiTTFDb0J2bU5lRUFBUnVNQnhCbmc2LThReDVJUEs1SkxQeHpnMzlWMHI4c29lUU11T3pPTVRwTkxNVjE3MGZjdU5lSHRLa3dOMW1ieGNHdTZLUENTVHZDTWczXy0ybXFIaWZIQVpEbXlGamc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42TlQtdFVTc0FiUm5BcjdqOGRtZkNBOERhWnpQM2xEdmJsb3MtSUt1UnRkdXJSYUhOWGtQclp2bGRRZFo4MWhXSXFJQmVBbjRRM2FrWU15M3Z6NkhMQlJaODhBT1I?oc=5"
    ]
   },
   "debt_limit": {
@@ -1800,11 +1846,11 @@
   },
   "h200_china": {
    "date": "2026-12-16",
-   "note": "多則新聞報導Nvidia暫停對中出貨AI晶片，顯示出貨階段可能受阻或面臨新的限制措施。",
+   "note": "12月15日多家媒體報導Nvidia暫停對中出貨多款AI晶片，顯示國會兩項限制法案審議已對出口政策產生實質影響，政策可能正進入國會限制階段的執行。",
    "links": [
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQnpPUzZVMzRXWnRVUU9fdVdQazhkVVdRNmNFSm9zQm4wN3h4QXlMQ3g0SjNTVVk5M0lTQnlFTzJpUU5CaExxa1I0c0d2ZF9xNFFuR1ItV2NQOWVhNzF5X190SmhzS1g0bGJ5cXkyR25wdVFzU2tRdWlzQTNNcGQzYVllZVZWNkM5NnNBbFJ4cUNjUUlPRjFleDRkbWpKQ3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaWVYQ0ZMV0pPZFRwaEZDUDlWb0xRY2c3d1J3YVZxQk9ac21DdUhmRUJZalB2bnBGZHJNNkUtS0NYaC1FU1ZNOGxCRXlwMkxNNUp6VlE1X25fS0xueV9YQkdZbWpMelI2VU92TGtnVDdVLWw5a0h6bzFram5zbGlpXzRteDIyeTJzbzVKY29CemRKR0dpZ3hGdUgxWnhkUTBIdUt5VnJJZXk5eTJ4ZVhzQjFndVJwc0FPQUhVRkN3OFBvbHRYc0xWY3BtOA?oc=5",
-    "https://news.google.com/rss/articles/CBMikwJBVV95cUxPTEJjeHhBMjlGMEhPa2c3cTB5OEZ6WllMSFFzc2ZoMWpYNzlvNGU4SVlaYjJLYk1XTTl2QnBGV25aTExWOGF3eXowdF9wRmk2djd5clRyQUhxZVhVd3RiT196dFlYbTV1N3gtSTlyUUF6ZFJQNWNLcm9zV254eTEwRXV0UzBSWXpFU1h0WFVudGE4X2RBWHZlZ1BJWmF2dWpDQXdDVDFjZ0FkdFJCWHpweV9ybTEwMnExWWE1YzloTFU5RUQwVGtHdzhuYTdkZGk3d0VpSjFTVU1McVcyUVhoVTZRb1JUVVhfWDJsMHM0TnNKY3U1THZCWDFnZ20wWXdVOVJoRDRja2I5MXJrYnA3WXpyaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZEFwUjlTcXloekt3VzAwc0hTVExGMXVzSnN4ZVpDaGdOU2EzQld6ZWtsTE5MNE9qR2twSktFd3ZIaUlUUDJXX2owRVdaMTcxQm0xUWNBcUZVdHpUeWVlU2dmNzlIZk51am91S0p2YXIwdHNiTWpCWk11bldiTWQ3bU5yVktxUkpuUlM0bmlUU2N6RFFWdTFGUVRDaVRoSlY3ZUw5dHpoT1o?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXlSaVpJb3R3YXh4YmVBb0lMZUp2c1VjcmpmZV8taC16MEt5anBmeTEtckx5dkpNbmlSYlA3WFRNTjlzbnR5V0h6NEpzYW5TZGFLUGpMdml6aEthS0hWX0Z5VkZfOEFNWDJ5ZjJrdDRfUkdVbjVBM0d5c2c3V3k2Mk40SDVPN2duTjZZYXVSVFZ1cVQ4UG9WcGk4UjhuSVoxT0hpVFhGSHJGaU0?oc=5",
+    "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbnRWenptc0JqdXpwUXFGTGR1UXpzWW11ejRsUjN2clQyMmQxemFJYXplQ09oeEpnYlF5aGdQdl9PWlVHWV9UYk5hNGxTczhIdGFNUzZ5eGtNc3d6T2tia290NVRKYklabWhzZXhZYVVNUUpzMGh1N1lERm1ldjQ0elhnSUlXZnFpNjlsYUVkUHE1VWh5NElpa3Y1NEZtU2Jrc3FvNWdCNDVOdUNLVXhwZVdlNXdBLWl0emfSAbwBQVVfeXFMUG5QUUYwMDZab043Q1I4M0drcXFjZmFYQ0pveGdzY2stUkN6LVVxbWJudkM5eGllUUxMaWQwSjNDaDktNnJnTS1vU29oSDVfeVY5Ni04LUNRQTlZLTRid0IxX2paZFc1dGYzYTUxY3BrV3J6eTlOaUtpNFlGNTBWVFM2emc3VlN1akhyRnVBbVBSdk9GWDV3SmRZS0tIakM2bElLVDBBYmQ0dUxacC1HWlFhbDVnYUVwcDE3NHU?oc=5"
    ]
   },
   "us_china_truce": {
@@ -1834,13 +1880,13 @@
   },
   "fed_cook": {
    "date": "2026-12-16",
-   "note": "12月16日Trump Panel新聞顯示白宮委員會正在評估是否移除Cook，表明白宮調查階段已進入決策階段，可能即將進入下一步（委員會調查結果）。",
+   "note": "12月14日多則新聞報導白宮委員會聽證會已舉行，司法部確認無現行刑事調查，政策已進入「白宮委員會調查結果」階段，下一步應為調查結果公布。",
    "links": [
-    "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOElmN3U0VDdkTkhpQ2JFaTk3d3lOS1J4TEtIeDMzYS02QTJLSkFwcG1maW9RTTlGVkpkZjRDeG9kUEkybWRkbG1jYnlTUURHOEJUS3plYUxYdDVnYm80LTlPaUhKTjdyNlFMemwtSklwQ0VXMnk1MGlfSC13QzV3aQ?oc=5",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVnVJWC02ZW9iZFk2MDQyMTVId3FHdXZid0U1bGhmaHg4WGp6Zy01Wk13Z2xUTVZxUy1oNjZlRy1uS0pKUk14Q21oQkREcHNoWlIzTk9hbWRZQXVtS1BkVFAwNWM1QmhoUFlZeE9Xc3R0NEsxbWRqS0picjRrRF9pZkM1cFh1VTVvUHlCckFobHpTV3RaWi1RdjlmeVdlMmRMSGNBazI0MGZBdldkVFRpcDBPRDR3cl9qdENPY2lB?oc=5",
-    "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk1NQ0tuNG1SZV9VUU1JZFU3Vnk1emJ3WkNtYks1VzFyalZmcmRRS1IxTmN3T1JwNXNza3V1VG5pN0NwNVQzN3VMOFpwXzVObHZrejFmU0ZCRk45dXhDQXN5QmFFaDRSdm5sU3NyNnBUWkZTMHBQQmdiUFF2c20zWTJVQ0E5QmM?oc=5"
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQjhrZVp0X0FoanQ5Y1RiYmIyNHdkNVA3ZmtOSEF0VzNFMldXcmd5NWlmWTFSdmJUeTEyajlzbUpZOHo0Y3BGbTRwekkzR2pxUnlQdTA2Zzc4ZU5icGk5dTlKT05FYVVoUUVBeW5FYnN1a1FoRHpvVTdQQ1VYbG1jdlozOWJNelVZbnIteXRXN01aWEMzUmViLTNWZUYyQVJ3NEV2WkpUbjlreWRydjd1ajhHT0ZYZ0JlWVYxTmFSUXNiVjhyQlFYLUVHM0ZtWHfSAc8BQVVfeXFMT0I4a2VadF9BaGp0OWNUYmJiMjR3ZDVQN2ZrTkhBdFczRTJXV3JneTVpZlkxUnZiVHkxMmo5c21KWTh6NGNwRm00cHpJM0dqcVJ5UHUwNmc3OGVOYnBpOXU5Sk9ORWFVaFFFQXluRWJzdWtRaER6b1U3UENVWGxtY3ZaMzliTXpVWW5yLXl0VzdNWlhDM1JlYi0zVmVGMkFSdzRFdlpKVG45a3lkcnY3dWo4R09GWGdCZVlWMU5hUlFzYlY4ckJRWC1FRzNGbVh3?oc=5",
+    "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSFd1ei1VenYzWmpuRjh1ZjM1R0luS2VpdkdselBfaDF6a0N5TXEzRjlIZERJcUZLWUNubE9zSTZYUEYwbEdJbGRyaWZnTmp3NlVtNlFTQkhCTWJWV0RxRjZWSnVRRFNEUjFSZksyUTJLalR5R3J5SFBVbTFZNXhUNGxNR1lVVUpCUzhsZTAxYU1veDFxcFFpb2hKSkp1aUtxY3dZMFk0V3hqcDRIb1BwSWZib01YcWNDTGhfb3B6RnBkcGlpekU4LU5LYm54dFhiRmpwUGZn0gHcAUFVX3lxTFBrRjhrNERWdU1ydF9ySjdJbDNkdmlpN2wyb1JJSGhDTjNKT1V6UzgxVm5iaVhsNHZwdjFLcW8tZUtJV09ESWNfMmZvY01VLS13R3FqaDZsNmZwb0tpX2M4VFNEcUJYS3B1ejJxQU4yTDVqMENWVEFMSW5sa0JtRXU2NWNHaGZmQVpTYlMtUVhfTlBPQklTRGpVRFpveUxqcklnRFhzUVBzTkwyeXVrMGhhb3BaX3Q2VlpmaU9rS3gtXy1ZTkZaTU5VcG9Lajg3RXREZUJyYTZ4MjB0R3U?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVjFrekNSd0otOEFZSG91YTBaSUk5NXdQa1A5ZkhUaHZUWjlib3FtWXplOUJ2NDZ2RzRleEpEdWtQMVNhNkk2aEMxMldQWDBCbEcwTnNpTUFVb2VnekFod0ZJOHFzMlZpbkg0VGNBNk41RnJlUEcxRC1iSC1pWUs3WTV2SjA0cElMWkRqeXhCdHpJa2FZcFpJNXIyOVJjTkdGbWVld1ktQk4xT1ozQUE?oc=5"
    ]
   }
  },
- "at": "2026-12-16 20:07（台北）"
+ "at": "2026-12-16 22:10（台北）"
 }
