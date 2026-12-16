@@ -1,82 +1,88 @@
 {
  "hash": "",
- "text": "紐約聯準銀行總裁Williams 12/15（美國時間）表示，預期通膨將持續下降，但明年仍可能需要進一步緊縮政策。他設想經濟成長穩健、失業率降至3.75%，通膨在2029年回到2%目標。FOMC日前升息1碼至4%至4.25%，官員並預期2027年至少再升兩次；Williams也指出AI帶動的支出讓通膨更複雜，關稅仍在推升物價。¶債券交易員在12/16押注12月將出現一波債市上漲行情，並預期10年期殖利率因此大幅下滑。這則報導目前只有標題，內文與細節未見，無法確認交易員下注的具體部位、背後原因，或官員與分析師的解讀。\n印尼與美國達成修訂貿易協議，美國對印尼商品的關稅從原先水準降至18%，該協議於12/16宣布。\n金價12/16下跌，美元走強施壓金價，同時通膨數據仍顯黏性，使市場持續關注利率走向可能維持較高水準。",
+ "text": "財政部長貝森特12/16（美國時間）表示，25年後美元仍將是全球儲備貨幣。同日美股主要指數上揚，大型晶片股反彈，美債殖利率走高、美元走強。¶達拉斯聯邦準備銀行在12/16公布能源調查，12/2至12/10訪問118家德州、路易斯安那州北部與新墨西哥州南部的油氣業者。民主黨在期中選舉拿下德州州長等職位，有受訪者直言對國內能源經濟「完全失去信心」。不過2027年資本支出方面，40%的答題業者預計小幅增加，31%維持今年水準附近。\n債券市場常用的衰退預警指標失去了威脅感，不再像過去那樣發出明確的經濟衰退信號。\n美國風險最高的垃圾債券顯示出日益加重的困境跡象，引發了對更廣泛信用市場的擔憂。",
  "links": [
   {
-   "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-   "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-   "source": "CNBC",
-   "at": "2026-12-15T20:34:26+00:00"
+   "title": "Bessent says dollar will still be world's reserve currency in 25 years",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE03NHJJdHVUNGsyR0stRWlhazc5QjF5TFBwVGxmaTRfQ1p3N2xzSUhnLWhmQ25jd29mZmVNLVFUb2oyYjRkN0Joa21vMnptZUlkd0RMQ3F6UkhIZ0ZfZDRDTU5fdUFXSk1NRmMxYjlwU2MwRW5mVWQ4aVV0aEV1X25jM3REcjVFbmRLNld1S2plb0dSQlRZMHhKczBRel9iTXdsZnRlajM0RnVlSFlKZkgwRHA?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-16T20:40:42+00:00"
   },
   {
-   "title": "Bond Traders Bet Big on December Rally Slashing 10-Year Yields",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNGNPUlE0MFY2Y09BQ2RHNVJYRzQ3amJYUm5DVFRwb1UzSFBBZjJBSV8xRkpYZTRvZlNuZUJTTVdOaWlDLVlaYkUtbXpVTnduMzZ3a1Zfbm9iVi1uTXpTQk1weW9KYTBEOVlXWkJTY2JZeDBqQnNxRmlzUC1GVDFCMW9wb3FRUV9xU0xma3JLSFgwcmRRTHVIbThHQXlwSGpsdTkzbFYxUWNYVHdBR05hVFZIZw?oc=5",
-   "source": "Bloomberg",
-   "at": "2026-12-16T11:33:35+00:00"
+   "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "at": "2026-12-16T21:57:33+00:00"
+  },
+  {
+   "title": "德州變天油業老闆慌了！達拉斯Fed調查：有業者直言「完全失去信心」",
+   "link": "https://tw.stock.yahoo.com/news/%E5%BE%B7%E5%B7%9E%E8%AE%8A%E5%A4%A9%E6%B2%B9%E6%A5%AD%E8%80%81%E9%97%86%E6%85%8C%E4%BA%86-%E9%81%94%E6%8B%89%E6%96%AFfed%E8%AA%BF%E6%9F%A5-%E6%9C%89%E6%A5%AD%E8%80%85%E7%9B%B4%E8%A8%80-%E5%AE%8C%E5%85%A8%E5%A4%B1%E5%8E%BB%E4%BF%A1%E5%BF%83-214003700.html",
+   "source": "Yahoo奇摩股市",
+   "at": "2026-12-16T21:40:03+00:00"
   }
  ],
  "fedwatch": {
-  "date": "2026-12-15",
+  "date": "2026-12-17",
   "method": 8,
   "path": {
    "src": "futures",
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "meetings": [
     {
      "date": "2027-01-27",
-     "start": 4.143333,
-     "end": 4.35,
-     "move_bp": 20.667,
+     "start": 4.144074,
+     "end": 4.345,
+     "move_bp": 20.093,
      "outcomes": [
       [
        25,
-       0.8267
+       0.8037
       ],
       [
        0,
-       0.1733
+       0.1963
       ]
      ],
      "how": "2027-02 合約平均"
     },
     {
      "date": "2027-03-17",
-     "start": 4.35,
-     "end": 4.516071,
-     "move_bp": 16.607,
+     "start": 4.345,
+     "end": 4.522143,
+     "move_bp": 17.714,
      "outcomes": [
       [
        25,
-       0.6643
+       0.7086
       ],
       [
        0,
-       0.3357
+       0.2914
       ]
      ],
      "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
     },
     {
      "date": "2027-04-28",
-     "start": 4.516071,
-     "end": 4.59,
-     "move_bp": 7.393,
+     "start": 4.522143,
+     "end": 4.58,
+     "move_bp": 5.786,
      "outcomes": [
       [
        0,
-       0.7043
+       0.7686
       ],
       [
        25,
-       0.2957
+       0.2314
       ]
      ],
      "how": "2027-05 合約平均"
     },
     {
      "date": "2027-06-09",
-     "start": 4.59,
-     "end": 4.661429,
+     "start": 4.58,
+     "end": 4.651429,
      "move_bp": 7.143,
      "outcomes": [
       [
@@ -92,42 +98,42 @@
     },
     {
      "date": "2027-07-28",
-     "start": 4.661429,
-     "end": 4.665,
-     "move_bp": 0.357,
+     "start": 4.651429,
+     "end": 4.65,
+     "move_bp": -0.143,
      "outcomes": [
       [
        0,
-       0.9857
+       0.9943
       ],
       [
-       25,
-       0.0143
+       -25,
+       0.0057
       ]
      ],
      "how": "2027-08 合約平均"
     },
     {
      "date": "2027-09-15",
-     "start": 4.665,
-     "end": 4.645,
-     "move_bp": -2.0,
+     "start": 4.65,
+     "end": 4.62,
+     "move_bp": -3.0,
      "outcomes": [
       [
        0,
-       0.92
+       0.88
       ],
       [
        -25,
-       0.08
+       0.12
       ]
      ],
      "how": "2027-09 合約日曆日加權反推（N=15、M=15）"
     },
     {
      "date": "2027-10-27",
-     "start": 4.645,
-     "end": 4.645,
+     "start": 4.62,
+     "end": 4.62,
      "move_bp": 0.0,
      "outcomes": [
       [
@@ -143,17 +149,17 @@
     },
     {
      "date": "2027-11-17",
-     "start": 4.645,
-     "end": 4.552692,
-     "move_bp": -9.231,
+     "start": 4.62,
+     "end": 4.539231,
+     "move_bp": -8.077,
      "outcomes": [
       [
        0,
-       0.6308
+       0.6769
       ],
       [
        -25,
-       0.3692
+       0.3231
       ]
      ],
      "how": "2027-11 合約日曆日加權反推（N=17、M=13）"
@@ -161,59 +167,59 @@
    ],
    "next": {
     "date": "2027-01-27",
-    "start": 4.143333,
-    "end": 4.35,
-    "move_bp": 20.667,
+    "start": 4.144074,
+    "end": 4.345,
+    "move_bp": 20.093,
     "outcomes": [
      [
       25,
-      0.8267
+      0.8037
      ],
      [
       0,
-      0.1733
+      0.1963
      ]
     ],
     "how": "2027-02 合約平均"
    },
    "horizon": {
     "date": "2027-03-17",
-    "start": 4.35,
-    "end": 4.516071,
-    "move_bp": 16.607,
+    "start": 4.345,
+    "end": 4.522143,
+    "move_bp": 17.714,
     "outcomes": [
      [
       25,
-      0.6643
+      0.7086
      ],
      [
       0,
-      0.3357
+      0.2914
      ]
     ],
     "how": "2027-03 合約日曆日加權反推（N=17、M=14）"
    },
-   "cum_bp": 37.274,
-   "r0": 4.143333,
+   "cum_bp": 37.807,
+   "r0": 4.144074,
    "r0_src": "2027-01 與 2027-02 合約反推",
    "horizons": [
     {
      "date": "2027-03-17",
      "label": "2027 年 3 月",
-     "cum_bp": 37.274,
+     "cum_bp": 37.807,
      "prev_cum_bp": 38.381
     },
     {
      "date": "2027-06-09",
      "label": "2027 年中",
-     "cum_bp": 51.81,
-     "prev_cum_bp": 53.524
+     "cum_bp": 50.736,
+     "prev_cum_bp": 51.095
     },
     {
      "date": "2027-11-17",
      "label": "2027 年底",
-     "cum_bp": 40.936,
-     "prev_cum_bp": 47.849
+     "cum_bp": 39.516,
+     "prev_cum_bp": 36.782
     }
    ],
    "prev": {
@@ -256,107 +262,138 @@
   }
  },
  "text_source": "model-content",
- "at": "2026-12-16T14:10:07.995235+00:00",
+ "at": "2026-12-16T23:12:44.324056+00:00",
  "layout": "main",
  "topics": {
-  "hash": "582150b718b9ec7d",
+  "hash": "216ad5dcc7fbf189",
   "items": [
    {
     "id": "fed",
     "label": "聯準會",
-    "text": "11月生產者物價環比下跌0.1%符合預期，10年期美債殖利率小幅下滑至4.84%，但市場仍預期聯準會明年1月升息，以及2027年再升至少兩次，高借貸成本將持續壓低對債務融資依賴重的企業估值",
+    "text": "聯準會鷹派立場持續施壓新興市場，外資撤離新興市場債券基金速度創疫情以來最快，5週流出242億美元。瑞銀策略主管指出美國通膨居高不下可能促使Fed進一步升息，市場預期明年1月與3月連續升息機率達50%，投資人擔憂Fed政策引發更廣泛賣壓",
     "links": [
      {
-      "title": "US Stock Market Today: S&P 500 Futures Rebound On Fed Tightening And Retail Test",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131247045.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "at": "2026-12-16T13:12:47+00:00"
+      "title": "新興市場光環褪色！Fed鷹派嚇跑外資 債券基金5周失血242億美元 創疫情以來最快",
+      "link": "https://tw.stock.yahoo.com/news/%E6%96%B0%E8%88%88%E5%B8%82%E5%A0%B4%E5%85%89%E7%92%B0%E8%A4%AA%E8%89%B2-fed%E9%B7%B9%E6%B4%BE%E5%9A%87%E8%B7%91%E5%A4%96%E8%B3%87-%E5%82%B5%E5%88%B8%E5%9F%BA%E9%87%915%E5%91%A8%E5%A4%B1%E8%A1%80242%E5%84%84%E7%BE%8E%E5%85%83-%E5%89%B5%E7%96%AB%E6%83%85%E4%BB%A5%E4%BE%86%E6%9C%80%E5%BF%AB-212003538.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-16T21:20:03+00:00"
      }
     ]
    },
    {
     "id": "oil",
     "label": "油價",
-    "text": "油價12/16上漲超過1%，但仍徘徊在四個月低點附近；日本11月進口油價以日圓計創歷史新高，反映伊朗局勢持續拖累供應",
+    "text": "美國原油庫存12/11當週意外減少210萬桶至4.225億桶，終止連續5週增加，加上中東油輪遭無人機攻擊，推動油價12/16強彈逾3%，布蘭特原油收86.18美元、WTI收78.34美元。不過國際能源署預估2027年全球供應仍超過需求250萬桶，過剩壓力仍限制漲幅",
     "links": [
      {
-      "title": "Japan's November oil import price in yen hits record as Iran war drags on",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
-      "source": "Reuters",
-      "at": "2026-12-16T04:30:09+00:00"
+      "title": "美國原油庫存意外降210萬桶 國際油價週三盤中漲逾2%",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E5%8E%9F%E6%B2%B9%E5%BA%AB%E5%AD%98%E6%84%8F%E5%A4%96%E9%99%8D210%E8%90%AC%E6%A1%B6-%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E9%80%B1%E4%B8%89%E7%9B%A4%E4%B8%AD%E6%BC%B2%E9%80%BE2-223703829.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-16T22:37:03+00:00"
      },
      {
-      "title": "Oil prices rise more than 1% but remain near four-month lows",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
-      "source": "Reuters",
-      "at": "2026-12-16T12:33:21+00:00"
+      "title": "〈能源盤後〉美庫存意外大減 打臉過剩疑慮、油輪遇襲！原油強彈3.6% 布油站回86美元",
+      "link": "https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E7%BE%8E%E5%BA%AB%E5%AD%98%E6%84%8F%E5%A4%96%E5%A4%A7%E6%B8%9B-%E6%89%93%E8%87%89%E9%81%8E%E5%89%A9%E7%96%91%E6%85%AE-%E6%B2%B9%E8%BC%AA%E9%81%87%E8%A5%B2-%E5%8E%9F%E6%B2%B9%E5%BC%B7%E5%BD%883-213003256.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-16T21:30:03+00:00"
      }
     ]
    },
    {
     "id": "equity",
     "label": "美股",
-    "text": "輝達、Google、Anthropic接連推出融資優惠措施，Anthropic代付資料中心業者TeraWulf部分利息、將垃圾債殖利率壓至8.6%，輝達則協助英國新創Nscale融資以續建西維吉尼亞資料中心，兩項舉措旨在紓解AI算力市場融資成本壓力",
+    "text": "Anthropic傳籌資170億美元採購輝達晶片，加上蘋果與美光達成85億美元合作協議，12/16美股全面收漲，道瓊終結連5黑漲202點、那指漲1.48%、費半狂漲5.99%，台積電ADR大漲5.04%",
     "links": [
      {
-      "title": "【美股盤前】「AI央行」上線！輝達、Google、Anthropic齊放水",
-      "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-ai%E5%A4%AE%E8%A1%8C-%E4%B8%8A%E7%B7%9A-%E8%BC%9D%E9%81%94-google-131500665.html",
+      "title": "AI利多激勵！美股全面收漲「道瓊終結連五黑」　台積電ADR大漲5％",
+      "link": "https://tw.stock.yahoo.com/news/ai%E5%88%A9%E5%A4%9A%E6%BF%80%E5%8B%B5-%E7%BE%8E%E8%82%A1%E5%85%A8%E9%9D%A2%E6%94%B6%E6%BC%B2-%E9%81%93%E7%93%8A%E7%B5%82%E7%B5%90%E9%80%A3%E4%BA%94%E9%BB%91-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E5%A4%A7%E6%BC%B25-222156455.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-12-16T13:15:00+08:00"
+      "at": "2026-12-16T22:21:56+08:00"
      }
     ]
    },
    {
     "id": "semi",
     "label": "AI 與半導體",
-    "text": "AI算力客戶開始分擔資料中心融資成本。Anthropic同意為TeraWulf的52.5億美元融資分攤利息，將該垃圾債券殖利率從約11%壓低至8.6%，這是首例AI客戶為房東分擔借貸成本；輝達也正與Nscale洽談提供財務擔保協助融資，該資料中心與Anthropic合約價值最高450億美元",
+    "text": "輝達12/16盤中強勢反彈超3%，股價回升至121.89美元，受惠於川普表示願擴大對中國晶片出口。美光受蘋果85億美元合作激勵漲逾6%，AMD勁揚6%、博通上漲近4%，半導體族群整體氣氛回溫",
     "links": [
      {
-      "title": "【美股盤前】「AI央行」上線！輝達、Google、Anthropic齊放水",
-      "link": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%89%8D-ai%E5%A4%AE%E8%A1%8C-%E4%B8%8A%E7%B7%9A-%E8%BC%9D%E9%81%94-google-131500665.html",
+      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports",
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "at": "2026-12-16T22:16:53+00:00"
+     }
+    ]
+   },
+   {
+    "id": "twf",
+    "label": "台指期",
+    "text": "台指期12/16夜盤大漲935點，台積電期貨盤後上漲50元，受美股科技股全面反彈激勵。台股當日早盤重挫逾1,254點後午盤翻紅，終場上漲764點收36,866點，台指期結算空單回補為主要推力",
+    "links": [
+     {
+      "title": "台股殺逾1200點又翻紅！外資逆勢「搶買12檔」抗跌股　聯發科喊5500元、2檔營收暴增逾174％",
+      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%AE%BA%E9%80%BE1200%E9%BB%9E%E5%8F%88%E7%BF%BB%E7%B4%85-%E5%A4%96%E8%B3%87%E9%80%86%E5%8B%A2-%E6%90%B6%E8%B2%B712%E6%AA%94-%E6%8A%97%E8%B7%8C%E8%82%A1-%E8%81%AF%E7%99%BC%E7%A7%91%E5%96%8A5500%E5%85%83-225000907.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-12-16T13:15:00+08:00"
+      "at": "2026-12-16T22:50:00+08:00"
+     },
+     {
+      "title": "【盤前】AI股大反攻費半飆近6%！台指夜盤漲935點　台股今有戲拚續攻",
+      "link": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-ai%E8%82%A1%E5%A4%A7%E5%8F%8D%E6%94%BB%E8%B2%BB%E5%8D%8A%E9%A3%86%E8%BF%916-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%BC%B2935%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%9C%89%E6%88%B2%E6%8B%9A%E7%BA%8C%E6%94%BB-222500259.html",
+      "source": "Yahoo奇摩新聞",
+      "at": "2026-12-16T22:25:00+08:00"
+     }
+    ]
+   },
+   {
+    "id": "election",
+    "label": "期中選舉",
+    "text": "阿拉斯加州結束對聯邦參議院選舉的調查，該選舉曾遭川普司法部挑戰。",
+    "links": [
+     {
+      "title": "Alaska Ends Probe of US Senate Race Challenged by Trump’s DOJ",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNnllTF9ZbHlVVmFQSVptaFZLTmlKWXRJU1lmRHdjVXFYVngxNGx2Vk8yWk15clJzbHJxQTFId3NkaVpMNjRMVzFkdThmU0VkbVBYaUJfSzVPWFllcFhQTzJJX0VIbEQyZndBMjA1OVJVb3Rlc2lOaVp0WFRsQ2g3M2lnbU56OG1VNm12QTd5VDlEM1pxaTA1T1JqNDJPWFlTa3B2M0RnaldIS3p4THcxM2pB?oc=5",
+      "source": "Bloomberg",
+      "at": "2026-12-16T20:22:50+00:00"
      }
     ]
    },
    {
     "id": "gold",
     "label": "黃金",
-    "text": "美元升至21個月高點、聯準會升息預期升溫，使黃金價格下跌；黃金自2026年高點回檔逾30%，但貴金屬專家認為其避險價值未變，預估若聯準會升息激進，短期金價承壓，但油價疲軟與美國就業放緩將限制升息空間，長期利率終將轉向調降",
+    "text": "黃金現貨價格12/16跌破3,650美元至3,644.49美元，較前日下跌，受美元走強與美債殖利率上升影響。黃金作為避險資產的吸引力下降，投資人轉向多元投資管道",
     "links": [
      {
-      "title": "TSX futures inch lower amid gold price drop",
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tsx-futures-inch-lower-amid-125209927.html?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "at": "2026-12-16T12:52:09+00:00"
-     },
-     {
-      "title": "金價自高點重挫逾三成 專家看好仍是最佳避險工具但需耐心",
-      "link": "https://tw.stock.yahoo.com/news/%E9%87%91%E5%83%B9%E8%87%AA%E9%AB%98%E9%BB%9E%E9%87%8D%E6%8C%AB%E9%80%BE%E4%B8%89%E6%88%90-%E5%B0%88%E5%AE%B6%E7%9C%8B%E5%A5%BD%E4%BB%8D%E6%98%AF%E6%9C%80%E4%BD%B3%E9%81%BF%E9%9A%AA%E5%B7%A5%E5%85%B7%E4%BD%86%E9%9C%80%E8%80%90%E5%BF%83-130019735.html",
+      "title": "國際金價週三盤中跌破 3,650 美元 避險買盤聚焦多元投資管道",
+      "link": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E9%87%91%E5%83%B9%E9%80%B1%E4%B8%89%E7%9B%A4%E4%B8%AD%E8%B7%8C%E7%A0%B4-3-650-%E7%BE%8E%E5%85%83-%E9%81%BF%E9%9A%AA%E8%B2%B7%E7%9B%A4%E8%81%9A%E7%84%A6%E5%A4%9A%E5%85%83%E6%8A%95%E8%B3%87%E7%AE%A1%E9%81%93-223659539.html",
       "source": "Yahoo奇摩股市",
-      "at": "2026-12-16T13:00:19+00:00"
+      "at": "2026-12-16T22:36:59+00:00"
+     }
+    ]
+   },
+   {
+    "id": "fx",
+    "label": "匯率",
+    "text": "美元兌加幣匯率12/16衝上21個月新高，加拿大通膨降溫與原油價格走低導致加幣拋售，同時美國聯準會升息預期強勁，利率期貨市場顯示市場預估Fed明年1月升息機率約83%，資金持續轉向美元",
+    "links": [
+     {
+      "title": "美元強升壓境 美元兌加幣匯率衝上21個月新高",
+      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%85%83%E5%BC%B7%E5%8D%87%E5%A3%93%E5%A2%83-%E7%BE%8E%E5%85%83%E5%85%8C%E5%8A%A0%E5%B9%A3%E5%8C%AF%E7%8E%87%E8%A1%9D%E4%B8%8A21%E5%80%8B%E6%9C%88%E6%96%B0%E9%AB%98-223706782.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-16T22:37:06+00:00"
      }
     ]
    }
   ],
-  "at": "2026-12-16T14:10:31.378441+00:00"
+  "at": "2026-12-16T23:13:08.767628+00:00"
  },
  "main_source_titles": [
-  "New York Fed President Williams points to more rate hikes, cites AI's impact",
-  "Bond Traders Bet Big on December Rally Slashing 10-Year Yields"
+  "Bessent says dollar will still be world's reserve currency in 25 years",
+  "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+  "德州變天油業老闆慌了！達拉斯Fed調查：有業者直言「完全失去信心」"
  ],
- "headline": "紐約聯準銀行總裁Williams：明年仍需再升息",
- "rate_note": "Williams暗示明年仍有升息空間，偏向支撐短端利率、延後降息預期。10年期殖利率12/16盤中 +3bp至4.87%，市場同樣偏向反映緊縮預期。",
+ "headline": "貝森特：美元25年後仍是儲備貨幣",
+ "rate_note": "貝森特的表態與升息預期無直接關聯，對利率方向不明確；不過10年期殖利率12/16收盤+6bp至4.89%，市場同步反映美元走強與殖利率上行。",
  "recent_mains": [
-  {
-   "headline": "Williams稱明年仍需進一步緊縮",
-   "titles": [
-    "Fed’s Williams Says More Tightening Needed to Curb Inflation",
-    "New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades"
-   ],
-   "at": "2026-12-15T23:10:32.290715+00:00"
-  },
   {
    "headline": "美債殖利率曲線趨平經濟訊號仍不明朗",
    "titles": [
@@ -372,9 +409,46 @@
     "Bond Traders Bet Big on December Rally Slashing 10-Year Yields"
    ],
    "at": "2026-12-16T14:10:07.995235+00:00"
+  },
+  {
+   "headline": "貝森特：美元25年後仍是儲備貨幣",
+   "titles": [
+    "Bessent says dollar will still be world's reserve currency in 25 years",
+    "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+    "德州變天油業老闆慌了！達拉斯Fed調查：有業者直言「完全失去信心」"
+   ],
+   "at": "2026-12-16T23:12:44.324056+00:00"
   }
  ],
  "archive": {
+  "2026-12-17": {
+   "headline": "貝森特：美元25年後仍是儲備貨幣",
+   "text": "財政部長貝森特12/16（美國時間）表示，25年後美元仍將是全球儲備貨幣。同日美股主要指數上揚，大型晶片股反彈，美債殖利率走高、美元走強。¶達拉斯聯邦準備銀行在12/16公布能源調查，12/2至12/10訪問118家德州、路易斯安那州北部與新墨西哥州南部的油氣業者。民主黨在期中選舉拿下德州州長等職位，有受訪者直言對國內能源經濟「完全失去信心」。不過2027年資本支出方面，40%的答題業者預計小幅增加，31%維持今年水準附近。\n債券市場常用的衰退預警指標失去了威脅感，不再像過去那樣發出明確的經濟衰退信號。\n美國風險最高的垃圾債券顯示出日益加重的困境跡象，引發了對更廣泛信用市場的擔憂。",
+   "rate_note": "貝森特的表態與升息預期無直接關聯，對利率方向不明確；不過10年期殖利率12/16收盤+6bp至4.89%，市場同步反映美元走強與殖利率上行。",
+   "links": [
+    {
+     "title": "Bessent says dollar will still be world's reserve currency in 25 years",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSE03NHJJdHVUNGsyR0stRWlhazc5QjF5TFBwVGxmaTRfQ1p3N2xzSUhnLWhmQ25jd29mZmVNLVFUb2oyYjRkN0Joa21vMnptZUlkd0RMQ3F6UkhIZ0ZfZDRDTU5fdUFXSk1NRmMxYjlwU2MwRW5mVWQ4aVV0aEV1X25jM3REcjVFbmRLNld1S2plb0dSQlRZMHhKczBRel9iTXdsZnRlajM0RnVlSFlKZkgwRHA?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-16T20:40:42+00:00"
+    },
+    {
+     "title": "Update: US Equity Indexes Advance as Chipmakers Bounce Amid Rising Treasury Yields, Surging Dollar",
+     "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-chipmakers-215733546.html?.tsrc=rss",
+     "source": "Yahoo Finance",
+     "at": "2026-12-16T21:57:33+00:00"
+    },
+    {
+     "title": "德州變天油業老闆慌了！達拉斯Fed調查：有業者直言「完全失去信心」",
+     "link": "https://tw.stock.yahoo.com/news/%E5%BE%B7%E5%B7%9E%E8%AE%8A%E5%A4%A9%E6%B2%B9%E6%A5%AD%E8%80%81%E9%97%86%E6%85%8C%E4%BA%86-%E9%81%94%E6%8B%89%E6%96%AFfed%E8%AA%BF%E6%9F%A5-%E6%9C%89%E6%A5%AD%E8%80%85%E7%9B%B4%E8%A8%80-%E5%AE%8C%E5%85%A8%E5%A4%B1%E5%8E%BB%E4%BF%A1%E5%BF%83-214003700.html",
+     "source": "Yahoo奇摩股市",
+     "at": "2026-12-16T21:40:03+00:00"
+    }
+   ],
+   "at": "2026-12-16T23:12:44.324056+00:00",
+   "weekly": false,
+   "points": 2
+  },
   "2026-12-16": {
    "headline": "紐約聯準銀行總裁Williams：明年仍需再升息",
    "text": "紐約聯準銀行總裁Williams 12/15（美國時間）表示，預期通膨將持續下降，但明年仍可能需要進一步緊縮政策。他設想經濟成長穩健、失業率降至3.75%，通膨在2029年回到2%目標。FOMC日前升息1碼至4%至4.25%，官員並預期2027年至少再升兩次；Williams也指出AI帶動的支出讓通膨更複雜，關稅仍在推升物價。¶債券交易員在12/16押注12月將出現一波債市上漲行情，並預期10年期殖利率因此大幅下滑。這則報導目前只有標題，內文與細節未見，無法確認交易員下注的具體部位、背後原因，或官員與分析師的解讀。\n印尼與美國達成修訂貿易協議，美國對印尼商品的關稅從原先水準降至18%，該協議於12/16宣布。\n金價12/16下跌，美元走強施壓金價，同時通膨數據仍顯黏性，使市場持續關注利率走向可能維持較高水準。",
@@ -568,40 +642,6 @@
     }
    ],
    "at": "2026-12-10T14:12:20.163732+00:00",
-   "weekly": false,
-   "points": 2
-  },
-  "2026-12-09": {
-   "headline": "Warsh 面臨升息決策與白宮降息壓力",
-   "text": "FOMC 利率決策將於12/9（美國時間）公布，市場關注 Warsh 是否再度頂著川普的壓力升息。白宮助理Harp已代表川普寫信給聯準會理事，要求降息，川普與經濟顧問也公開批評聯準會升息出於政治考量。Warsh 的政策評分只有C+，低於前主席鮑爾的B-；通膨仍明顯高於2%目標。決議公布前，日圓走弱，日本干預匯市的風險升高。¶美國財政部長貝森特表示，伊朗經濟正在崩潰，美方同時推出新制裁，目標鎖定石油運輸環節（12/8，美國時間）。這項說法目前只有標題與官方摘要可佐證，未見進一步細節；制裁對象與規模，仍待後續官方說明。\n川普要求聯準會降息，但聯準會正準備升息，兩者立場相悖，反映出政策制定者與行政部門對經濟前景的分歧。\n美國司法部起訴晶片走私案件，同時聯準會被普遍預期將提高利率，顯示政府在科技產業監管與貨幣政策上同步採取緊縮立場。",
-   "rate_note": "決議尚未公布，若 Warsh 堅持升息、聲明偏鷹，偏向推升短端利率；若態度鬆動則偏向壓低。10年期12/9盤中-3bp至4.97%，市場目前並未偏向任何一邊。",
-   "links": [
-    {
-     "title": "Yen Weakens as Fed Decision Looms, Raising Intervention Risk",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFprVV84aGxyM1htemFWSU5mVUdnLTRpeG1yNmlhU0dGWmwxYU5nblVvUjNxOW9yMEJKdHlJM21KMGhnYjFlZmhTS1J3YVJlT0tJTnlONDZPTzVpREp2eXg0TVpOM0lTLWRPaklrdzN6bGFza3dQdUdVeEpIVy03ZzU0LUo2cVhDRDJYUHBoUlBrVUg5OWw5WlNHQXF1ZEhyLWRiUFJlTEtBSjYtdlFR?oc=5",
-     "source": "Bloomberg",
-     "at": "2026-12-09T10:29:04+00:00"
-    },
-    {
-     "title": "Liesman: Fed's Warsh is set to defy Trump on rates…again",
-     "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-trump-fed-rate-hike.html",
-     "source": "CNBC",
-     "at": "2026-12-09T13:05:01+00:00"
-    },
-    {
-     "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
-     "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-     "source": "Yahoo Finance",
-     "at": "2026-12-09T14:01:46+00:00"
-    },
-    {
-     "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-     "source": "Reuters",
-     "at": "2026-12-08T20:54:29+00:00"
-    }
-   ],
-   "at": "2026-12-09T14:10:29.240702+00:00",
    "weekly": false,
    "points": 2
   }
