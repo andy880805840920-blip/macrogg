@@ -1,96 +1,5 @@
 [
  {
-  "at": "2026-11-30T23:17+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "jolts"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Inflation-Linked Bond Bets Sour as Returns Lag Most Since 2022 - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Treasuries Fall as Traders Look Ahead to Jobs Data, Fed Meeting - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "US Bonds: Trending News, Latest Updates, Analysis - Bloomberg.com",
-     "Nvidia: Trending News, Latest Updates, Analysis - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "US banks tap Fed repo facility for $65 billion as month-end funding pressure weighs - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Fed-hired consultant provides deeper look into Silicon Valley Bank's failure - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Fed’s Bowman to Finalize Basel Plan Soon in Win for Wall Street - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path - Bloomberg.com"
-    ]
-   }
-  ],
-  "prior_old": [
-   "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations"
-  ],
-  "background": [
-   "川普家族加密項目週末暴跌 WLFI 代幣重挫 67% 陷流動性危機",
-   "Update: Communication Services, Technology Help Lift US Equity Indexes While Treasury Yields Advance With Dollar"
-  ],
-  "main": "Timing of Trump’s Tariffs Tests Fed, Congress on Inflation Tolerance - Bloomberg.com",
-  "main_why": "最高分",
-  "second": "Inflation-Linked Bond Bets Sour as Returns Lag Most Since 2022 - Bloomberg.com",
-  "points": 2,
-  "retry": {
-   "重點一": []
-  },
-  "result": "列標題：呼叫失敗（Anthropic：404 Client Error: Not Found for url: https://api.anthropic.com/v1/messages；Gemini：503 Server Error: Service Unavailable for url: https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent）"
- },
- {
   "at": "2026-12-01T12:03+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2787,5 +2696,111 @@
    ]
   },
   "result": "Williams稱明年仍需進一步緊縮"
+ },
+ {
+  "at": "2026-12-16T12:07+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "ppi",
+   "retail"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Treasury curve flattens, but economic message remains unclear - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Indonesia Says US Tariffs Cut to 18% in Revised Trade Deal - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+2",
+    "titles": [
+     "Bond Market’s Go-To Recession Gauge Has Lost Its Sense of Menace - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+2",
+    "titles": [
+     "Bond Traders Bet Big on December Rally Slashing 10-Year Yields - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+2",
+    "titles": [
+     "Fed's Williams says 'some further' policy tightening likely in 2027 - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+2",
+    "titles": [
+     "Fed’s Williams Says More Tightening Needed to Curb Inflation - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+2",
+    "titles": [
+     "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "New York Fed President Williams points to more rate hikes, cites AI's impact"
+  ],
+  "main": "Treasury curve flattens, but economic message remains unclear - Reuters",
+  "main_why": "最高分",
+  "second": "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks - Reuters",
+  "points": 2,
+  "thin": [
+   "重點一",
+   ""
+  ],
+  "retry": {
+   "重點一": [
+    [
+     "用了相對時間（今日），請改寫成月/日"
+    ],
+    [
+     "用了相對時間（前一交易日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 175 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ],
+    [
+     "用了相對時間（上週），請改寫成月/日"
+    ]
+   ]
+  },
+  "result": "美債殖利率曲線趨平經濟訊號仍不明朗"
  }
 ]

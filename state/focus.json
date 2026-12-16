@@ -1,24 +1,18 @@
 {
  "hash": "",
- "text": "紐約聯準銀行總裁Williams在12/15（美國時間）表示，預期通膨將逐步回落，但明年仍可能需要進一步升息，以達成充分就業與物價穩定的雙重使命。他設想經濟穩健成長、失業率降至3.75%、通膨2029年回到2%目標。他指出AI帶動的支出使經濟呈現雙軌，也讓通膨更複雜，關稅亦持續影響物價。¶貝萊德在12/15的報導中預期，新興市場債券將在2027年反彈，主因是美元對這類資產的拖累逐漸消退。目前僅有標題，無法得知貝萊德對反彈幅度、時點或影響美元走勢因素的進一步說明，也看不到市場或其他分析師的看法。\n甲骨文股價上漲帶動人工智慧交易樂觀情緒，美國股指期貨12/15上升。\n儘管甲骨文股價12/15跳漲，但能源類股下跌拖累美國股市收盤走低。",
+ "text": "美債殖利率曲線在12/16出現趨平，但這波變化究竟反映什麼樣的經濟訊號，市場仍看不清楚。目前可確認的只有標題所述的曲線趨平與訊號不明，其餘細節並無更多說明。¶紐約聯儲主席威廉斯12/15（美國時間）表示，預期通膨將持續下滑，但明年仍可能適度進一步緊縮政策，並勾勒失業率降至3.75%、通膨2029年回到2%的情境。此番談話距聯準會上週升息一碼至4%至4.25%不到一週，官員們預期2027年至少再升息兩次。威廉斯指出，人工智慧帶動的支出使經濟呈現雙軌，也讓通膨更難處理。\n印尼與美國達成修訂貿易協議，美國對印尼商品的關稅從原先水準降至18%，該協議於12/16宣布。\n金價因美元走強而下跌，市場聚焦於通膨仍具黏性導致利率前景不明朗，12/16金價承壓。",
  "links": [
   {
-   "title": "Fed’s Williams Says More Tightening Needed to Curb Inflation",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWxZTzJlU2FPcGRmTkN4UExKTjZhR1BZYk5sUkljNWtGMll3b0U3cmVrd3BFUkh2aWJzWFlNd0tqdmU0UjNvUGdGOFVzVlpTSVg1QjJxcUU1a2VKZVVXWjJfM0E5M3VlN0MxdDJEWS0zSlVhSUtWTmY5TmhqVWt2ZDZ2alhiaE5XMGo4cDh3SjY3TVp4TjF4N19tY2w0Rmw1eEJvYlBIWnlXTWYzUzNWdA?oc=5",
-   "source": "Bloomberg",
-   "at": "2026-12-15T20:00:00+00:00"
+   "title": "Treasury curve flattens, but economic message remains unclear",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+   "source": "Reuters",
+   "at": "2026-12-16T06:03:45+00:00"
   },
   {
    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
    "source": "CNBC",
    "at": "2026-12-15T20:34:26+00:00"
-  },
-  {
-   "title": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGRmYkd5eFZSdUhqWXVJYUNHcVRHUU1BT3J3NWg2Q2xxVHpWeUkwWmJSQ1AwbFJuODAzalVIR00xNmxkTHo3YUJBV3lxQUl6RmNBWm5HYlRkM0JNZmNETkZPT0ZWaUg2T2hHYTdxbmIwbkZsZE9XcWg3N2RFMDBaWjl3aGRSTmJkUEJUQ2NnU3NxYWdmRWlYakloekRqNzluWTdtOUhlS3htaEZHMDg1LXR3WDM?oc=5",
-   "source": "Bloomberg",
-   "at": "2026-12-15T14:55:07+00:00"
   }
  ],
  "fedwatch": {
@@ -261,142 +255,131 @@
    }
   }
  },
- "text_source": "model-content",
- "at": "2026-12-15T23:10:32.290715+00:00",
+ "text_source": "model",
+ "at": "2026-12-16T12:07:12.232550+00:00",
  "layout": "main",
  "topics": {
-  "hash": "171ef8fae950b33b",
+  "hash": "0069f9a8c688140e",
   "items": [
    {
     "id": "fed",
     "label": "聯準會",
-    "text": "11月生產者物價指數月增0.4%超預期，核心通膨仍高企，強化市場對聯準會1月升息的預期，美元因此走強，對加密貨幣造成賣壓；比特幣跌至45,274美元，以太幣則小幅上漲",
+    "text": "英國11月CPI持平於3.6%，低於預期的3.7%，核心CPI與服務業CPI也均優於預期，但英鎊應聲走弱；儘管數據偏軟，市場對英國央行12/17升息的預期仍高達74%，反映決策難度提高",
     "links": [
      {
-      "title": "Crypto Prices Today, Dec. 15: Bitcoin Slides Toward $45,000 as Sticky Inflation Fuels Rate Hike Fears and a Stronger Dollar",
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/crypto-prices-today-dec-15-bitcoin-slides-toward-usd45-000-as-sticky-inflation-fuels-rate-hike-fears-and-a-stronger-dollar/?.tsrc=rss",
-      "source": "Yahoo Finance",
-      "at": "2026-12-15T22:02:35+00:00"
-     }
-    ]
-   },
-   {
-    "id": "long",
-    "label": "長天期美債",
-    "text": "外資持續買進美債。外資對美國公債持有量攀升至6月以來高點，短天期公債因股市下跌而獲得避險買盤支撐",
-    "links": [
-     {
-      "title": "Foreign Holdings of US Treasuries Climb to Highest Since June",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZXpMWC1wY3ZWMjQyWFJVMmc5QS1DN3J6S3h0ODVVZXVfUXY3MmZwaGFIbHI3T2liZDhGakMtSzNjaGFUeGUtWDRISWJPUXlYcGlxZ3RvdXh2VWlILUN6NUl2b21hNk5jOTdWTXQ4OFl0NDJMUnNOeFlpaDdHcXlsWGtfRkUyeFE3Mzh1VldXeGlHWjhUVUpEZ1ZhYVYzM29PN1JQT3h4TGVHRUFCUHJtdWNB?oc=5",
-      "source": "Bloomberg",
-      "at": "2026-12-15T21:32:22+00:00"
-     },
-     {
-      "title": "Short-Term Treasuries Advance as S&P 500 Slide Spurs Haven Bids",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcHUycTdlenNydmVzcG9IMGVHMkFYMTA4VVVMOFkyd1VReE9SeTRWTFN3c3BzSzhDcXc3Sm03Szh1TDlfeEswdW9Jdzh2WUlGRHRCSGVjdlp4d2o1MDZEVUZUdWprRGY2M3VrTXlHQURqQnVEbTBaMUhvUUxCTzJaY1VvdzlmSkNnNzJuUlNqLWluRjJzNFRONnlpOEU5Rm5YQTk2bFZKR3VldUFEMUFmZ3ZBUlA?oc=5",
-      "source": "Bloomberg",
-      "at": "2026-12-15T19:31:05+00:00"
+      "title": "英國11月CPI持平於3.6% 市場仍預計英國央行升息",
+      "link": "https://tw.stock.yahoo.com/news/%E8%8B%B1%E5%9C%8B11%E6%9C%88cpi%E6%8C%81%E5%B9%B3%E6%96%BC3-6-%E5%B8%82%E5%A0%B4%E4%BB%8D%E9%A0%90%E8%A8%88%E8%8B%B1%E5%9C%8B%E5%A4%AE%E8%A1%8C%E5%8D%87%E6%81%AF-110003443.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-16T11:00:03+00:00"
      }
     ]
    },
    {
     "id": "oil",
     "label": "油價",
-    "text": "全球供應過剩預期壓低油價。布蘭特原油跌至8月低點83.17美元，國際能源總署預估2027年全球石油供應過剩每日250萬桶，中國11月工業生產與零售銷售均低於預期，削弱亞洲需求前景",
+    "text": "油價因需求疑慮下跌至四個月低點，日本11月進口油價以日圓計創新高，反映伊朗局勢持續拖累供應端；隨後油價小幅反彈但仍在低檔徘徊，運輸威脅風險未足以抵銷需求擔憂",
     "links": [
      {
-      "title": "〈能源盤後〉中國數據疲弱、供應過剩壓過航運攻擊 原油跌至8月低點 布油失守84美元",
-      "link": "https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E4%B8%AD%E5%9C%8B%E6%95%B8%E6%93%9A%E7%96%B2%E5%BC%B1-%E4%BE%9B%E6%87%89%E9%81%8E%E5%89%A9%E5%A3%93%E9%81%8E%E8%88%AA%E9%81%8B%E6%94%BB%E6%93%8A-%E5%8E%9F%E6%B2%B9%E8%B7%8C%E8%87%B38%E6%9C%88%E4%BD%8E%E9%BB%9E-%E5%B8%83%E6%B2%B9%E5%A4%B1%E5%AE%8884%E7%BE%8E%E5%85%83-212003717.html",
-      "source": "Yahoo奇摩股市",
-      "at": "2026-12-15T21:20:03+00:00"
+      "title": "Japan's November oil import price in yen hits record as Iran war drags on",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMDMtczZTVlgxSmVUWXdHejJjdEFuNnBaNDZjeXM4OUc0NmtHX1lhWDRaOUVSNXNQNFRLNkY0Y25tS2lrQlB2VTlUZklvTTdTMDZmS05NNGpXTng3SFlKODhkcExBRzdORGdDWlpXTDgwc3pyRmF1ZXFONXlrbHU5SWJlYXk2TG04MXR0eVlzc1lmbW5QZk56a0EyY2ZoNHotNlN2SVBKNVI4MWVaQXBJWU55ODlndw?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-16T04:30:09+00:00"
+     },
+     {
+      "title": "Oil prices fall to four-month low as demand worries outweigh shipping threats",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQThWa2w2VEJsZ1RtUHE5SzY1cGdTMlJvZXJXUDJUVlltYWg0RV9wajJNTG1LV2NUWXUwQ0hXRk80blJucko4bUNaVUdxZ3d1ckd3RUR2Ty1QUjN1TE1QbkFEWGNtcnppcnVOMVZ6dnBBSlhvaHhNSDYtTWFnRWhPOU1aMlNFcWpCaEVfSFNNSW04SmtMQ25MQm9BaU41RGJWMU9BSEp4b2ZITkli?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-15T20:27:43+00:00"
      }
     ]
    },
    {
     "id": "equity",
     "label": "美股",
-    "text": "科技股領跌、甲骨文逆勢上漲。道瓊下跌786點、那斯達克指數吐光今年漲幅，輝達跌破120美元創逾一年半新低，但甲骨文財報與展望優於預期飆漲近10%",
+    "text": "華爾街對2027年前景分歧：高盛與摩根士丹利均維持8,700點目標，但高盛經濟學家將衰退機率從15%上調至20%，反映市場在樂觀獲利預期與經濟放緩風險間搖擺",
     "links": [
      {
-      "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元 創逾一年半新低",
-      "link": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E9%81%93%E7%93%8A%E9%87%8D%E6%8C%AB%E8%B6%85780%E9%BB%9E-%E9%82%A3%E6%8C%87%E9%9B%99%E9%9B%99%E5%90%90%E5%85%89%E4%BB%8A%E5%B9%B4%E6%BC%B2%E5%B9%85-%E8%BC%9D%E9%81%94%E8%B7%8C%E7%A0%B4120%E7%BE%8E%E5%85%83-%E5%89%B5%E9%80%BE-220011477.html",
-      "source": "Yahoo奇摩股市",
-      "at": "2026-12-15T22:00:11+00:00"
+      "title": "Wall Street is sending mixed messages of alarming doom and massive gains",
+      "link": "https://finance.yahoo.com/markets/article/wall-street-is-sending-mixed-messages-of-alarming-doom-and-massive-gains-110000721.html?.tsrc=rss",
+      "source": "Yahoo Finance",
+      "at": "2026-12-16T11:00:00+00:00"
      }
     ]
    },
    {
     "id": "semi",
     "label": "AI 與半導體",
-    "text": "輝達暫停向中國出貨符合規定晶片。輝達通知中國客戶暫停出貨L20、RTX Pro 5000等四款產品，並取消RTX Pro 5500小規模出貨，此舉反映輝達在美國國會壓力下調整大陸市場策略",
+    "text": "輝達股價49個交易日跌逾50%，市值蒸發2.9兆美元，30日波動率升至20年高點；歷史數據顯示該公司過去7次50%以上跌幅的中位復甦時間為1.4年，華爾街分析師意見分歧，部分認為基本面仍強但需時間釐清，部分則因治理與商業模式不確定性而看空",
     "links": [
      {
-      "title": "輝達大單生變 4款合規AI晶片傳暫停輸陸",
-      "link": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%A4%A7%E5%96%AE%E7%94%9F%E8%AE%8A-4%E6%AC%BE%E5%90%88%E8%A6%8Fai%E6%99%B6%E7%89%87%E5%82%B3%E6%9A%AB%E5%81%9C%E8%BC%B8%E9%99%B8-224301059.html",
+      "title": "輝達49天慘遭腰斬！2.9兆美元市值蒸發 華爾街示警：苦日子還沒完",
+      "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%9449%E5%A4%A9%E6%85%98%E9%81%AD%E8%85%B0%E6%96%AC-2-9%E5%85%86%E7%BE%8E%E5%85%83%E5%B8%82%E5%80%BC%E8%92%B8%E7%99%BC-%E8%8F%AF%E7%88%BE%E8%A1%97%E7%A4%BA%E8%AD%A6-%E8%8B%A6%E6%97%A5%E5%AD%90%E9%82%84%E6%B2%92%E5%AE%8C-111218182.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-12-15T22:43:01+08:00"
+      "at": "2026-12-16T11:12:18+08:00"
      }
     ]
    },
    {
     "id": "twf",
     "label": "台指期",
-    "text": "國安基金護盤滿月仍未止跌。台股昨跌926點至36,102點，國安基金第十度進場護盤以來已下跌近3,600點、跌幅逾9%，為15年來首度護盤滿月仍下跌，市場人士認為此次下跌屬長期多頭修正，護盤難以扭轉趨勢",
+    "text": "台股12/16盤中重挫逾1,254點後急拉翻紅，終場大漲764點，盤中高低震盪超2,000點；分析師指出晶片鏈、輝達供應鏈與伺服器PCB族群率先反彈，顯示市場資金與空方操作節奏轉變，預示跨年修復行情",
     "links": [
      {
-      "title": "國安基金難止台股跌勢 進場護盤踢鐵板",
-      "link": "https://tw.news.yahoo.com/%E5%9C%8B%E5%AE%89%E5%9F%BA%E9%87%91%E9%9B%A3%E6%AD%A2%E5%8F%B0%E8%82%A1%E8%B7%8C%E5%8B%A2-%E9%80%B2%E5%A0%B4%E8%AD%B7%E7%9B%A4%E8%B8%A2%E9%90%B5%E6%9D%BF-223904282.html",
+      "title": "台股V轉狂飆764點非國安護盤？專家曝「跨年行情訊號浮現」3族群先表態",
+      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1v%E8%BD%89%E7%8B%82%E9%A3%86764%E9%BB%9E%E9%9D%9E%E5%9C%8B%E5%AE%89%E8%AD%B7%E7%9B%A4-%E5%B0%88%E5%AE%B6%E6%9B%9D-%E8%B7%A8%E5%B9%B4%E8%A1%8C%E6%83%85%E8%A8%8A%E8%99%9F%E6%B5%AE%E7%8F%BE-3%E6%97%8F%E7%BE%A4%E5%85%88%E8%A1%A8%E6%85%8B-114800168.html",
       "source": "Yahoo奇摩新聞",
-      "at": "2026-12-15T22:39:04+08:00"
+      "at": "2026-12-16T11:48:00+08:00"
      }
     ]
    },
    {
     "id": "gold",
     "label": "黃金",
-    "text": "黃金因技術性買盤回升，同時通膨擔憂與升息預期支撐金價，惟具體漲幅與價位未有進一步說明",
+    "text": "黃金因美元走強而下跌，美元堅挺反映市場對黏性通膨的關注使利率前景不明；全球最大金礦預計進一步擴大產能",
     "links": [
      {
-      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
+      "title": "Gold falls on firm dollar as sticky inflation keeps interest rates in focus",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
       "source": "Reuters",
-      "at": "2026-12-15T19:19:22+00:00"
+      "at": "2026-12-16T10:23:13+00:00"
+     },
+     {
+      "title": "World’s Largest Gold Mine Set to Grow Even Bigger",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOS0Y0T1pyYnVnVC1QWGh6ZTAyNUh3OE1fbFp0VnFKMVdrdi1WQWdkNjF0WF9ueGhVOVhUb2Npa2xGRE1Gd2RmOUxWalV6cVV0azJnVmZucUdIYmcwS0d1UDE4TGZCRUh2a0hxVmZxQlNRWVpDYlNmbzRFT2k1MFFYUXF0YzBWN3JVcVRZRk84Q3Y1ajZrSW1uZjdBMU51RGp5RUpSSDJtNEcxQU1lWGw1ZUU5M1kxZw?oc=5",
+      "source": "Bloomberg",
+      "at": "2026-12-16T05:00:00+00:00"
      }
     ]
    },
    {
     "id": "fx",
     "label": "匯率",
-    "text": "新台幣貶至33.118元、逼近33.2元關卡。外資持續匯出加上美元走強，新台幣連續五個交易日收盤在33元水準，美元指數上漲0.33%，主要亞幣全數走貶",
+    "text": "新台幣兌美元經歷先貶後升，12/14時美元指數攀升帶動新台幣重貶至33.15元，外資今年提款台股逾3兆元創十年新低的美元關聯度；12/16央行理監事會議前夕新台幣隨台股反彈收紅",
     "links": [
      {
-      "title": "台幣貶不停 探33.2元",
-      "link": "https://tw.news.yahoo.com/%E5%8F%B0%E5%B9%A3%E8%B2%B6%E4%B8%8D%E5%81%9C-%E6%8E%A233-2%E5%85%83-223904486.html",
-      "source": "Yahoo奇摩新聞",
-      "at": "2026-12-15T22:39:04+08:00"
+      "title": "股匯雙殺！美元指數攀高 新台幣重貶1角探33.15元",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PNDR1ZF84SXFMZ2lRX0VOa21WZlpRY1FlN1kyYlVoMGZzY3NwTzZsVVM5dC1MVHl0RTlndHZpamI0dEwwaFhGbUFmOFIwdTRfVUtWcHBCQkhDM2ZoVXdZZ2x5UTdtRnFRa0hrSGJB?oc=5",
+      "source": "中時新聞網",
+      "at": "2026-12-15T03:29:34+00:00"
+     },
+     {
+      "title": "外資今年提款台股逾3兆元 新台幣與美元關聯度創十年新低 - 商傳媒",
+      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxPNU9GRHBpQUNOcmFqNnpUZk1OVFpIQ2hpb0dXUG1CaVJMUE5DaHVHa3FiZG1XbWdCTl9GUXR1QzlSaE16NXE0eWJRd3hBaTNYSjdRcUJ1YldNUnR6ckF4bXdTUUF0RjNhRVRubjZCS0pTVG1vMlpncGljcnVMZzI2aFBkSHhxRTEzelNGei1MckVtektiTEpiRURtNTIwUDNSSjgyY3ZpR1FTdWRwZkx2RlBBTjRxNlpKczN4M0VVQ0lXYmZWNmM0ZTNDai1xdGNhR0haQkdGZDJKUFhmeVBNQ1ZsN1Nkbm1yMDZ6S185ZmdVWnN4Yks5alRLaFJGcUo0cDYwc2c5Z1V3WXgyMEhtY1NEbzUxNTM0WENHVnV1eDU0OUpMeUNpX0lOcUV6djBFYlVOeGNreG1xd2Iwd3BsTWNLZC1jTE5DNUtKYUdfT1lpS3ZjWEdUM2pjRHRDSGNwd0VwZVlrUUZyYVg5VkQ0bmR4ZTViZkh4TVJuRnprcVI1SlQ5d2UxQ3gtUVdmOTJG?oc=5",
+      "source": "SUN MEDIA",
+      "at": "2026-12-15T13:14:56+00:00"
      }
     ]
    }
   ],
-  "at": "2026-12-15T23:11:01.109871+00:00"
+  "at": "2026-12-16T12:07:37.005600+00:00"
  },
  "main_source_titles": [
-  "Fed’s Williams Says More Tightening Needed to Curb Inflation",
-  "New York Fed President Williams points to more rate hikes, cites AI's impact",
-  "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades"
+  "Treasury curve flattens, but economic message remains unclear",
+  "New York Fed President Williams points to more rate hikes, cites AI's impact"
  ],
- "headline": "Williams稱明年仍需進一步緊縮",
- "rate_note": "Williams暗示明年仍有升息空間，偏向推升短端利率與升息預期；10年期殖利率12/15收4.84%、-2bp，市場尚未明顯反映這項鷹派訊號。",
+ "headline": "美債殖利率曲線趨平經濟訊號仍不明朗",
+ "rate_note": "殖利率曲線趨平偏向反映短端利率相對偏高、長端相對受壓，與目前升息循環的背景一致，但其經濟含意不明確。10 年期在美東12/15收盤為4.84%，較前一交易日 -2bp，顯示長端略有回落，但方向是否延續取決於後續數據與1/27的FOMC會議。",
  "recent_mains": [
-  {
-   "headline": "聯準會連兩度升息摩根大通警告政策恐成股市最大風險",
-   "titles": [
-    "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout",
-    "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力",
-    "It's Not Just \"Trumpflation\" -- President Trump's Policies Are Driving Investors Away From U.S. Stocks. See What Global Pension Experts Had to Say."
-   ],
-   "at": "2026-12-15T12:15:21.072639+00:00"
-  },
   {
    "headline": "輝達市值蒸發近3兆美元，AI支出疑慮拖累銅價",
    "titles": [
@@ -414,34 +397,36 @@
     "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades"
    ],
    "at": "2026-12-15T23:10:32.290715+00:00"
+  },
+  {
+   "headline": "美債殖利率曲線趨平經濟訊號仍不明朗",
+   "titles": [
+    "Treasury curve flattens, but economic message remains unclear",
+    "New York Fed President Williams points to more rate hikes, cites AI's impact"
+   ],
+   "at": "2026-12-16T12:07:12.232550+00:00"
   }
  ],
  "archive": {
   "2026-12-16": {
-   "headline": "Williams稱明年仍需進一步緊縮",
-   "text": "紐約聯準銀行總裁Williams在12/15（美國時間）表示，預期通膨將逐步回落，但明年仍可能需要進一步升息，以達成充分就業與物價穩定的雙重使命。他設想經濟穩健成長、失業率降至3.75%、通膨2029年回到2%目標。他指出AI帶動的支出使經濟呈現雙軌，也讓通膨更複雜，關稅亦持續影響物價。¶貝萊德在12/15的報導中預期，新興市場債券將在2027年反彈，主因是美元對這類資產的拖累逐漸消退。目前僅有標題，無法得知貝萊德對反彈幅度、時點或影響美元走勢因素的進一步說明，也看不到市場或其他分析師的看法。\n甲骨文股價上漲帶動人工智慧交易樂觀情緒，美國股指期貨12/15上升。\n儘管甲骨文股價12/15跳漲，但能源類股下跌拖累美國股市收盤走低。",
-   "rate_note": "Williams暗示明年仍有升息空間，偏向推升短端利率與升息預期；10年期殖利率12/15收4.84%、-2bp，市場尚未明顯反映這項鷹派訊號。",
+   "headline": "美債殖利率曲線趨平經濟訊號仍不明朗",
+   "text": "美債殖利率曲線在12/16出現趨平，但這波變化究竟反映什麼樣的經濟訊號，市場仍看不清楚。目前可確認的只有標題所述的曲線趨平與訊號不明，其餘細節並無更多說明。¶紐約聯儲主席威廉斯12/15（美國時間）表示，預期通膨將持續下滑，但明年仍可能適度進一步緊縮政策，並勾勒失業率降至3.75%、通膨2029年回到2%的情境。此番談話距聯準會上週升息一碼至4%至4.25%不到一週，官員們預期2027年至少再升息兩次。威廉斯指出，人工智慧帶動的支出使經濟呈現雙軌，也讓通膨更難處理。\n印尼與美國達成修訂貿易協議，美國對印尼商品的關稅從原先水準降至18%，該協議於12/16宣布。\n金價因美元走強而下跌，市場聚焦於通膨仍具黏性導致利率前景不明朗，12/16金價承壓。",
+   "rate_note": "殖利率曲線趨平偏向反映短端利率相對偏高、長端相對受壓，與目前升息循環的背景一致，但其經濟含意不明確。10 年期在美東12/15收盤為4.84%，較前一交易日 -2bp，顯示長端略有回落，但方向是否延續取決於後續數據與1/27的FOMC會議。",
    "links": [
     {
-     "title": "Fed’s Williams Says More Tightening Needed to Curb Inflation",
-     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOWxZTzJlU2FPcGRmTkN4UExKTjZhR1BZYk5sUkljNWtGMll3b0U3cmVrd3BFUkh2aWJzWFlNd0tqdmU0UjNvUGdGOFVzVlpTSVg1QjJxcUU1a2VKZVVXWjJfM0E5M3VlN0MxdDJEWS0zSlVhSUtWTmY5TmhqVWt2ZDZ2alhiaE5XMGo4cDh3SjY3TVp4TjF4N19tY2w0Rmw1eEJvYlBIWnlXTWYzUzNWdA?oc=5",
-     "source": "Bloomberg",
-     "at": "2026-12-15T20:00:00+00:00"
+     "title": "Treasury curve flattens, but economic message remains unclear",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQlV2MzF5eXdnV1ZsSkxWR0liN0loUEFGN1VsUUJBM01nWHZkRlFTcVJ6cXhRMUpRcUJXSHAzdzBuTWlqQ1VRUEdLSnUyakhwSGhKcU5ZZmRjbnB3QjJVNll0VXlYNlYyLTVKNnVQUDU0bmdZUURIRFU5VGRxTVZuMFNOcjVsVmdIajZuRHJMbFhJUUZPZm1KalV6QXFPaGpxamNv?oc=5",
+     "source": "Reuters",
+     "at": "2026-12-16T06:03:45+00:00"
     },
     {
      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
      "source": "CNBC",
      "at": "2026-12-15T20:34:26+00:00"
-    },
-    {
-     "title": "BlackRock Sees EM Bonds Rebounding in 2027 as Dollar Drag Fades",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORGRmYkd5eFZSdUhqWXVJYUNHcVRHUU1BT3J3NWg2Q2xxVHpWeUkwWmJSQ1AwbFJuODAzalVIR00xNmxkTHo3YUJBV3lxQUl6RmNBWm5HYlRkM0JNZmNETkZPT0ZWaUg2T2hHYTdxbmIwbkZsZE9XcWg3N2RFMDBaWjl3aGRSTmJkUEJUQ2NnU3NxYWdmRWlYakloekRqNzluWTdtOUhlS3htaEZHMDg1LXR3WDM?oc=5",
-     "source": "Bloomberg",
-     "at": "2026-12-15T14:55:07+00:00"
     }
    ],
-   "at": "2026-12-15T23:10:32.290715+00:00",
+   "at": "2026-12-16T12:07:12.232550+00:00",
    "weekly": false,
    "points": 2
   },
