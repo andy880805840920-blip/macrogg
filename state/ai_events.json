@@ -4614,9 +4614,349 @@
   "86f9860649dd": "2026-12-15",
   "d79c21067a7a": "2026-12-12",
   "722afa5b8fef": "2026-12-09",
-  "e88dc556b72c": "2026-12-04"
+  "e88dc556b72c": "2026-12-04",
+  "1693d29bcfc6": "2026-12-17",
+  "f6b18a77057d": "2026-12-17",
+  "46d5e59ac433": "2026-12-17",
+  "e1b15cd90e01": "2026-12-16",
+  "d8badb27a415": "2026-12-16",
+  "f01b98a0f5e0": "2026-12-16",
+  "7677c50ebb05": "2026-12-16",
+  "a96f761f64ac": "2026-12-16",
+  "170d2626eab7": "2026-12-17",
+  "eb591ed6d554": "2026-12-17",
+  "987a2f5c3f4c": "2026-12-17",
+  "f6d87a4625d5": "2026-12-17",
+  "41ea9aade270": "2026-12-16",
+  "f17a9d9919e3": "2026-12-16",
+  "333b3e3ac779": "2026-12-16",
+  "e9f323d75ee3": "2026-12-17",
+  "b5a16cdfb742": "2026-12-16",
+  "1b7b226bde1d": "2026-12-16",
+  "33a775a3530e": "2026-12-17",
+  "8e7ec01505c3": "2026-12-17",
+  "1ab8b0a43388": "2026-12-17",
+  "f231cfe9ae22": "2026-12-17",
+  "c4daa5855fb3": "2026-12-16",
+  "ed2696c6100a": "2026-12-17",
+  "127854efc60e": "2026-12-16",
+  "43848b369b2d": "2026-12-17",
+  "594d20429953": "2026-12-17",
+  "7c6391b500f8": "2026-12-17",
+  "4d1113be1e08": "2026-12-17",
+  "b5538dd5b027": "2026-12-17",
+  "a00fb73c20f0": "2026-12-17",
+  "6333a57adfc0": "2026-12-16",
+  "c671e77089c0": "2026-12-16",
+  "ab542d6c106f": "2026-12-15",
+  "646c080ac434": "2026-12-14",
+  "db1cdc5b1d9f": "2026-12-08",
+  "c97a1d4199ae": "2026-12-17",
+  "3f0dc6318d91": "2026-12-16",
+  "299a9537bd2b": "2026-12-16",
+  "c3478671fa96": "2026-12-17",
+  "c723496b98a5": "2026-12-17",
+  "6ffb8a2be1f7": "2026-12-17",
+  "50ba430a558c": "2026-12-16",
+  "76fcb728dec0": "2026-12-16",
+  "490c7a4ec761": "2026-12-14",
+  "7d4457fb83f2": "2026-12-17",
+  "3dec76f3906e": "2026-12-16",
+  "2558b4d088fc": "2026-12-17",
+  "3285f25c7d8e": "2026-12-17",
+  "fc76f77f3fa5": "2026-12-15",
+  "09f1ebd3e993": "2026-12-17",
+  "e0ea50f90b4d": "2026-12-16",
+  "4e643cd9ef2c": "2026-12-15",
+  "89428294fc8e": "2026-12-15",
+  "a962e31cf035": "2026-12-14",
+  "81eea223706d": "2026-12-17",
+  "7bbccf71e26a": "2026-12-17",
+  "aa97328e5efe": "2026-12-17",
+  "93939b15fa2a": "2026-12-17",
+  "80bbd76c0b89": "2026-12-17",
+  "8e666c550367": "2026-12-17",
+  "9304c683c5a3": "2026-12-16",
+  "65a93d280704": "2026-12-16",
+  "c0a5c7aa4b33": "2026-12-16",
+  "4640c1e6c973": "2026-12-17",
+  "59a603052c85": "2026-12-17",
+  "c19592ff16a6": "2026-12-17",
+  "cd055d5f1b2c": "2026-12-16",
+  "1d41817e7157": "2026-12-16",
+  "e47641776f8f": "2026-12-16",
+  "de754e79b4fd": "2026-12-16",
+  "531194b11046": "2026-12-17",
+  "3dbd03dd0fb1": "2026-12-17",
+  "a0c3fd7cb983": "2026-12-17",
+  "008901d97cf3": "2026-12-08",
+  "e8c77c8a83c3": "2026-12-07",
+  "7af8fd7cf422": "2026-12-17",
+  "6687a8d1960b": "2026-12-16",
+  "e5c75f3da869": "2026-12-16",
+  "349474e4fc63": "2026-12-17",
+  "f7b426c8fed8": "2026-12-17",
+  "1ce30a6f96a2": "2026-12-17",
+  "9299c1dcdf11": "2026-12-16",
+  "ec7d14abeae0": "2026-12-16",
+  "b6c9beb4a0c0": "2026-12-15",
+  "e0dd6279481d": "2026-12-15",
+  "4ddc22aa783b": "2026-12-12",
+  "4dfd25adf93b": "2026-12-16",
+  "9a8a95fd7556": "2026-12-16",
+  "674d15052258": "2026-12-16",
+  "748c8ff1ab49": "2026-12-16",
+  "597326737209": "2026-12-16",
+  "158df57b2b06": "2026-12-16",
+  "bfde2e726dbd": "2026-12-16",
+  "86fd4b5a5f4a": "2026-12-16",
+  "61d7a17c02e7": "2026-12-07",
+  "0e5c3ddcac2b": "2026-12-14",
+  "c5d67adae0fd": "2026-12-12",
+  "4f258ec64826": "2026-12-08",
+  "85b1d8565598": "2026-12-17",
+  "c93e5fc6b945": "2026-12-17",
+  "9e4106c6343c": "2026-12-17",
+  "7e0e643653e4": "2026-12-17",
+  "7179f98ddb31": "2026-12-17",
+  "71d165da1e4b": "2026-12-17",
+  "22314f664cc5": "2026-12-17",
+  "efaf989e81b3": "2026-12-17",
+  "8a12ed3f29de": "2026-12-17",
+  "e0cc128c29f7": "2026-12-17",
+  "e5ab6015ff90": "2026-12-17",
+  "d7c77910a5de": "2026-12-16",
+  "8472064d0837": "2026-12-16",
+  "f233c38f50dd": "2026-12-16",
+  "f68322db85d7": "2026-12-16",
+  "a507973d28e4": "2026-12-17",
+  "834ea606e140": "2026-12-17",
+  "a53b603a06ac": "2026-12-10",
+  "bd32a200fefd": "2026-12-17",
+  "6f6f8f61cd97": "2026-12-17",
+  "ac29806a7225": "2026-12-17",
+  "d97d4172229a": "2026-12-17",
+  "4f3ab78645cd": "2026-12-17",
+  "c3ddbf8bc3bb": "2026-12-16",
+  "767bb6646133": "2026-12-08",
+  "1cdacad3ed7f": "2026-12-16",
+  "29692c748243": "2026-12-16",
+  "c134da49f700": "2026-12-16",
+  "cf0ebb1a6034": "2026-12-15",
+  "63b3f8f031aa": "2026-12-15",
+  "f23eceaf1268": "2026-12-14",
+  "bac7208405e9": "2026-12-14"
  },
  "events": [
+  {
+   "id": "a0f0d62b7fb1",
+   "co": "Microsoft",
+   "type": "算力合約",
+   "zh": "Microsoft與Chevron合作在德州建設2.7GW電力廠支持資料中心。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "Texas Approves Chevron's 2.7GW Project Kilby Plant for Microsoft Data Center",
+     "source": "Briefs Finance",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNktydjBUV3FyeHNuLXREamxEV1pYc3MyZG5Bb0ZDNlpXNXdkSnN2VnpBSEZ3ME9CUGNxUFNkdFUtNWRNc3VETFJYMURCekRVbVZ6b2xSRWJVa2JMRndrUjNqbTFMYjlyM0poSTAxT1RMMm0xclVZdmczRkJaUUtKTUx2WWpVcHRjbHZqbVpuRTJWdw?oc=5"
+    },
+    {
+     "title": "Texas OKs Chevron gas plant for Microsoft data center",
+     "source": "Transport Topics",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Sa2FTVi1ybWk3dnNFLU5kX3BnUWpTWGQ2enhKQ2h4VC1GNGJXQU5xanJsUUtLNXpVQm9kRy1FZEFRbUtwSGF2UG5ENk4xRzlIX1lpSFFFRnBXbGNxZHkwRXRYekdUbUp2eW1OOFViWjFLbWM?oc=5"
+    },
+    {
+     "title": "Texas Clears Chevron Power Plant for Microsoft Data Center",
+     "source": "TradingView",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWV6S09PYkVBOHdQdjNkN0twT05fOW8tRzhvS0dnWGw1OXFXMjFXUDZweUlfRGhPZkJEb3hzekZfTjlQN014N3daRUVRT3NSRlJZSHZRbUNLUURSamNNdF9SemFYTHRxaVVRQWNUa0E0NGdfcGtpOFV3QW9BUlhyWXptZFhiZ3E1aVhUaVRncGVXZnY3azY5eF9ISXhkcXZCTXZxZzlHdWhYUTRRRjFUOHM1LXoxOTQtZmtzSGNR?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-17"
+  },
+  {
+   "id": "f6bb77b3fb9f",
+   "co": "Alphabet",
+   "type": "算力合約",
+   "zh": "Google在維吉尼亞州Botetourt County規劃建設新數據中心。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "Botetourt County releases amended performance agreement for Google data center at Greenfield",
+     "source": "WFXRtv",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblVNZEFqM2VuVnItai16Yk1uS0xaV0lOYVJSTXBzTlhqWHR3ZzRMcUFmcVk2SE13N1RpeDc2ODg1aXdvRWE0Z3R3NHExQ3NTTzY2Wk9PX3hfQVJ4R3EyQ2JERE9MMVdZRk1mR05wTjJFYnBPdDhQWk9nSUItUDQwSVFPU3hLUTRac3ZCdnhZTnBLdnpUZi1XZExpak1CQ1UwQXp4RHBpbTdSbDIwTDFhT0g5dXEyU2xneEpueERn0gHDAUFVX3lxTE1OU3k5cHNYY3pHS2pEcnRtTGVWeDdZamVVdDhRY0t3QUx3Sk9SLWxrdDY5YXlOcE83LXYtcDNsNWdZVkh3aHpTWTZCUERnZzkxc0szcUs1WTdtZV9hR3NsLS0yTG9HcjYwa1dxcGVacVJWZ3cxTDBYZm1rQ2MzMTRhd0FiMFRjU1huXzVYRlJqUVNtNEphLUlrN24yb0t5aVlnV1hxdHlHVE1SM2dfek1MTUozaHpJZ2o0UURmX1NwZ1RpZw?oc=5"
+    },
+    {
+     "title": "Botetourt County supervisors move forward with public hearing on new Google data center",
+     "source": "WSET",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQWo5eVFuSGtnRzQtU0VWY0Z5VFVrQ1hma2lONGx5OUV1TkFYbjRMSjhpTFRRLTQzdnlSbVZobWZpd001TFZCRElKUjhEMVRQNEQ1a05FbEtDek1tQ18zVkdXSzZQWmVZMHlES0JleEhnQWZkS21JNGdCMGMwSEg5YWY1S1hWSVVfWXFXYzJMM3NQelFPVzBtVUJTZVpVRFVzb2dTOVQwdnhzSTJsV0ItQWJ1VkVjd2l1em85YVVFSzFiVUlsNkZCM1dLYjVPc0t4TzlHTQ?oc=5"
+    },
+    {
+     "title": "Botetourt County releases amended Google data center performance agreement",
+     "source": "WFXRtv",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3FrSGF3Z1FWUm16NDBGclA5d3JGVmVzUWlWVlR2TkVsdzlEQmZGakhfNC02Y2lRVFdXZmd1eUd6MklwUlNsNnBzX2p0MmZGdDV5eWZ3bUVXOWNrRk1KOXBISWFmTDhYeFhZVzRHY29JSTRpTmh6Nm0yNkIwbjVOTHE1ZzVzcUN0cnNpcVJ5N0hBRU5wMnI5SFpHaFFDODJxcWZ4SWtPQnRMMS1HOFhBWHZYZw?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-17"
+  },
+  {
+   "id": "77cb344b5ade",
+   "co": "Anthropic",
+   "type": "融資／IPO",
+   "zh": "Anthropic IPO後進行私募配售，募資260億美元。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "Anthropic PBC (ANT) Raises $26 Billion In Post IPO Private Placement",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdEtIRTZ0RUtDRENYZWM4eUpYaFctY1VzY0hJYkhFTnpuRlpQWU9MS0oxSHB0UkRMRlRNd3JhaUNPS0lDMjJrcDVqbWw4bWE0dGZLOHh0Qk5yMnJfY2FleUl0aTRtcGhwbHZlamRDeWptVV9hX1lJVURRTzZqWnNXSGZVTjNWbzB6SHktN2N4QTNSSlZ3akE?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-17"
+  },
+  {
+   "id": "65ba2e13aa03",
+   "co": "Anthropic",
+   "type": "融資／IPO",
+   "zh": "Goldman Sachs與Apollo Global Management洽談為Anthropic晶片融資170億美元。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "Anthropic in Talks to Raise $17 Billion for Nvidia AI Chip Purchases, Bloomberg Reports",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWDRKSjZrLXVUc3VHQThkOVlVem50OXJHLXAxU0N0RUJ4YWxoTjAtZTZaQXIxVEpxSGNOQTlYUUxPU1o5TWZNcVRFck9XTmJCT18wLVZXOWNxdmNNTFhQNWZId1paOGJ4cGxiZ2w0WjM5MnBZWl9ON2pKZ2FoNUpxaTJpSFpCVjMwVFZlbExhZm5PZ3czaVlFWkRiTV8?oc=5"
+    },
+    {
+     "title": "Goldman, Apollo in Talks on $17 Billion Anthropic Chip Financing Deal",
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbks0TkZ0cE5QYUxTcFVxbTNPSkU3OFdkYnBZRERNTzZfUnBnbzdCWmFFckRGcm5PeS1fV0k2TldDcjhXck9BNEpyVndGeDRmb2o4QzhrUHhyV1o3MmxPM2FmeDFNOGVqWU5sV3ZXU1NJdndsYjVveDcxNVRnMFZtVmNTdm5KTjEtNnZjTjdmcVhIdzJUZXBHQmZIODNvN2liRnE1QlpaMXZTTWRKdGxHag?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-17"
+  },
+  {
+   "id": "a6267764d0d3",
+   "co": "OpenAI",
+   "type": "融資／IPO",
+   "zh": "OpenAI融資200億美元輪融，估值，但僅110億美元已完成。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "OpenAI $20B Raise Stalls at $1.25T as Anthropic Stock Climbs",
+     "source": "AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbXFmcWdfeVZvN3VELUE1ZEFiNTRyNkg2aEJRU3Vhdktsc2FNMTVQeUxRWE4xUGR5NUVyQzhLVkI3X2hHTC1EUkVmbU9PRVl1Z2xvZ2xuWjg0TERsZVpKYW5qbVpzUjV3UHZicEFzNEV2aTZmYXhVcDJYNFc5VUs4YkRRNmREZHlZbld5bg?oc=5"
+    },
+    {
+     "title": "Fortune: OpenAI $20B Round at $1.25T Valuation Stalls With Only $11B Closed as Investors Buy Anthropic",
+     "source": "AI Weekly",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOWRmZTB6dS1MYTNPaVduU2NPdHd0TlZoUFRDY2dNOElVMFJma1VFRGtzeERZZExzQzZWZWVTSlRzeEptaXBKWFZ2bjl6MmM0MEdkRGY4TVYzRE9JTWljaHJub0NNekEtOFN6Q3dMRkdvSG5jTlphbmNPRl9yc0pRV0d5aFpvdnpCQlJtVmdNVG9PNXFkY1pBSUo0cDFmZk03aVE?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-17"
+  },
+  {
+   "id": "55e3aa721559",
+   "co": "SpaceX",
+   "type": "算力合約",
+   "zh": "SpaceX與Broadcom合作開發自製AI晶片。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5"
+    },
+    {
+     "title": "SpaceX Developing An in-House AI Chip With Broadcom: Reuters",
+     "source": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWh0X0Q3elctOHBqemlmeEczSG1DTXV3ZU9zb0dJaUY3eTBacndPRDlGanhrVU5pdDVKZ0hVeGZ0ZnhXc1dPRXEtSXhWaU1lUlFKek9OMWotYkF0ZTk1V2pfaHYwcnpiNFhhMVhKenpjMGlDWlZQcU9ZczE0N3Yya2dicGxOektVM0gtWEVKLUNfN01kMXBMUTVJVjBhYjQ3N0d5OGtFQkEzdUZNNnEydkR4czczdTRsM05v?oc=5"
+    }
+   ],
+   "n": 1,
+   "first": "2026-12-17"
+  },
+  {
+   "id": "e85e612a8794",
+   "co": "TSMC",
+   "type": "資本支出",
+   "zh": "TSMC在德州Brazos County興建晶片廠，投資額226億美元。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "TSMC confirms new $22.6 billion factory in Texas",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3V6ckRPNkUwSXVEUlBCZXZUeHM0X0hXVnoyM2tablBvY3Y3RTBLOEFnc0ZGdHJ3QTllOG5CamYtaG94SldzQnpqbVh5TFNZb01fV1A3eU9LOE5UNi1sZkhwZmVSQmJBQzdtbmZiWUtvcGlXSTVRYUhnQUx4eWhsTk9DV2MwRjhDQ2dBWkhPdlo2VFVqRzFHVEFtTmNnWWM?oc=5"
+    },
+    {
+     "title": "TSMC Heads to Texas: A $22.6 Billion Investment That Could Reshape the U.S. Semiconductor Landscape",
+     "source": "semivision",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ub1pwZktfMUVvc3NMaWhZalh3eW84N0VSY3NKcHdhb3RRclNyNG55dU9pTzIzbUlCQ2NqVE02eGxzaVZ6UzRERzM0eHhQQjEyU3U5c3pFeXhwLU9nbFozamRlczRUSWNGZ2R3eWVnWk5Vem1GWldQZFRBa3REUUE?oc=5"
+    },
+    {
+     "title": "TSMC Picks Texas’s Brazos County for Its Next $22.6 Billion Chip Campus",
+     "source": "24/7 Wall St.",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0wwUkRYQkZTVzFPZHBZMEdlV1VfcGhuZkZkNXRvSl9KYzhZSy1LZ2F5d0NRc240WExjSTBGa1JzR2FNNWVXbU1FMV9sVkoxTlotRnJ3SGE2ZTJ0cDc4c1pkZDBwNlRFSjVkaENrLXh3WW9TTGdLaXlpWU51OXFiWTA4eDlEZUdvUE94Njd4Qkp3aXdxbTRFbHd1bWp6Q2JYQUVWbm9TNzNYRzJPZTVMd3FuTQ?oc=5"
+    }
+   ],
+   "n": 3,
+   "first": "2026-12-11"
+  },
+  {
+   "id": "72d155878893",
+   "co": "Micron",
+   "type": "算力合約",
+   "zh": "Micron與 Apple 簽訂85億美元記憶體產品供應合約。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "Micron Technology (MU) Lands $8.5 Billion Advanced Memory Deal",
+     "source": "Yahoo Finance",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0I0UXl6WTdsU1lLYkpMT1FNemltSmc5VFBYTGxURXJBSk1Udm1Va0lxMEhpSDBTRGI4N1VVWnpKbUxNWnVNVk9SSHR5b1Z5ZFZNUVQ1UWdhaHRhVnJ2SllsNFYyY1gwaTQyZ0VKV0VEcFdXb2R6R1BfN0hDTkZXbmFnY0dQYldVSy1KakU3ZFl1QTA?oc=5"
+    },
+    {
+     "title": "Apple inks $8.5B deal with Micron to buy its American-made memory chips",
+     "source": "SiliconANGLE",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOFRDc1g5U0l0NnZDTVJ3VEVRUFI1NDhCVmRucGxQZWE3bUktTFJRRmhnMF85enhvWTFnVVBrVURucTh4bGcxUEFhaEpXZDVJSFhhcGVpd0FuTmthUDhQV1N1dEl3ZFRKdklYSWxuc1dpYmVTX0hqQ3VCNllPY3JubW1INS1EdDlWOFZzVWZEWnZoYTBrT3MtQ2VuZEo5R08tWGRDUV9kTnJKTjQ?oc=5"
+    },
+    {
+     "title": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+     "source": "MarketWatch",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
+    }
+   ],
+   "n": 2,
+   "first": "2026-12-16"
+  },
+  {
+   "id": "8bfc5c1ab1f4",
+   "co": "Broadcom",
+   "type": "財報",
+   "zh": "Broadcom第四季度盈利和營收超預期，調高2027年AI營收預測。",
+   "date": "2026-12-17",
+   "links": [
+    {
+     "title": "Broadcom Earnings Review: Strong AI Chip Growth Drives 2027 Guidance Higher",
+     "source": "Morningstar",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcF9pV20yYUJ0cExQRjhGVm5VaFN0WmtlQzJiRkYwbGRwekRvZmJCOFRJX05EdHhFZkZ6N00zLWZuMnhWTTZEaXFaTjJROTlqNE9CNm1XTnB2S3c4bUNxel9IVFRnZUJTaEczLUVCOUpRSlRRMnZqd1hqOHJYLWN6SGM5a1VJd21TUld2VEVIbm5jdHltVnhwaGYxcTkybFBfNlhIU2RjMEdjYUlUMlE?oc=5"
+    },
+    {
+     "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn.",
+     "source": "Barron's",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5"
+    },
+    {
+     "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
+     "source": "Reuters",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
+    }
+   ],
+   "n": 5,
+   "first": "2026-11-24"
+  },
   {
    "id": "37a28fadd348",
    "co": "Amazon",
@@ -4660,32 +5000,6 @@
    "first": "2026-12-16"
   },
   {
-   "id": "e85e612a8794",
-   "co": "TSMC",
-   "type": "資本支出",
-   "zh": "TSMC在德州Brazos County興建晶片廠，投資額226億美元。",
-   "date": "2026-12-16",
-   "links": [
-    {
-     "title": "TSMC Picks Texas’s Brazos County for Its Next $22.6 Billion Chip Campus",
-     "source": "24/7 Wall St.",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0wwUkRYQkZTVzFPZHBZMEdlV1VfcGhuZkZkNXRvSl9KYzhZSy1LZ2F5d0NRc240WExjSTBGa1JzR2FNNWVXbU1FMV9sVkoxTlotRnJ3SGE2ZTJ0cDc4c1pkZDBwNlRFSjVkaENrLXh3WW9TTGdLaXlpWU51OXFiWTA4eDlEZUdvUE94Njd4Qkp3aXdxbTRFbHd1bWp6Q2JYQUVWbm9TNzNYRzJPZTVMd3FuTQ?oc=5"
-    },
-    {
-     "title": "TSMC picks Brazos County, Texas for $22.6 billion chip campus",
-     "source": "Cryptopolitan",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQ193NkIwaFQ3QUo0Mm9TWEVHN21ROGs5R0FzQk1pRXJwVHRCTTNJZVczOE83amNnNHpjLUFyYlBlQU1PTVRwYmVCeTlkSEh4UU1wM2txR29CNUVON3N5ekQxY2JxRHFRUGozdzVUSjdyV09DdS1lUWhwRVlfelhqQg?oc=5"
-    },
-    {
-     "title": "College Station ISD approves TSMC tax deal for $22.6 billion chip campus",
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWGY1ZXg4NG9hR254Nkw1bW9sTk5tYVpFVmE0N3JhWlNZcl9zU2VBN0dxcGJ3UUVQbGstUTBrUFdkem1sTUtBcEFncHJ2cmNtVUJJektocHpMQm1ySXZpdGE5RWdQYk9aVGZFV2xsWlF6VVNIZWRRZU9Xd3FDYVQtVzhBcHBDdUFIX1NOS3hpWHZWRVhIdnc?oc=5"
-    }
-   ],
-   "n": 2,
-   "first": "2026-12-11"
-  },
-  {
    "id": "a8b8eafae5a4",
    "co": "Broadcom",
    "type": "算力合約",
@@ -4705,7 +5019,7 @@
    "id": "e1ee2890e364",
    "co": "Nvidia",
    "type": "算力合約",
-   "zh": "Anthropic洽談採購170億美元Nvidia晶片，並籌資170億美元用於此購買。",
+   "zh": "Anthropic洽談採購170億美元 Nvidia 晶片，並籌資170億美元用於此購買。",
    "date": "2026-12-16",
    "links": [
     {
@@ -4785,32 +5099,6 @@
      "title": "Micron, Apple expand partnership with $8.5 billion deal for US-made memory chips",
      "source": "Reuters",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTE9MR1dLNUFDN2xOWlVQMTRMdld6a25TcTZjaDRldkhJWGxCaDBGcWpaeEloc0tsbnVURDA1VXVNVnhMb2xfQ3VLQVIzMmVQamxYbkttTk5yWmRRTk5KMjdHWXNvMVpSWTBtTnotOVF3UVR6elhnLUl6TmlOTmRON1FsaTlJSG9nQjk0SEExQmZrUEt2OWFlcjdncHh0dHdVdFpRblpyV2ZvaGVyZWl6TkJ0N3NWdw?oc=5"
-    }
-   ],
-   "n": 1,
-   "first": "2026-12-16"
-  },
-  {
-   "id": "72d155878893",
-   "co": "Micron",
-   "type": "算力合約",
-   "zh": "Micron與Apple簽訂85億美元記憶體產品供應合約。",
-   "date": "2026-12-16",
-   "links": [
-    {
-     "title": "Micron’s stock pops as the company reveals an $8.5 billion chip deal with Apple",
-     "source": "MarketWatch",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnhZb1VYeXFQeUFRdjdnN3h5SEFSa3NuNU1hZGI3STZtY3hyc1ZvLVFmVm14SG53MmpyN2JEMDVuSzZLNFNkNVp0ZDA1WGJrLUpncVBfREh6dDd0V1ItSUNSQjVRSjFzcWM5QnBTUXhSOTJaM1lPUlBNUENWcE9lZnA4blAwWWNQS29YNU5DTXdxSWhkQy0tWXJtbVBsUDdZdlQyNHU2Smg3R2N0bXZ4cFJWNTB5MG41c1VNVDhHcFJ6Y2VCUmFV?oc=5"
-    },
-    {
-     "title": "Apple and Micron Enter $8.5 Billion Partnership for Memory Product",
-     "source": "Bloomberg",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTHV6Z2o2Qlk1SHZtSnpTbTAwQlhROXJxNU01ejdGYmVGSmFLbGlpZDhRbVJEVWFDWkpheUdGa0daRTJuMmFmR2I3cUN6NkRDbkt2UDRZeFRpNno5NDhpWlJta0FaNXI5Sm8yc1hqclBwRFBQNUtIa2JoTlNJNUVLMmtpSFlFVEVIdWYzMWp5Y29ZbEhaa3RYalVfUXpFd0V0RzMxNjZ2MGYzamNw?oc=5"
-    },
-    {
-     "title": "‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSUFYUDFVNXdhclg3c2J3M0JCZThER2VGX2ZEZGVJcGRveEE1RXotRmE4ZUtqbnBCYnNtWHFxU1AtTXNXa0FOa3FmUVZCQWJPSVpnelB4TF9zaEtweHMyZFNNQm9jRk9ZbU42Mmg5bnBENXhjWG5xTFhnZ0xlaHY5ZGVFZTNacXFtQkNBRy04RzRBbEtIbDJWemlpeFlQOEZzT2NJ?oc=5"
     }
    ],
    "n": 1,
@@ -5866,32 +6154,6 @@
    "first": "2026-12-10"
   },
   {
-   "id": "8bfc5c1ab1f4",
-   "co": "Broadcom",
-   "type": "財報",
-   "zh": "Broadcom第四季度盈利和營收超預期，調高2027年AI營收預測。",
-   "date": "2026-12-10",
-   "links": [
-    {
-     "title": "Broadcom Earnings Deliver Modest Beat. Stock Rises Modestly in Turn.",
-     "source": "Barron's",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QT3V6TGdtbUU2WU9SVEJQTFB1R1RjX2FHZ0FfbDFkYmREUlJRdDNnck9IUThYSWFqV3JSU0cxNzNxZGhwN3QwbjZ4bF9qY25RdWhFeW5kWjduYklPZF9FdVBUR0VpQ05SWXhHUVRqOF9ieWtId1NENkZpbw?oc=5"
-    },
-    {
-     "title": "Broadcom raises fiscal 2027 AI revenue forecast on strong chip demand",
-     "source": "Reuters",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMW5fSF8xNjdVcFVUTUFKbEhHbUNTNnRWRXNxR3F1NTk4SllBd2Z0T05WMlhPTVMzNDhNNXBQSzVER3hNTXhQNEc3aGpNQjhIRjlwR3BvSFNpLXJ1c1JYc2ZfSGxDU2Q4VnZBUk1pcDBiRXE1c1drSEM5UFhabmRKRDB6YW9ld1VtdUd0T2RWeWxBVWZDcm16M042MGhRWWZSR1Fwc3Z1V1VxdEV5YmFzVA?oc=5"
-    },
-    {
-     "title": "Broadcom Inc. (AVGO) Tops Q4 Earnings and Revenue Estimates",
-     "source": "Yahoo Finance",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaVJKcWgweUMzSVI3R21XTzE3QUhBakN4R0twWm1rdmhXMzh2UnlxejFob0pwYzdFaExCZGRCZm1iZ2dPZTM2a3RFWjJRTGwtYW1WMFpBUVFXRGs1WktGMDJ2dThCYndiLXZvekZYa3JyUTFwMVk4U1pKTFlqVHlyOTMyTjF1Nlk3ZndmRVRsVE1iTHk4?oc=5"
-    }
-   ],
-   "n": 4,
-   "first": "2026-11-24"
-  },
-  {
    "id": "5992e0c72659",
    "co": "Broadcom",
    "type": "算力合約",
@@ -6899,64 +7161,64 @@
  ],
  "impact": {
   "Microsoft": {
-   "hash": "46cd4ab34150",
-   "text": "Microsoft 密集簽署算力合約與擴大資本支出，偏向增加公司債供給——龐大融資需求推高長端利率。若資料中心投資如期轉化為AI營收，則股市與AI投資熱度偏向上升；但Neocloud進度落後、員工精簡存在執行風險，若盈利改善不如預期，則長端利率上升空間受限。"
+   "hash": "e700faa695b0",
+   "text": "Microsoft近期密集簽署算力合約與擴大資本支出，偏向增加公司債供給與推高長端利率。若干億美元級電力、資料中心投資需融資，將增加債券發行；同時大規模資本支出信號強勁，可能推升通膨預期與長期利率。這些舉措反映AI投資熱度持續升溫，偏向強化股市科技板塊與AI相關投資熱度，但進度落後風險（Neocloud項目）可能制約樂觀情緒。"
   },
   "Alphabet": {
-   "hash": "73b5e3482e35",
-   "text": "Alphabet近期密集宣布數據中心與算力基礎設施投資，涉及超200億美元資本支出與長期電力合約。此舉偏向增加公司債供給——大規模資本密集項目通常需債務融資；長端利率若承受上升壓力，反映市場對科技巨頭融資需求的定價。同時，AI算力競賽加劇的信號偏向推升AI投資熱度，但龐大支出承諾也可能引發對盈利能力的疑慮，對股市方向產生拉扯。"
+   "hash": "0a6ccbaade43",
+   "text": "Alphabet近期密集宣布數據中心與算力基礎設施投資，涉及數百億美元資本支出與長期電力合約。此舉偏向增加公司債供給——大規模資本密集項目通常需透過債券融資；同時偏向推升長端利率——企業借貸需求增加；對股市與AI投資熱度則偏向正面——市場可能解讀為Alphabet強化AI競爭力的承諾，但若融資成本上升幅度超預期，則可能抵消部分收益預期。"
   },
   "Meta": {
    "hash": "513a782191e6",
    "text": "Meta近期密集投資AI基礎設施，涉及數百億美元資本支出與多筆算力合約。這推高企業債供給——Applied Digital與CoreWeave等合作方發行數十億美元債券融資——偏向拉升長端利率。若AI投資熱度持續，企業債務增加可能推高融資成本。同時Meta巨額支出信號強勁，偏向支撐科技股表現，但長期債務負擔若加重，則對股市估值存潛在壓力。"
   },
   "Oracle": {
-   "hash": "e1f51749a007",
-   "text": "Oracle 近期財報與算力合約表現強勁，雲端業務超預期、新簽約與融資規模龐大，偏向提升公司現金流與信用前景。若大規模資本支出持續，則對公司債供給偏向中性至正面，長端利率因企業融資需求增加而偏向上升壓力；同時強勁業績與AI算力需求旺盛，偏向支撐科技股表現，強化AI投資熱度。"
+   "hash": "ecc517e96ea5",
+   "text": "Oracle 近期財報與算力合約表現強勁，雲端業務超預期、新簽約達420億美元，數據中心提前完工。此利好偏向降低公司債供給壓力——若融資需求因營收改善而減輕，則長端利率承壓；同時大規模資本支出與AI算力需求旺盛，偏向提振AI投資熱度與科技股表現。"
   },
   "CoreWeave": {
    "hash": "6f365112b708",
    "text": "CoreWeave短期內密集融資與發債，反映AI基礎設施投資熱度高企。公司債供給偏向增加，長端利率若市場需求不足則偏向上升壓力；同時大規模GPU採購融資需求，偏向推升企業債券發行。該公司融資規模與資本支出計畫龐大，偏向強化AI投資熱度預期，但密集融資也反映資金需求迫切，對長端利率有潛在上行牽引。"
   },
   "Anthropic": {
-   "hash": "54bc6c2ed8fa",
-   "text": "Anthropic近期大規模資本支出計畫偏向推升長端利率與公司債供給。IPO後密集簽署百億美元級算力合約與晶片採購，驅動融資需求；Goldman Sachs等考慮170億美元發債融資，加上利息成本補貼措施，反映債務成本上升壓力。若融資規模持續擴大，則長端利率與信用利差偏向上行；同時巨額資本投入AI基礎設施，強化AI投資熱度。"
+   "hash": "9825df9d9501",
+   "text": "Anthropic大規模融資與算力投資偏向推升長端利率與公司債供給。IPO後募資260億美元、晶片債務融資170億美元，加上數據中心合約超百億美元，企業資本支出需求激增，偏向增加債券發行壓力。若融資成本上升，Anthropic提供利息補貼以吸引投資者，反映市場對AI基礎設施融資競爭加劇。此輪融資規模與AI算力投資熱度偏向支撐股市科技板塊，但長期債務負擔偏向對長端利率形成上行壓力。"
   },
   "OpenAI": {
-   "hash": "51fef81a530b",
-   "text": "OpenAI密集宣布IPO計畫、巨額資本支出與長期算力合約，偏向增加公司債供給與長端利率上升壓力。若大規模數據中心投資與融資需求兌現，企業借貸需求上升；同時AI算力競賽升溫強化科技股吸引力。惟營收未達目標引發獲利疑慮，偏向抑制股市與AI投資熱度。整體而言，融資需求與成長預期拉扯市場預期。"
+   "hash": "24c0cecf40a2",
+   "text": "OpenAI大規模融資與IPO計畫偏向增加公司債供給壓力。若融資未如期完成或營收未達目標，則公司可能加速發債融資巨額資本支出（數據中心逾千億美元承諾），推高長端利率。同時，龐大算力投資與多年合約承諾偏向強化AI投資熱度，但營收疲弱信號若持續，則可能削弱市場對其估值預期，影響股市與融資意願。"
   },
   "Amazon": {
    "hash": "ad018264be86",
-   "text": "Amazon近兩週密集推進AI基礎設施投資，偏向增加公司債供給。發行130億美元可轉換債券、與Nvidia達成回租協議、獲得長期付款期限，反映其龐大資本支出需求。若長端利率上升，則債務融資成本上升，可能制約後續擴張；但AI算力需求強勁支撐股市與投資熱度，偏向吸收新增債供。"
+   "text": "Amazon 近兩週密集推進AI基礎設施投資，偏向增加公司債供給。發行130億美元可轉換債券、與 Nvidia 達成回租協議、獲得長期付款期限，反映其龐大資本支出需求。若長端利率上升，則債務融資成本上升，可能制約後續擴張；但AI算力需求強勁支撐股市與投資熱度，偏向吸收新增債供。"
   },
   "Nvidia": {
-   "hash": "26207dd8c395",
-   "text": "Nvidia近兩週密集簽署算力合約與融資支持，涉及逾500億美元晶片採購與數據中心投資。這偏向提升AI投資熱度與Nvidia長期需求確定性，若這些合約順利執行，則公司債供給壓力可能上升以融資擴產；同時大規模資本支出需求偏向推升長端利率，而晶片需求強勁偏向支撐股市科技板塊。"
+   "hash": "52239b8c12b7",
+   "text": "Nvidia近兩週密集簽署算力合約與融資協議，涉及逾500億美元晶片採購與數據中心投資，偏向提升AI投資熱度。大規模企業資本支出需求推升Nvidia債券供給預期，若融資需求持續，長端利率偏向上行壓力。晶片需求旺盛支撐Nvidia股價，惟財報延遲提交可能引發市場關注公司治理。"
   },
   "SpaceX": {
-   "hash": "e108fe1abfcd",
-   "text": "SpaceX近期密集推進AI算力與基礎設施投資，單季資本支出達196億美元，並獲批太空數據中心項目，顯示其對算力市場的重大押注。公司債供給偏向增加——以8.259%利率發債反映市場對其高資本密集度的定價。若大規模支出未能如期轉化為營收，則長端利率面臨上升壓力；AI投資熱度偏向升溫，但股市反應取決於市場對其投資報酬率的信心程度。"
+   "hash": "5b8cda97cd64",
+   "text": "SpaceX密集推進算力基礎設施投資，單季資本支出196億美元、宣布1,640億美元超級電腦計畫，並獲多項數據中心批准，偏向增加公司債供給壓力。高資本支出需求推升融資成本，8.259%發債利率反映市場風險溢價上升。若大規模基礎設施投資順利轉化營收，則偏向提升AI投資熱度；但短期債務負擔增加，可能對長端利率形成上行壓力。"
   },
   "Intel": {
    "hash": "bb5a52d0bc74",
    "text": "Intel 近期獲政府110億美元投資承諾、Tesla等大客戶洽談代工合約、資料中心AI銷售季增78%，偏向改善其債務前景與股權融資需求。若政府投資落實、代工訂單確定，則長端利率因企業資本支出預期上升而偏向走高；同時AI晶片代工需求旺盛支撐股市科技板塊，AI投資熱度偏向維持。公司債供給偏向受控，政府支持降低融資壓力。"
   },
   "TSMC": {
-   "hash": "848d2c6e53fd",
-   "text": "TSMC近期密集宣布巨額資本支出計畫，包括德州新廠、亞利桑那州擴廠及日本投資，2027年資本支出預計達900億美元。這些事件偏向增加公司債供給壓力，因TSMC需籌資支應龐大投資；若資本支出持續高位，則長端利率面臨融資需求上升的壓力；同時大規模先進製程投資偏向提升AI晶片供給能力，對AI投資熱度維持支撐。"
+   "hash": "62a13a57a53f",
+   "text": "TSMC近期宣布大幅擴增資本支出，2027年預計達900億美元，並在美國、日本等地投資逾千億美元。此舉偏向增加公司債供給需求，若融資需求上升，則長端利率面臨上行壓力。同時，大規模先進製程投資偏向強化AI晶片產能，可能提升市場對AI產業前景的信心，對AI投資熱度形成正面支撐。"
   },
   "Micron": {
-   "hash": "3d4d4ca280e3",
-   "text": "Micron近期簽訂大額供應合約與公布強勁財報，營收年增355%、獲得逾400億美元客戶承諾，偏向降低公司債供給需求。若記憶體需求持續旺盛，則長端利率面臨上升壓力；AI晶片需求驅動下，股市與AI投資熱度偏向上升，惟需監控供應鏈風險對後續獲利的影響。"
+   "hash": "6d4a90d5795c",
+   "text": "Micron近期獲得Apple 85億美元長期供應合約及26家客戶320億美元預付款承諾，營收預期大幅成長355%，偏向減輕公司債融資需求。若記憶體需求持續強勁，則長端利率面臨上升壓力；AI晶片需求旺盛支撐股市科技類股，強化AI投資熱度。"
   },
   "Marvell": {
    "hash": "db7f9f006203",
    "text": "Marvell近期財報超預期、Q4指引強勁，且獲得50億美元設計訂單，顯示晶片需求穩健。這偏向減輕公司債供給壓力，因營收成長改善償債能力；同時AI相關晶片訂單增加，偏向提升AI投資熱度。長端利率方面，若市場預期科技業獲利持續擴張，則偏向溫和上升。"
   },
   "Broadcom": {
-   "hash": "b002353493ff",
-   "text": "Broadcom近期多項AI晶片合約與超預期財報，偏向提升公司現金流與盈利前景。股票回購授權與長期合約保證，可能降低公司債融資需求，偏向壓低其債券供給。AI算力需求強勁推升營收預測，偏向提升AI投資熱度；若市場預期科技獲利持續擴張，則可能支撐長端利率上行壓力。"
+   "hash": "efddcf1a4e7e",
+   "text": "Broadcom近期財報超預期且上調AI營收預測，同時獲得500億美元運算租賃合約、支持Anthropic及SpaceX等重大算力交易，並獲200億美元回購授權。這些事件偏向提升公司現金流穩定性與獲利前景，若市場認可其AI晶片需求強勁，則偏向降低公司債供給壓力、支撐股市表現，並強化AI投資熱度。"
   },
   "Tesla": {
    "hash": "c7161bffee8e",
@@ -6967,7 +7229,7 @@
    "text": "Apple 近期密集投資記憶體採購、數據中心擴建與綠能電力，資本支出規模明顯上升。這些舉措偏向增加公司債供給壓力，因大額資本投資通常需透過舉債融資；同時反映 AI 算力需求強勁，偏向推升長端利率預期。若資本支出持續高檔，則可能提升企業融資成本，但 Apple 的科技投資戰略也偏向強化 AI 競爭力，對科技股與 AI 投資熱度構成支撐。"
   }
  },
- "at": "2026-12-17 07:11（台北）",
+ "at": "2026-12-17 20:08（台北）",
  "ipo2": {
   "name": "OpenAI",
   "steps": [],
