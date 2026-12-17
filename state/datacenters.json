@@ -4737,9 +4737,9 @@
    "at": "2026-12-17"
   },
   "OH": {
-   "hash": "46758300f578",
-   "policy": "州議會通過資料中心法案，設定50%稅收優惠上限並建立首套州級監管框架，待州長簽署。",
-   "impact": "若新州長Amy Acton簽署該法案，稅收優惠明確化偏向加速建設進度；若否決則可能延遲Meta、Google、Amazon、SoftBank等專案。",
+   "hash": "386731dee864",
+   "policy": "俄亥俄州議會通過首份資料中心監管法案，設定50%稅收抵免上限，並將稅收優惠與房產稅減免掛鉤，待州長簽署。",
+   "impact": "若新州長Amy Acton簽署該法案，稅收優惠政策確定將影響Meta、Google、Amazon、SoftBank等公司的投資回報率計算，可能調整建設融資規劃。",
    "risk": "中",
    "links": [
     {
@@ -4755,9 +4755,9 @@
      "date": "2026-12-17"
     },
     {
-     "source": "News 5 Cleveland WEWS",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVjI4ME5ydThPZDNGNnZ0QThTa3NwbG43dFRwdHRscVZFc29NQ1BqVnl1S0Z3MFU0Vk1vdHY4bU9GTXFzYnRXTFBzd3RVdUFvU01WNjJlSUNQQ3NTdXU0SC1wdm1mcHI1VVZtT3NOOW5vX01EeThPeTBPWVBVVFl0Q1Z5RmxvZVJMdE5oVmtRVFBmT2cxTERYZnF3VFNzOHhsRHBfbjU2RFU3N0tSQ00xOEJNRUNEalE1NEE?oc=5",
-     "title": "Ohio lawmakers finally put some regulations on data centers",
+     "source": "WLWT",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXg4M2N5Y3pxbWx4N2xVUG9uRGtaUk5VR2FENDJwVVJWQUVKQ0xzZUplNU9uYkxpdnZESnhHYWppbmFyb2RHYXVaWk03YUFEZms5ZklHMnVlWlFqaGRyUHpXbFc2bjZuaGt5WHJxYUZXNkRVRXM1djVXT2FqLVdySUVScDRmQzFMMWx0WXBaSDc?oc=5",
+     "title": "Ohio lawmakers approve data center regulation bill, sending it to Gov. DeWine's desk",
      "date": "2026-12-17"
     }
    ],
@@ -4791,9 +4791,9 @@
    "at": "2026-12-17"
   },
   "TN": {
-   "hash": "da1838f591de",
-   "policy": "州議會提議暫停新資料中心稅收豁免近三年，並考慮限制農地開發、加強地方否決權與道德審查。",
-   "impact": "若稅收豁免暫停生效，偏向延緩新項目審批；現有項目（Colossus 1/2、Meta Gallatin）可能受稅務政策變化影響，但完工時程直接衝擊有限。",
+   "hash": "d47739afd51e",
+   "policy": "州議會提議暫停新資料中心稅收減免近三年，並考慮限制農地開發與加強分區管制。",
+   "impact": "若暫停稅收減免生效，SpaceXAI與Meta現有專案可能面臨稅務成本增加；若農地禁令通過，Colossus 2擴建可能受限。",
    "risk": "中",
    "links": [
     {
@@ -4833,9 +4833,9 @@
    "at": "2026-12-14"
   },
   "VA": {
-   "hash": "e8235661a58d",
-   "policy": "州長提議對AI運算能力設限的全面監管；議員推動禁止官員簽署保密協議、徵收資料中心稅收用於電費補貼、考慮暫停令；民眾反對資料中心銷售稅豁免。",
-   "impact": "若州長監管與暫停令推進，偏向延遲QTS Richmond系列、STACK NVA02、CoreWeave Chester的擴建完工；Google Bristow",
+   "hash": "e4224ab79d3d",
+   "policy": "州長提議AI運算能力限制等全面監管；議員推動資料中心暫停令與稅收重新分配；反對銷售稅豁免政策",
+   "impact": "若暫停令或運算能力限制實施，則QTS Richmond系列、STACK NVA02、CoreWeave Chester擴建時程面臨延遲風險；Google已暫停V",
    "risk": "高",
    "links": [
     {
@@ -4851,10 +4851,10 @@
      "date": "2026-12-10"
     },
     {
-     "source": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObEVDd0F3dVQzQkkwdHJEOUJydmYyejlwS1NBWHVqcTdzYVlWUjh5cXV1TjFuTXVLQUNrV0R3QVV4dVd6WTNTRElHTm1lcVpaLUFOMTVZbEFYdFJVaEdSNmI3VVI0bWt5OG5va3FVaHk1WTlOVWxSVUhaZWpSS1ZrTk5GcWVDdGpmZ2p5S3FDQ3BSaHRXXzJMUmljZnNoUEJ3WkNSTHo0OFI3UEpO?oc=5",
-     "title": "Virginia Lawmakers Push Bill to Stop Officials Signing Secret Data-Center NDAs",
-     "date": "2026-12-15"
+     "source": "WJLA",
+     "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxONW9qaTBwRlZHOHlGZG04eVB6bHhHZG9VVmJ5a0g0dVZHOGxQNHZZQXB1T0JWRF9iRUlremhPV2M1ekxoLVBDZ0tkMmhwLWloMkxpYWdTNVBqVGlXRWlOb2Jjc3RMTkFNUUZaeFhsRkhwbDJpVGEtUmJjUE52cThxQS02a0NRQS1DckVjandFenV4OExwZkIzcUpRaW9aZTNfdHNkY3NnOUNKbnNPWnJqc2J2T296Rm5aUDdPUjA5aHp2cmlKM2RybFVEc2FaM2dIYXQ4YkpXckE4MU94cXNTd1BKckRzeXB1ZW1hWGxTVnllTnJfRktVNnRiX3Y5aVR0OTRRVUhZWndIcWYyeXEzeXFKX0lLbEQ3MnZpakI1NFZILS05VWVV?oc=5",
+     "title": "Lawmakers eye data center moratorium as Virginia environmental coalition ramps up pressure",
+     "date": "2026-12-03"
     }
    ],
    "at": "2026-12-17"
@@ -4887,9 +4887,9 @@
    "at": "2026-12-17"
   },
   "GA": {
-   "hash": "cbbe5a0a9c17",
+   "hash": "bb139b26cfce",
    "policy": "喬治亞公用事業委員會要求資料中心承擔燃料成本公平份額；州長面臨預算緊張；Google宣布投資170億美元新建資料中心園區。",
-   "impact": "若公用事業委員會成本分攤政策提高營運成本，偏向延緩Microsoft、CoreWeave、SpaceXAI等項目進度；州預算困難可能影響基礎設施支持。",
+   "impact": "若公用事業委員會持續提高資料中心電力成本分擔，偏向延長Microsoft、CoreWeave、SpaceXAI等項目的建設周期；州預算緊張可能影響基礎設施支持。",
    "risk": "中",
    "links": [
     {
@@ -4914,40 +4914,14 @@
    "at": "2026-12-17"
   },
   "_fed": {
-   "hash": "2d17d3913e91",
+   "hash": "89fcc8f5064d",
    "points": [
     {
-     "zh": "民主黨控制新國會，推動AI數據中心稅收政策。進步派與溫和派民主黨議員主張對數據中心徵稅，反映聯邦層級對AI基礎設施成本分擔的關注，偏向加強聯邦監管與稅收措施。",
+     "zh": "民主黨控制新國會，推動AI數據中心稅收與聯邦許可改革。進步派與溫和派民主黨人推動數據中心稅，微軟呼籲加快AI規則制定，國會已著手能源基礎設施許可改革。",
      "links": [
       {
        "source": "Bloomberg.com",
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWcweGhyRjZfd1AzaFVyN2RDbXFGalRyTDVoNzhFTkdoYVI2djBsMDA0OW14MjR5ZmxLN25wWVdiWnpLcFJwejgwTjJCbDViR0hFSDFoN1lQaGFyWFJtODhCX3RPM3ltaG5SNmszckg4dEw5NTJWLUM3bVR2bmlvc3lubFhHU1dOa3dTdlFOc0Z2NndsSnZ2cWhRSHMyYzNxbWlMeWFha0w3eHJTdllj?oc=5"
-      },
-      {
-       "source": "Vorys",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazJfWUgwc2t2Tk9vTnRSekJCb1NUTGdqdHdZQXJITGE1SHNyeFlIbWtCNC1wUG1pSWRDNEJVcUtibnVITUNEQ3RicEVmM1NJUjR4Mm9haVpQNTJZRThEOE9vdU1WT3psVHlSdi15VUdxRnNWRkgydGNrOFhqdXNGZ0Y0S3lQdDNZY0Y0My1DNjE5R2hwWXVJRUhNOTI4RXFySVJJcWtVNHJXTmcxZExvM3cyZGZPM1FtUTdJZnpHZw?oc=5"
-      }
-     ]
-    },
-    {
-     "zh": "聯邦許可改革推進，但州法優先權存在張力。國會推動能源與基礎設施許可簡化，惟州級數據中心稅收與環保政策仍各自為政，新國會偏向聯邦統一規則與州權平衡。",
-     "links": [
-      {
-       "source": "Vorys",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOazJfWUgwc2t2Tk9vTnRSekJCb1NUTGdqdHdZQXJITGE1SHNyeFlIbWtCNC1wUG1pSWRDNEJVcUtibnVITUNEQ3RicEVmM1NJUjR4Mm9haVpQNTJZRThEOE9vdU1WT3psVHlSdi15VUdxRnNWRkgydGNrOFhqdXNGZ0Y0S3lQdDNZY0Y0My1DNjE5R2hwWXVJRUhNOTI4RXFySVJJcWtVNHJXTmcxZExvM3cyZGZPM1FtUTdJZnpHZw?oc=5"
-      },
-      {
-       "source": "Fierce Network",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN2g3VldsN3diZTVmTkluM2t4SWlZQjctS2tPUFoxcnN0SVp5aVQ5Mld2YVpfYU1SYk9BSmpLeE1Bc1p4N21CQVdaNnFYRTdWWjFQWDhuV3hNdEFRd1R0WmhvQ0RyWnVrYVl1Y2N4cVRHQVp6OGphRVBBdG9LTVJUeHF1S2RmcGpuYm5qQmVpUXdVWmNmc283RjdCcVlRNEk?oc=5"
-      }
-     ]
-    },
-    {
-     "zh": "白宮與科技業推動加速AI監管。OpenAI領導人與微軟高管敦促國會加快AI規則制定，新國會偏向回應業界需求，建立明確監管框架以支持AI發展。",
-     "links": [
-      {
-       "source": "CNBC",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5"
       },
       {
        "source": "Bloomberg",
@@ -4956,15 +4930,41 @@
      ]
     },
     {
-     "zh": "數據中心用電與許可成焦點。聯邦FERC審查、州級稅收優惠爭議與電費債務問題浮現，新國會偏向統籌聯邦許可與州稅政策，解決能源成本分配不均。",
+     "zh": "州層級數據中心監管分歧加劇，聯邦優先權議題浮現。俄亥俄州考慮新版數據中心法案，密蘇里州擬暫停建設至二○三○年，維州審視稅收政策，偏向州自主而非聯邦統一規範。",
      "links": [
       {
-       "source": "Natural Gas Intelligence",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQWtEa0VsY0p6VkJBTmx1dWVFVnR5SVdLSzFzTU03TGswZW9EYlJEcE1NYkh3RFl5QkJKaWhBSUpzdDhyREJqRU5CZlpMQW1Zbm1xTF8ta1lMS08wQVBaZWlKNUNsTndGN1VTeUFCRVRwU2xMd1p1SU1YcHJvSUhWblQzQk1nTjh0UVhZWXUwSkg4WmFaZHNvT0JYOUJSSTFjS3dvdDFHSUJBQllUZmlTX3drdk1WZw?oc=5"
+       "source": "Morning Ag Clips",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPS19iak9VOHM3VERERDdKTHFxMFM4MEFVMWYwaFpKMlRMSnJySk5WOWx1SHM3c3lCZTQxblVqS1A0LWxYVHFUbHp5cmN0UUhVUkEzNHNtNGt4cFpNNDZYa3AtOUxQbHJlWjM1eTRDMFJOZ3hycXNpbDhmMFhsT0lvUUxZNkQzMDZhSWdpTU5XMW9mM3lkbFY0?oc=5"
       },
+      {
+       "source": "KMBC",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNazg0bUpUTmd6UzZ3UlJGM3NJbXhYYXJEUkZaTjFrNjVCa2FfS1ZpOHNDTmI1ZENoZ3RiUUdaR2ZncGZLWHY5UDBrXzV1MmFrbGNTUGF4MFRYSWkwMmVxVnhwVjItanlNUDNqZHFVTFdKLWFWdkpHanV0TlVrM3h4MXZKWnFrUWhXenVNR0loVlk4X015UXJtQkJjWjFNRGIxekY3UA?oc=5"
+      }
+     ]
+    },
+    {
+     "zh": "數據中心用電成本與電費債務成焦點。聯邦與州層級討論電費補貼與稅收優惠，俄亥俄共和黨人阻止電費返還，聯邦層級未完全解決成本分配問題。",
+     "links": [
       {
        "source": "Joint Center",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX2FhOG12ZUszaDhibmF6RzEtTVdEcFBlV2RnSGZURHR2NG9vMmw1bkdxcWVKM3UtWGJHMzlseV9NUW15MkFiTDVlVHRWYUdpVFc4ZkxXSF9ocUdMeklKMGFURVQtVGFlalp5S3lMZmNJUTRZSTlhc1pVN0J0TFljTV9RZ0pNdzNqSUg3ZFZhVTFfcVFEUUw5UDluOHBzVUVHd2c?oc=5"
+      },
+      {
+       "source": "Common Dreams",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wWEVHaFN2enhoR1Y0aWVfc3RIRnM5OEp6N29sS2FHRkFLZ3IxQ1hUeW9kdjRycFVRTEVvYmFXU2txRGpLMWdCUU5BZkhlQXRmZ29tNzJNU3lfWW9RR2ltU3NPOUhocjNxQzFab3Z5Mjc1bGY0?oc=5"
+      }
+     ]
+    },
+    {
+     "zh": "科技業與監管機構立場分歧。OpenAI領導人試圖塑造監管方向，共和黨參議員霍利推動數據中心暫停令，新民主黨國會偏向建立AI護欄與加強聯邦監督。",
+     "links": [
+      {
+       "source": "CNBC",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40S2g1SXdxX0xjalc5bXNNdU84dFVvbnk3WUp2eUlMWlRnMF9jenNURHRJUWxnaDRKYkhQMS1Hb2gxcnlOempKRnhiN204RWh4b2ptbVYwa2tjQU5laHo1MUZ4a044Uy1LVzNsUVFXekpJbW5mSkM5djZGOHFqYWfSAYQBQVVfeXFMUHZLNkxZeERpbHJlYTRrOEdjQ0dIREpQZTNBWGh5cTBIZzdNNjRjVUhjVjRyU0JlYmRVM0hJeGZRWnEwdEVHWi1ZN2ROSnZVVUZZQ1NFaGNWb1g1RlhzWElTVXFuYV9TVkJlNjMwLXdxaDBxVXJVVFZ6bVZRN09WSFh4TXB2?oc=5"
+      },
+      {
+       "source": "Bloomberg.com",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMEZuNnM5SWpWc0lyMlhfNXNRTjRnaDdoR2o1WVBkMnpoRXNUSkhTNHRPZllBeVg5VmVPeXhpeXk2a1c5b2FXYWRQbFZ0a0NkdWRfOXFsX1hoN2dFMFdueHc0bTY2WWtaaUJxNHNLTkVMelI4RGh5YVppRlV3YzVBdldtc0g5NWlDN1NLM1dpMkdJMjIwZ0k0MHZ1aS1ER1BwRnQ5TXd6c29tRXBUY1FKbg?oc=5"
       }
      ]
     }
@@ -5344,5 +5344,5 @@
    "zh": "Building 1屋頂約90%完成，施工進度良好；北側變電站施工進度良好但未完成。"
   }
  },
- "at": "2026-12-17 20:08（台北）"
+ "at": "2026-12-17 22:07（台北）"
 }
