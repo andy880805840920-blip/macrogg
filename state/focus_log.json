@@ -1,107 +1,5 @@
 [
  {
-  "at": "2026-12-04T14:12+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "employment",
-   "claims"
-  ],
-  "locks": [
-   "employment"
-  ],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Economists See Fed Hiking Twice More Over Coming Months - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound - Reuters"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+4",
-    "titles": [
-     "Trump says he spoke with Fed Chair Warsh about strong US economy - Reuters"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+4",
-    "titles": [
-     "Trump Says Warsh Called Him to Praise Strong US Economy - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+3",
-    "titles": [
-     "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 10.5,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+0.5、熱度+4（有內文）",
-    "titles": [
-     "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage)"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+4（有內文）",
-    "titles": [
-     "美股震盪也難擋升息！經濟學家估Fed12月與明年3月再出手"
-    ]
-   }
-  ],
-  "background": [
-   "Trump says he received phone call from Warsh ahead of Fed meeting"
-  ],
-  "main": "Shockingly Bad Jobs Report Eases Fed Rate-Hike Fears; Markets Like It (Live Coverage)",
-  "main_why": "鎖定事件 employment",
-  "second": "Trump’s Expired Tariffs Face Suit for $31 Billion in Refunds - Bloomberg.com",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 153 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 176 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "supp_dropped": [
-   "美元兌一籃子貨幣升值，本週累計漲幅達2.…：用了相對時間"
-  ],
-  "result": "非農意外轉負，升息預期稍降溫"
- },
- {
   "at": "2026-12-04T23:10+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2833,5 +2731,107 @@
    ]
   },
   "result": "Warsh 遭川普批評，Fed官員稱利率可能續升"
+ },
+ {
+  "at": "2026-12-18T23:09+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "umich"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed's Williams says demand-driven inflation calls for tighter monetary policy - CNBC - Reuters"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Atlanta Fed Candidate Drops Out, Bank May Lose 2027 Rate Vote - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 13.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Fed’s Williams Says Rates Likely Have to Move Higher - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Treasuries Trail Cash in Worst Stretch in More Than Four Decades - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+4",
+    "titles": [
+     "The Fed’s Dot Plot Muddles the Message on Inflation - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "美債殖利率衝上 4.94% 機構看好中天期債券迎布局良機"
+  ],
+  "main": "The Fed: Trending News, Latest Updates, Analysis - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "Popular Treasuries Trade Targets 10-Year Yields Falling Below 4% - Bloomberg.com",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 263 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日、前一天），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 205 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（Bloomberg），來源會列在下方，直接寫事實"
+    ]
+   ]
+  },
+  "supp_dropped": [
+   "華爾街本週將迎來縮短的交易週，投資人期待…：用了相對時間"
+  ],
+  "result": "紐約聯儲威廉斯：AI需求推升通膨恐須更高利率"
  }
 ]
