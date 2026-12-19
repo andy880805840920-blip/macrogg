@@ -1,52 +1,10 @@
 {
  "seen": {
-  "32609a2212df": "2026-12-05",
-  "4daa7f5bb20a": "2026-12-05",
-  "848f0f301b44": "2026-12-05",
-  "edc6fe604c33": "2026-12-05",
-  "944295e58506": "2026-12-05",
-  "1844900158aa": "2026-12-05",
-  "26eeeecc4373": "2026-12-05",
-  "fcf8528aa04f": "2026-12-05",
-  "13df533d2328": "2026-12-05",
-  "9e1764980798": "2026-12-05",
-  "a2884a1c8a62": "2026-12-05",
-  "79ff4ac078a4": "2026-12-05",
-  "p:fiscal_cr:1a28e22db0cc": "2026-12-05",
-  "p:fiscal_cr:216713afef0c": "2026-12-05",
-  "p:fiscal_cr:9f25e9894251": "2026-12-05",
-  "p:fiscal_cr:62ddeb0bcead": "2026-12-05",
-  "p:fiscal_cr:c57bc638086b": "2026-12-05",
-  "p:fiscal_cr:a2e2885a2aeb": "2026-12-05",
-  "p:fiscal_cr:ae3e1a7a1ff4": "2026-12-05",
-  "p:fiscal_cr:7310d6c56f73": "2026-12-05",
-  "p:h200_china:b01ef52ad2d3": "2026-12-05",
-  "p:h200_china:8fcea477c536": "2026-12-05",
-  "p:h200_china:edc6fe604c33": "2026-12-05",
-  "p:h200_china:f01a91529613": "2026-12-05",
-  "p:h200_china:9ab63cf7c82f": "2026-12-05",
-  "p:h200_china:2cb30d103586": "2026-12-05",
-  "p:h200_china:2ea91f512b89": "2026-12-05",
-  "p:h200_china:c0e70758cbc8": "2026-12-05",
-  "p:chip_232:5f613bec50b6": "2026-12-05",
-  "p:us_china_truce:2e767c26d493": "2026-12-05",
-  "p:us_china_truce:8de2af797d2c": "2026-12-05",
   "1cdbf27b4b3f": "2026-12-06",
   "c3e0b7f5d738": "2026-12-06",
-  "da84d8adc067": "2026-12-05",
-  "2e767c26d493": "2026-12-05",
   "9d6018625134": "2026-12-06",
   "eca35d6e8018": "2026-12-06",
   "4de2a6cc93f0": "2026-12-06",
-  "6d1c1fa05515": "2026-12-05",
-  "b6a6c4ebbe58": "2026-12-05",
-  "c349b8b5524d": "2026-12-05",
-  "f5317f924848": "2026-12-05",
-  "7da62d0893c3": "2026-12-05",
-  "226f7f4c6c0d": "2026-12-05",
-  "26eef5a81314": "2026-12-05",
-  "c4b62bb02e03": "2026-12-05",
-  "a54f772ef819": "2026-12-05",
   "p:fiscal_cr:e392ef3dd165": "2026-12-06",
   "p:fiscal_cr:1b8534ee1b7f": "2026-12-06",
   "p:fiscal_cr:249b24125b2f": "2026-12-06",
@@ -56,28 +14,18 @@
   "p:fed_cook:e742a2169a7e": "2026-12-06",
   "p:fed_cook:2a457a15ed4b": "2026-12-06",
   "p:fed_cook:951e51138915": "2026-12-06",
-  "p:fed_cook:59fe8c96b3b3": "2026-12-05",
   "p:h200_china:4dec89b5112a": "2026-12-06",
   "p:h200_china:e86d3d660f60": "2026-12-06",
   "p:h200_china:68c903fb7494": "2026-12-06",
   "p:h200_china:c5f2c9d4e249": "2026-12-06",
   "p:h200_china:412a81cf1584": "2026-12-06",
   "p:h200_china:364dfc4c2987": "2026-12-06",
-  "p:h200_china:1763a4217bc0": "2026-12-05",
-  "p:h200_china:c16be5d99c2c": "2026-12-05",
-  "p:h200_china:51a0ffa4951f": "2026-12-05",
-  "p:h200_china:c5efaeb01909": "2026-12-05",
   "p:chip_232:456965e3f33d": "2026-12-06",
   "p:chip_232:567be5ed43c8": "2026-12-06",
   "p:ai_preempt:2f9552c42794": "2026-12-06",
   "p:us_china_truce:05ab0d69c2b3": "2026-12-06",
   "p:us_china_truce:2408b16ab996": "2026-12-06",
   "p:us_china_truce:e86d3d660f60": "2026-12-06",
-  "p:us_china_truce:16f33b1e6cc9": "2026-12-05",
-  "p:us_china_truce:8a25e88e60d9": "2026-12-05",
-  "p:us_china_truce:9589f96db253": "2026-12-05",
-  "p:us_china_truce:38635b002f9a": "2026-12-05",
-  "p:us_china_truce:d6b6210aba73": "2026-12-05",
   "a89aa400c321": "2026-12-07",
   "423cee2eb6a5": "2026-12-07",
   "3a004ab54b84": "2026-12-07",
@@ -104,7 +52,6 @@
   "91c8c451f923": "2026-12-06",
   "93df2bcffa02": "2026-12-06",
   "a227a1afbbb3": "2026-12-06",
-  "bc983df6d031": "2026-12-05",
   "p:fiscal_cr:176318840e9b": "2026-12-07",
   "p:fiscal_cr:eef186559aa8": "2026-12-07",
   "p:fiscal_cr:9d4f93df1eb1": "2026-12-07",
@@ -177,7 +124,6 @@
   "p:fed_cook:0f871c0ff8b3": "2026-12-08",
   "p:fed_cook:f26dafd1b86c": "2026-12-08",
   "p:fed_cook:5fd17a968d6c": "2026-12-07",
-  "p:fed_cook:7dd54e672624": "2026-12-05",
   "p:h200_china:9edf4784bc86": "2026-12-09",
   "p:h200_china:4ec055f8825e": "2026-12-08",
   "p:h200_china:0227422b67f7": "2026-12-08",
@@ -195,7 +141,6 @@
   "p:ai_preempt:90ce678780e9": "2026-12-08",
   "p:dc_grid:9e9b99997a25": "2026-12-09",
   "p:dc_grid:36c750ea07b4": "2026-12-07",
-  "p:dc_grid:c0902222d6cc": "2026-12-05",
   "p:us_china_truce:a6a44ce4acca": "2026-12-09",
   "p:us_china_truce:3b43eafd5b4c": "2026-12-08",
   "p:us_china_truce:858d31bb52b2": "2026-12-08",
@@ -364,7 +309,6 @@
   "p:fiscal_cr:96d277dd8fc2": "2026-12-10",
   "p:debt_limit:8db280a2b21d": "2026-12-09",
   "p:debt_limit:0ae30fa793f0": "2026-12-10",
-  "p:debt_limit:b251215556f1": "2026-12-05",
   "p:fed_cook:68c2187aacb3": "2026-12-10",
   "p:fed_cook:7d13d6e1768b": "2026-12-10",
   "p:fed_cook:ed1ddeb3a184": "2026-12-10",
@@ -539,7 +483,6 @@
   "p:us_china_truce:773b82bba477": "2026-12-10",
   "p:us_china_truce:6f76a4351866": "2026-12-09",
   "47baf988ba34": "2026-12-09",
-  "f05b0e140605": "2026-12-05",
   "p:fiscal_cr:f05887568bef": "2026-12-11",
   "p:fiscal_cr:e7d625d1dd67": "2026-12-11",
   "p:fiscal_cr:e7207b66c0d5": "2026-12-10",
@@ -1413,9 +1356,86 @@
   "p:us_china_truce:7ca729d53d91": "2026-12-18",
   "p:us_china_truce:89311bf6fc34": "2026-12-18",
   "p:us_china_truce:81f794b6d938": "2026-12-17",
-  "p:us_china_truce:fc8942d57179": "2026-12-14"
+  "p:us_china_truce:fc8942d57179": "2026-12-14",
+  "e10e2caf0846": "2026-12-19",
+  "6a69e6d419e0": "2026-12-18",
+  "0a3927b7370b": "2026-12-18",
+  "d898d8354f60": "2026-12-19",
+  "721d918f28a9": "2026-12-19",
+  "f2a8fcdfb1fb": "2026-12-19",
+  "de3e3a58643e": "2026-12-19",
+  "c02179ecc013": "2026-12-19",
+  "565bcaba1b07": "2026-12-19",
+  "908c9567aaa2": "2026-12-18",
+  "f34ccdd44cdb": "2026-12-18",
+  "7005db062923": "2026-12-18",
+  "e726696d198a": "2026-12-18",
+  "e7e78f3a9215": "2026-12-17",
+  "a2720c0b0290": "2026-12-17",
+  "dee4025a345c": "2026-12-14",
+  "p:fiscal_cr:bfba71f635bc": "2026-12-19",
+  "p:fiscal_cr:f2a8fcdfb1fb": "2026-12-19",
+  "p:fiscal_cr:dcd74247e1d9": "2026-12-19",
+  "p:fiscal_cr:a8cb60239817": "2026-12-18",
+  "p:fiscal_cr:cfecb1c11338": "2026-12-18",
+  "p:fiscal_cr:182940b6e0a3": "2026-12-17",
+  "p:fiscal_cr:ec8f2b2d69e3": "2026-12-17",
+  "p:fiscal_cr:3c8fb5ddc142": "2026-12-17",
+  "p:fiscal_cr:82d7317716d6": "2026-12-16",
+  "p:fiscal_cr:5084be8afa61": "2026-12-16",
+  "p:fed_cook:e10e2caf0846": "2026-12-19",
+  "p:fed_cook:b2d0f13af351": "2026-12-19",
+  "p:fed_cook:c7b2f72b90db": "2026-12-18",
+  "p:fed_cook:73ee974420a3": "2026-12-18",
+  "p:fed_cook:565bcaba1b07": "2026-12-19",
+  "p:fed_cook:6cbd3789fd71": "2026-12-19",
+  "p:fed_cook:0d67a2a26f86": "2026-12-19",
+  "p:fed_cook:f3385f8ec7f6": "2026-12-19",
+  "p:fed_cook:183826e2d320": "2026-12-19",
+  "p:fed_cook:f5bb649e4469": "2026-12-18",
+  "p:h200_china:2c2e81c3a577": "2026-12-19",
+  "p:h200_china:4fd6d382e066": "2026-12-19",
+  "p:h200_china:29340e4ab220": "2026-12-19",
+  "p:h200_china:f84ae87d2c78": "2026-12-19",
+  "p:h200_china:65fdee5c914e": "2026-12-18",
+  "p:h200_china:4742583ebf88": "2026-12-18",
+  "p:h200_china:0be83de0f48f": "2026-12-18",
+  "p:h200_china:4b37131293f9": "2026-12-18",
+  "p:h200_china:4cc4dd511ae6": "2026-12-18",
+  "p:h200_china:ce4c9f847b35": "2026-12-17",
+  "p:chip_232:d9da87258749": "2026-12-15",
+  "p:ai_preempt:5de748ae017b": "2026-12-19",
+  "p:us_china_truce:23e0a72289b7": "2026-12-18",
+  "p:us_china_truce:9cebc213b41b": "2026-12-19",
+  "p:us_china_truce:7091839d79ff": "2026-12-19",
+  "p:us_china_truce:2ae33ade51a5": "2026-12-19",
+  "p:us_china_truce:2334ecf6f301": "2026-12-19",
+  "p:us_china_truce:beb03c9bda54": "2026-12-19",
+  "p:us_china_truce:b4202238324e": "2026-12-18",
+  "p:us_china_truce:ad55ee3f12db": "2026-12-17",
+  "p:us_china_truce:f0a2b2bee6a6": "2026-12-17",
+  "p:us_china_truce:3698ed0ec062": "2026-12-17"
  },
  "items": [
+  {
+   "id": "8636e15e4279",
+   "topic": "聯準會",
+   "channel": "受訪",
+   "zh": "川普表示想撤換聯準會主席庫克，並批評其利率政策。",
+   "date": "2026-12-19",
+   "links": [
+    {
+     "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTFnQ2ZJV0hibk12a2FVbldVcG9XSjlNRkhtVlp1NDd3ZVhkc3pZZzBEZFprS0lESXpZT2NMV01wa2FWQXpOdVFQaU5ndDl4RkZBcGprZ0VfMnRrSkNtVkx6ems3ai16dzV1MEFHaFo0SS1xaXBWT0hiX0F1YjBFMlR1eGFpSG5LMWl0QkJqRFBacDcxSkI1dk5Kc0ljMUtsMGszaNIBqgFBVV95cUxNVmF5QUs0SllRVmNpX2tVRnZlWjhfeENrTmZoUHhISXFCRDRON1FLcDJHUDdFOFVsU3BwTkhtY09FdkNLM3VJQ0QxWHRxbVUwdVVCS1Rfc2ZlQmlJU3pkYTJoNDZrVEVRQUhBbU5sRUZXMGlwUUVwaUdhcGstekI1WVotYmdHRHhkZEdvUTBsa3NXdjY2WW50Vk1nbGpsRUQ5Qkx1VWF1WDJZUQ?oc=5"
+    },
+    {
+     "title": "Trump suggests he wants to try again to fire Fed’s Cook, citing interest rates",
+     "source": "Politico",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORC1yZEx1M05kX0ZkcGtFWHQ2c2dsVWx0RXRBS1BNbk1RYVlnLXRIUzY0dDMwT3A2eFVNelphMmZ2NE9wX3VUMDg1b2M1ZW1SNU9iaktEeUxNT243TXZQZEdiSDctenRRVkZGbV9lTFVDazNaTVpRTURMQ0o0ZV9ndGFITjRjeFZFZ0txUQ?oc=5"
+    }
+   ]
+  },
   {
    "id": "7f28da8d1e07",
    "topic": "關稅",
@@ -1529,6 +1549,20 @@
    ]
   },
   {
+   "id": "6e606c925bb8",
+   "topic": "財政",
+   "channel": "行政命令",
+   "zh": "川普簽署法案將政府開放延至3月，避免停擺。",
+   "date": "2026-12-14",
+   "links": [
+    {
+     "title": "Trump signs bill that keeps the government open until March and averts shutdown",
+     "source": "Federal News Network",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOalZydk9RM21KZW5rM1VMUGpxZzhuM1lWTTlBY1luQzBmOEZpQTBEMTQwOWlvUkpKNzJ1a19DSmRxcThOcUoxRjB1QUNIWHpERjdtZFc5cTJBVWxjSGlad09WbkRtbk9DbWFqcXRWRjNxVmFESDJydWpOeVUtRzVMODZVZnJadWg2N0NXM19ySXpHR2JybEItbTU1UUoycXowX2NQaFEwUEVET2x4bXZxU25ycHREalRvT09oTjM2U096enBtTVJrOWVKdl82dmlOdGw4NUlwZi1LNGRHNEh5aU4zUS10U0lKZ19QeUNB?oc=5"
+    }
+   ]
+  },
+  {
    "id": "4c419f8deec0",
    "topic": "關稅",
    "channel": "其他",
@@ -1555,45 +1589,21 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSTdBVWQwUXFYbUlGQUNOTTB1VDhUc2hlYlNIbGk5UWVKY0pzVGplTlBiRHlFWG5GQkdMVTF1QU1qcW1aLVBRRHN4NmJ5bUlMeTFiU1EyZWlFS01BX05vdFBhd296c0hhUVhIbzBCbUhMTzN6ZEoxLWd2NUJSUTdYeTFGUG8zSW1VeWNmZG1DNXVsajBrSnc?oc=5"
     }
    ]
-  },
-  {
-   "id": "4b9cc45a6c98",
-   "topic": "財政",
-   "channel": "行政命令",
-   "zh": "川普簽署支出法案，避免政府停擺。",
-   "date": "2026-12-12",
-   "links": [
-    {
-     "title": "Trump signs funding bill to avoid government shutdown",
-     "source": "CNBC",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWRGX2pORXB2aUFNWlEwVjNiV1hfNkR5OWZEb2Fwa3Z1N2p4b0tVMmI2YTJNYWFPYS1BMFhlY19uNEZKQjItQzRLaUVEMjZfMlJSTXctLTktaDFfWTQza2cwYTU2dDBiUWFZUU04SkN2QTROcEttbEVLeXdhNjRlMko3aDdKNGFrSG4tbW9FZ3JqRXlF0gGaAUFVX3lxTE5lQ1RaRHFvMGZIZGROQTBkMFhpeGxwekhBMHBmeEtDRHlsMEJfc3RJbnFKNmNkUXNxYmlQdWVleEJDWDZQYUlSYkRUeDlpZmN5cjZjMkctXzRJYnFvZmNNOGhMSkIwU041QmlHNEZhSUtCZm9wQVBHRGNmam5zeVh6Vm1aVEtCR2dWaTR1U1pBSVBHZk0wV2lTUUE?oc=5"
-    },
-    {
-     "title": "Trump Signs Stopgap Funding Bill to Prevent Government Shutdown",
-     "source": "Time Magazine",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTd1TE1BdHVXV0lRUGhieHRjaFFTUDdsOUplUHVYTzZPSWYzV3JfSFdFWG43MEJNTEx2ZEtCWGxseFVxR2w0WWtDUDBPLS1rNk5HaXF4NzJqTnRsXzFnN1lfYXN1VGRLUExOOWlNbktmZjVIbUtCR21MWGw1UlpJc1BOc0x4RE95QUVXZHluNEpvdGNGYU5URFNZdTNSLVdlbG5qVQ?oc=5"
-    },
-    {
-     "title": "Trump signs spending bill, averting last-minute government shutdown",
-     "source": "Al Jazeera",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcXZ3NWhubllNamtBTFR3blVOYWF5dk8teXBmT0doM0JDT1RuY256NDZVUjU0azdKeDVDSHVvOVlhQXFQYVltczVDOHV2YmRBZnl6NFF5c1NNNUNsb004RXdrajMyc3k4a01wS2tBNnc0YklmVnRhRlBBbzVDd1JDLXJBYTdPQ0Y1aUhXQW1uZGlFS3JsU0hsVHpmZmFDdXp6RGFiQ0xEQmpXQUVJ0gGyAUFVX3lxTFBkeXJPamMxN080RG5SaFE0TTBRRkxiWFAyanJUdzhFWnVVV3plbWh5UHo5WUduNlFFdGxqLUdMRFU2cnprUnVjRXhxNlpZMlRkdTV6NTRsQVJ5S2VoUWZKc0tBQWZhOVdjcHNFVmswNjVPSG5vSjh2SjZjMldWd0tqWDlMZjM0c29nNjFiZzBuXy1TbW5XSERXRUJ1MEtfN0dDNHdxT1l6cHNQWkdXel9yLVE?oc=5"
-    }
-   ]
   }
  ],
  "summary": {
-  "hash": "189a6532ed78",
-  "date": "2026-12-19",
-  "text": "本週關稅政策主導市場焦點：川普對加拿大祭出50%車輛關稅後可能延遲執行，同時與越南、印度達成臨時協議以換取採購承諾。另一重點是川普對聯準會主席沃什表達降息期待，盼助債務償還。近期關鍵日期為美中貿易休戰框架於2027年1月10日到期。"
+  "hash": "61647c11d8b4",
+  "date": "2026-12-20",
+  "text": "本週川普政府在聯準會人事與關稅政策上動作頻繁。川普表示欲撤換聯準會主席，並批評其利率政策；同時對加拿大祭出50%關稅，但可能延遲執行，越南與印度則承諾採購美國商品以避免關稅。關鍵日期為美中貿易休戰框架於2027年1月10日到期。"
  },
  "suggestions": {
   "fiscal_cr": {
-   "date": "2026-12-19",
-   "note": "12月12日新聞顯示參議院通過臨時撥款法案並由川普簽署，暫時撥款延長至2027年3月19日，政策已進入簽署階段且下一步期限確定為3月19日。",
+   "date": "2026-12-20",
+   "note": "12月18日民主黨向白宮提交DHS資金反提案，顯示已進入協商階段；12月19日川普威脅若政府停擺將撤回全球駐軍，表明談判仍在進行中。",
    "links": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOTJCMnoxUFR3aUpVRW02emdicDA4QWdBNm9XV01IX2hoYjF1dDBUVGJBRmxnRDk3eGZOWXhkVUFKM0MtSTRjWm1vNTMyWUVCalpOcW5iTXVwVnZwcFZKUFc5RktxNGlVa2ttWnlrd2x3OGZ5LUxTcnFqcTRONVEyQWRYYW1RS18tN1VsM0dVSlJqbFlITUNQN1RRMU9NNXh4VlJSaU4xTF9SeFR0Mmc?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa09mN3RrXzVDYmRvTndFTG56Z05NOFotbjVaUkJaOHdKdWVUWlZrQVpSRDdvWXAyVlk2dVAtMmFVQ0tLNktRWHkwUEt5S2Fwc1BINWVQdWNNTDdQc0M5dV9OUXJ0cVUxWDBQM1dRM3k1SnhMX2RTSTlvSTl3eERqbXZIaHhOX1Bq?oc=5",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeUZjUTRCOUhmYzZqalBnUnB2Ny1hcTNXbDBzWFZCNE5MYzdtUkR2clhMa1VWQ0RVbV9qYUJ4OHVYYzdzVG9zcURDMXMtYzZWd1E5aW5xbFVZRDh6R0Q3RGNaeERtN1I2R1oyWUZpWU0xYzFGb3loMXk1NFdVdmNxT2Jja0VNOWpyZzIyRENIVFNQVkdBcUloYmxUdDB3Y3I5Wk1r?oc=5"
+    "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ka0ZuRWRHVEFxU0tEZXZNSUVaR0pkOC1RaFpqOHNsX1NkMjZidDFyM2drdHVDWFhrVzIxZXk0VGctNTNXZUVjSy02MEw4MUxhZ1hHQkdYWlJlV2RfeS1n?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZzhKTHFPTDE2Wm1BcUtESUozZ2dRdFFoUnRnUk51SjRWV3RTSmNDbFV1d2NvaGtwV3JPeVhsN0hHUGZXc0kzZ1ZDeU5JVUgxRmxHQUJOVWhFYnJWczFYWkZFRzNjRGJGNGxqMnV2cldySzBZNjNJNzRwdnJyX05ibWo5bVFUUTNnQkx6aTRaaElDUlBHd1hRNk9xcElKUDh3eXU1ZTVLTdIBrAFBVV95cUxPcjJLaXRwUGlBVTI3RHE2a0swZmtwMU5FTldIX1BxbEdjUTJ3cUsxcmo2MXRwSlRRMU9kMFpXX1NfSUlYU0l6MVltQS1iTkctcnd4TUNsMmtWajh5dFpTOEx6YWFQNHlrbE5iRmJqNnpTRUljNE1NUHkzQlZrQ1I1d0ZXY1F3UVJWQUltVmZCX2RJdnRtRnpBRXdCd1JvdDFQUzdFVTBfYmllZGdr?oc=5",
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBEUC0yczZWRWd2MDE4dWV2QlliOW5QbVJ0WVBHNDZCZ0d6N1BkMDNsQkVBd1hEN05qV04tNHhVbTI3dXY0TWtJRkNnOA?oc=5"
    ]
   },
   "debt_limit": {
@@ -1614,12 +1624,12 @@
    ]
   },
   "us_china_truce": {
-   "date": "2026-12-18",
-   "note": "12月17日國民日報報導中國表示美中貿易休戰將延長，顯示政策可能從「框架談判」階段進入「延長」階段，休戰到期日期可能改變。",
+   "date": "2026-12-20",
+   "note": "多則新聞顯示中美雙方正在協商延長休戰期限，Trump表示願意考慮在2027年1月10日之後延長，可能進入「延長」階段而非到期。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05YmNpQ3RzNHZpeFFzYWZfWDRLTkR4dVRORk93cjlwU3dsWFhXZEhCb3VpbFB2RVhQa1RUZTlEVlZBZm1tYVBoQjliV3R6VS10WEZxZlFLZ0REZFhh?oc=5",
-    "https://news.google.com/rss/articles/CBMiugJBVV95cUxOX05NeV9mZnVlc1JuOHE3TlphdDBjc0piRm96UFg5QmdiaUM0dWdEVURjdVROQW10aWRLaHlWMnVaZEpMSEdxNUdrdHRFYmxjMFJVRjlnSzdKUkFCWXdNNVlJc3VBY2VzaDBjSHFzaWgyelNZQXFvbm1SWUpNN2JzTHl3NXBJU2xLcGVFM3ZfZU1xRjlxVE1PRG02OEZFWUJlbXZVVFRfdWJ4ZVd5Ml9QaGNiV0VMVHdTdkhKemE3eG5RRXBWNFMwS2szRUo3N2RpcmtSZTg4aEZoOTc5cUc3RWZRNlRPZnVQQjB6TzFaMVJfWHYzM24ycEhqWDRGWXhLMk5TeFR0RmUtYzBIYVJnRHdwOF9XRF91MTNJRGMwUFVxNnBCMFBpb21uMVdMZnJodUFhN09zSGVWdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOenYxSUtXSUFJVEN4allYcHB6VWN1VUowZWZTZ0xJb2o5QWd4akxDV2ZBTDhMall6SWExQlZncS1Mb0JUZmJzRmpXM3JDWXNBTzNFNWRMWjBVc3Izai1ZNU1vdGN0cTF4ZnNHakZmVHhPbFdNanVRQUlpaEoyZWYweVJHaktTaWlrd1NIRnVpNzBfTDYwYl9CTlVaeFhhUDZSWjB6ZEF4RU43OGpOX3Qzb3lKbjgzZk5ZR0xv?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQXliSUpvaW9yZFVDS0l5cWpxQTNFdTZ1OEctVk1zejBhVXpzdEYwQmJ0YzRibUU5RXptMmhSamJBZFlxUk8yNnQ5Z0cyckUwMmZfRmw3M05XaXl1NFE2QXlZR2tuNHRfRWVsLUJFUUxsVTd4VV9TSkY0M0hteE1IMjNudjFtZTFnTExFaFY5NFEwQ25BWFBycXBXMHM?oc=5",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTGNMY2hvazhYdFFLOXFuM01qMUp6UkxlOUZSUmU1NmR5d0R1NVZZMTQ2Q3FnS29oVENPNDRyeWFmYl9PWlR0bWxfeTQ5NHdxSDNmQTFYUlo0VkZIbmVzS29wZzhDNkR4MDZjaHRpWi1XNTR1RFRpeDVBY2tFbGNTU3RxN0I5UTZrX1I0NC1Ydm5ZaUxmQ3JCQlhmWHBsaldaM2p2cVIxa2pUWTVCZ1ZRWHVad0t0alhXcGNmWXZ2dVlXVGhKcEE?oc=5",
+    "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWEl0WTRPRVhxb1pEWExwc0dEMzJ2N3FrZ2hJajNKMWpGeUJXb0FIc2FyM1ZNcVdGM3BwVENUNVptdEdtLWk4VHpRRHNyZEJ1cTNhSFdXSWlpc1lzZ2x3UVJwZVlOLU9PU0VabTlTbDh3M1ZZVFZiQzBPRWVCa3kzYkphQmRmTmZTY2tEdlZWaDRhdmZsYWVfN0YyYllrcTAtQ0JwQnp1dlJNcnpaejI2Q2F4dWJtMUVHSE1QOTRfb0JTX0N4QnlRb3JUYVpLa3pNTTA2MQ?oc=5"
    ]
   },
   "dc_grid": {
@@ -1641,14 +1651,14 @@
    ]
   },
   "fed_cook": {
-   "date": "2026-12-19",
-   "note": "多則新聞報導白宮委員會調查報告即將完成，Trump將「很快」收到報告並做決定，顯示下一階段（白宮委員會調查結果）可能在近期內完成，建議更新預期日期為2026年12月底或2027年初。",
+   "date": "2026-12-20",
+   "note": "多則新聞報導 Hassett 準備報告即將完成（Report Due Soon），顯示白宮委員會調查可能近期就會有結果。",
    "links": [
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJsUFBObWdyMlF2SXVuaF9lZDRBSDlPQlMyNFdKU3lZMFdFcDhwNUE5V1FxY2stS1RweDZFclRmR3dlaXl5ZFJhT3VldXEtcmhybDVVQUpTeC04RG1neEIxVDI3ZnJlRWcxVWFBV2QtOGtleGdGVU56R0hYODhLTkthOVRLM1UzM2JRNUhpVVE1RDRuS3lrZ3c4eHA2MFU3X0pSZHljSVhSVVUtb2tQUlloM2lOemQxX0o3ekNSZ0tTQkhL?oc=5",
-    "https://news.google.com/rss/articles/CBMic0FVX3lxTE9wdTdzckhCZF9LYlZEdHN5Y2N2ZXIxV09PTGZqM0M3RGF4QWZNQ2NSUHR4WWxjc1I5WXdVWXJQQ09lU216c2RCWVdBTUV0cy05d09VQkQyeXFlRmRvc1RhTGkzSHAzcXp5WHFEMk8wS1lOcTg?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTFnQ2ZJV0hibk12a2FVbldVcG9XSjlNRkhtVlp1NDd3ZVhkc3pZZzBEZFprS0lESXpZT2NMV01wa2FWQXpOdVFQaU5ndDl4RkZBcGprZ0VfMnRrSkNtVkx6ems3ai16dzV1MEFHaFo0SS1xaXBWT0hiX0F1YjBFMlR1eGFpSG5LMWl0QkJqRFBacDcxSkI1dk5Kc0ljMUtsMGszaNIBqgFBVV95cUxNVmF5QUs0SllRVmNpX2tVRnZlWjhfeENrTmZoUHhISXFCRDRON1FLcDJHUDdFOFVsU3BwTkhtY09FdkNLM3VJQ0QxWHRxbVUwdVVCS1Rfc2ZlQmlJU3pkYTJoNDZrVEVRQUhBbU5sRUZXMGlwUUVwaUdhcGstekI1WVotYmdHRHhkZEdvUTBsa3NXdjY2WW50Vk1nbGpsRUQ5Qkx1VWF1WDJZUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGliR29YOF93TTJxR0JRdFJxeTI2elU1ZVcwbktCdE55TW9TUjJ4enRkdXlWU2RlTVIySlozREJLcGs0YnJTZG40bVlseGxjbTdFRDBPelIyU2JrN19Ra09WeHFtUFBaaUVBOFR2ZW1tTXc1M2N0ZUpDRVkwQzNTdEdpWDM1RHpTVzJvWGJwMzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5"
    ]
   }
  },
- "at": "2026-12-19 07:09（台北）"
+ "at": "2026-12-20 07:11（台北）"
 }
