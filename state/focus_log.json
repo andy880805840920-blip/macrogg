@@ -1,103 +1,5 @@
 [
  {
-  "at": "2026-12-07T23:17+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "auction_10y"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Billions of AI Junk Bonds on Deck From Applied Digital, TeraWulf - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "NY Fed finds moderating expected inflation and anxiety over finances - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Jobs report may resurface Fed debate over health of US labor market but won't stop rate hike - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Could the Fed deliver a double rate hike? | Market Talk - Reuters"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+4",
-    "titles": [
-     "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+4",
-    "titles": [
-     "Kevin Warsh Keeps Fed Watchers Guessing as His Colleagues Fill Void - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.5,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+1.5、熱度+4（有內文）",
-    "titles": [
-     "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
-    ]
-   }
-  ],
-  "background": [
-   "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-   "美國11月意外減少6000個職缺 聯準會本週恐續升息1碼",
-   "紐約聯準銀行調查：美消費者通膨預期降至3.5% 失業隱憂創一年半新高"
-  ],
-  "main": "Bond investors brace for Fed hike, but some wonder if it's warranted - Reuters",
-  "main_why": "最高分",
-  "second": "Consumers’ Inflation Expectations Dip, New York Fed Survey Finds - Bloomberg.com",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 195 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日、本週），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 172 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "Fed 12/9 預期升息一碼就業疲弱使後續升息存疑"
- },
- {
   "at": "2026-12-09T01:29+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2823,5 +2725,101 @@
    "美元兌一籃子貨幣12/21小幅走弱，市場…：用了相對時間"
   ],
   "result": "通膨升溫逼近 3.7%，Fed 升息路徑成焦點"
+ },
+ {
+  "at": "2026-12-21T14:08+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Fed’s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Gold slips on hawkish Fed rate outlook ahead of US inflation data - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Inflation Hasn’t Taken the Shine Off Spain’s ‘Fat One’ Lottery - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "I37119US:IND | Bloomberg US Paris-Aligned Bond Index Unh USD | Indices | Bloomberg Professional Services - Bloomberg.com",
+     "I37950US:IND | Bloomberg Global Agg 20% Green Bond Index Unh USD | Indices | Bloomberg Professional Services - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Bond Buyers Fear a Hangover as Sweetened Deals Spread Beyond AI - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Huafa Offshore Bonds Jump as Guangdong Authorities Calm Fears - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "Fed點陣圖會消失嗎？華許要改溝通方式 官員看法不一",
+   "Holiday-week market watchlist: PCE, thin liquidity, and key S&P 500 levels"
+  ],
+  "main": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "Bond Traders Look Beyond Holidays And Expect Testing January - Bloomberg.com",
+  "points": 2,
+  "thin": [
+   "",
+   "重點二"
+  ],
+  "retry": {
+   "重點一": [
+    [
+     "主軸 195 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": []
+  },
+  "result": "Warsh 重新檢討Fed溝通方式點陣圖去留成焦點"
  }
 ]
