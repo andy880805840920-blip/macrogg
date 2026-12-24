@@ -539,13 +539,20 @@
     "pce_yoy": 3.7,
     "core_yoy": 3.36
    },
-   "clev_asof": "12/21",
+   "clev_asof": "12/23",
    "banks": {},
    "bad": [],
    "cons": {
     "core_mom": 0.2
    },
-   "cons_at": "2026-12-22T07:14+08:00"
+   "cons_at": "2026-12-24T09:56+08:00",
+   "actual": {
+    "pce_mom": 0.1,
+    "core_mom": 0.2,
+    "pce_yoy": 3.8,
+    "core_yoy": 3.4
+   },
+   "actual_at": "2026-12-24T09:56+08:00"
   }
  }
 }
