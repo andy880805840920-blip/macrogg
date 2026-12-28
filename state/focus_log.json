@@ -1,108 +1,5 @@
 [
  {
-  "at": "2026-12-10T00:41+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "cpi",
-   "claims",
-   "auction_30y",
-   "fomc"
-  ],
-  "locks": [
-   "fomc",
-   "cpi"
-  ],
-  "clusters": [
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike? - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed Votes to Hike Rates, Nvidia Cuts Huang's Salary to $1, More - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "How the Fed’s Dot Plot Predicts Interest Rates - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "This Fed Is Serious About Inflation, JPMorgan's Michele Says - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed Defies Trump With Rate Hike, Signals More Ahead - Bloomberg"
-    ]
-   }
-  ],
-  "background": [
-   "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-   "Trump’s ‘Human Printer’ Tries to Prompt the Fed Money Printer Ahead of Today’s Rate Decision. The Market Says It Won’t Work."
-  ],
-  "main": "Key Question for Fed Policy Meeting Is Will It Be a Dovish or Hawkish Hike? - Bloomberg",
-  "main_why": "鎖定事件 fomc",
-  "second": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 248 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 157 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "Warsh 主持的 FOMC 一致決議再升息一碼"
- },
- {
   "at": "2026-12-10T12:14+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2817,5 +2714,105 @@
    ]
   },
   "result": "11月核心PCE升至三年高點，升息壓力加大"
+ },
+ {
+  "at": "2026-12-28T13:08+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Firm dollar and Fed rate hike bets pressure gold - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+1",
+    "titles": [
+     "US Bond Market Focus Turns to Fed Minutes in Last Week of Year - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "AI Data Center Trade Getting Too Hot to Handle, Pulse Survey Shows - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "AI Agents Complicate the Lives of Human Customer Support Staff - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 2,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips - Reuters",
+     "Singapore charges Megaspeed over Nvidia chip transfers"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "The mighty 'AI dollar' is nearing its best year since 2022",
+   "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
+  ],
+  "main": "Firm dollar and Fed rate hike bets pressure gold - Reuters",
+  "main_why": "最高分",
+  "second": "Rupee, bonds eye quiet end to tumultuous year; oil in focus - Reuters",
+  "points": 2,
+  "thin": [
+   "",
+   "重點二"
+  ],
+  "retry": {
+   "重點一": [
+    [
+     "主軸 228 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "正文寫了媒體名稱（路透），來源會列在下方，直接寫事實"
+    ]
+   ]
+  },
+  "result": "川普痛批聯準會是美國最危險敵人"
  }
 ]
