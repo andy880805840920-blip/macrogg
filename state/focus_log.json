@@ -2699,7 +2699,7 @@
   "result": "美軍打擊古巴資金湧向美元而非黃金"
  },
  {
-  "at": "2026-12-29T03:13+00:00",
+  "at": "2026-12-29T03:19+00:00",
   "mode": "daily",
   "window_h": 18,
   "events": [],
@@ -2730,9 +2730,9 @@
     ]
    },
    {
-    "score": 10.0,
+    "score": 9.0,
     "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "why": "主角+4、時效+1、來源+3、熱度+1",
     "titles": [
      "US goods trade deficit hits a record on AI-led imports surge - Reuters"
     ]
@@ -2758,7 +2758,7 @@
     "sources": 1,
     "why": "時效+2、來源+3、熱度+4",
     "titles": [
-     "Trump’s Cuba Strikes Test US Primacy and Split the Hemisphere - Bloomberg"
+     "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups - Reuters"
     ]
    },
    {
@@ -2766,7 +2766,7 @@
     "sources": 1,
     "why": "時效+2、來源+3、熱度+4",
     "titles": [
-     "AI Data Center Trade Getting Too Hot to Handle, Pulse Survey Shows - Bloomberg.com"
+     "Trump’s Cuba Strikes Test US Primacy and Split the Hemisphere - Bloomberg"
     ]
    }
   ],
@@ -2787,11 +2787,11 @@
      "用了相對時間（今日），請改寫成月/日"
     ],
     [
-     "主軸 152 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+     "【對利率】91 字，超過 90 字，請精簡"
     ]
    ],
    "重點二": []
   },
-  "result": "華爾街對美軍打擊古巴反應冷淡焦點仍在AI"
+  "result": "美軍空襲古巴市場反應平淡"
  }
 ]

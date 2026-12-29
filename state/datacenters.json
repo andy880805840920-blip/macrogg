@@ -4662,9 +4662,9 @@
    "at": "2026-12-29"
   },
   "NM": {
-   "hash": "d334c29e1793",
-   "policy": "州長宣布上任首日將阻止新資料中心；州政府對谷歌大型資料中心交易提起訴訟；州議會草擬2027年資料中心監管框架",
-   "impact": "若州長政策落實，偏向推遲新資料中心核准；現有管道審批通過但州級訴訟可能延緩建設進度",
+   "hash": "ed0c1c829547",
+   "policy": "州長Deb Haaland宣示將在上任第一天阻止新資料中心；州政府同時對Google資料中心交易提起訴訟，擬訂2027年資料中心管制規則。",
+   "impact": "若州長政策落實阻止新資料中心，OpenAI Stargate與Meta擴建計畫面臨重大障礙；惟FERC已批准天然氣管線，偏向提供法律與基礎設施支持。",
    "risk": "高",
    "links": [
     {
@@ -4686,12 +4686,12 @@
      "date": "2026-12-18"
     }
    ],
-   "at": "2026-12-29"
+   "at": "2026-12-28"
   },
   "IN": {
    "hash": "29dda39aa32e",
-   "policy": "印第安納州批准電力費率下調5%以支持資料中心發展，並提供8.25億美元稅收優惠，同時聲稱保護州民電費利益。",
-   "impact": "若電力成本與稅收優惠政策穩定實施，偏向加速三座資料中心建設進度；惟水資源使用引發環保疑慮，可能影響後續許可審批。",
+   "policy": "印第安納州政府批准電力費率下調5%以支持資料中心協議，並提供8.25億美元稅收優惠，同時聲稱保護州民電費負擔。",
+   "impact": "若電力成本與稅收優惠政策持續，偏向加速Google、Amazon、Meta三大資料中心建設進度；惟水資源使用引發環保疑慮可能延緩許可。",
    "risk": "低",
    "links": [
     {
@@ -4716,9 +4716,9 @@
    "at": "2026-12-29"
   },
   "LA": {
-   "hash": "69c4cc1ac564",
-   "policy": "路易斯安那州公用事業委員會批准為Meta Hyperion興建7座燃氣發電廠，州長全力推進資料中心建設，支持新的BAAJA許可法。",
-   "impact": "電力基礎設施獲批可加速Meta Hyperion完工時程；若環保訴訟成立則可能延遲許可程序。",
+   "hash": "9572ed2a167e",
+   "policy": "路易斯安那州公用事業委員會批准7座燃氣發電廠為Meta數據中心供電，州長全力支持數據中心擴展。",
+   "impact": "電力基礎設施獲批可加速Meta Hyperion建設進度；若環保訴訟成立則可能延遲工程進度。",
    "risk": "中",
    "links": [
     {
@@ -4734,18 +4734,18 @@
      "date": "2026-12-21"
     },
     {
-     "source": "Emergent",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcEpZcVN1R0J6dmo0bFcyQnA4X3pCRk8zZW9qbDNCS0RkWno5NlJsdU9TSGtpeXlrekVXV2hzMEQzdnlIN2ktUXVNTmFFRWdCYS1PNFFzVFJudTdRaG9OY3k4d2QxNFhzVThhZ05MVHdha29jVGNydl91Smt1TlM3X3VZdXQ?oc=5",
-     "title": "Meta Louisiana data center tests new BAAJA permitting law",
-     "date": "2026-12-18"
+     "source": "Unite.AI",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFpOYURFSm4ydXF1MHFsQVNOOHhfOWdPTlI2U3RHNEVwUlEzRmF4NV9MWW9URU8wYTZlWXpHX2tEYUZGd0Y5Q0cwMjVldjR6cm5OTkExbGRqdUFYSWNiOEtQelBXUVJQN0tzSkpEWjFIZDZGZzlyM2xUNWRwc1RabkFaaW9ZUnh0MmlYWGhrbEREY1FFcjhYc25B?oc=5",
+     "title": "Louisiana Public Service Commission Approves Meta Data Center Power Plan",
+     "date": "2026-12-17"
     }
    ],
    "at": "2026-12-29"
   },
   "OH": {
    "hash": "cf584b1c229a",
-   "policy": "俄亥俄州議會通過全面資料中心監管法案，要求大型資料中心自行承擔電力成本，並鎖定稅收優惠，已送州長簽署。",
-   "impact": "若新州長Amy Acton簽署該法案，資料中心需自備電力，偏向延長Meta、Google、OpenAI、AWS等項目的建設時程與成本。",
+   "policy": "俄亥俄州議會通過全面資料中心監管法案，要求大型資料中心自行承擔電力成本，並鎖定稅收優惠，待州長簽署。",
+   "impact": "若新州長Amy Acton簽署該法案，資料中心需自備電力，偏向延長Meta、Google、OpenAI、AWS等專案的電力基礎設施建設時程。",
    "risk": "中",
    "links": [
     {
@@ -4771,9 +4771,9 @@
   },
   "MI": {
    "hash": "22ebe87b630e",
-   "policy": "州政府存在分歧：州檢察長推動資料中心暫停令，民主黨內反彈；州稅務委員會批准豁免，州議會考慮賦予選民5英里內否決權。",
-   "impact": "若暫停令或社區否決權通過，Oracle Stargate Michigan 專案可能面臨延遲；稅務豁免批准偏向加速建設。",
-   "risk": "中",
+   "policy": "州政府存在分歧：州檢察長推動資料中心暫停令，民主黨內反彈；州稅務委員會批准豁免，州議會討論社區否決權與監管框架。",
+   "impact": "若暫停令推進則Oracle項目面臨延遲風險；若社區否決權立法通過則完工時程受地方投票影響；稅務豁免批准偏向加速建設。",
+   "risk": "高",
    "links": [
     {
      "source": "The Detroit News",
@@ -4895,7 +4895,7 @@
   "GA": {
    "hash": "31d306bf4b80",
    "policy": "州長 Bottoms 重申暫停新資料中心政策，州議會研擬 2027 年資料中心規則，公用事業委員會決議資料中心承擔更多燃料成本。",
-   "impact": "若暫停政策實施，Microsoft、CoreWeave、SpaceX AI 的完工時程面臨延遲風險；燃料成本轉嫁可能影響項目經濟性。",
+   "impact": "若暫停政策實施，Microsoft、CoreWeave、SpaceX 的完工時程面臨延遲風險；燃料成本轉嫁可能影響項目經濟性評估。",
    "risk": "高",
    "links": [
     {
@@ -4923,33 +4923,20 @@
    "hash": "9f54ea6e9924",
    "points": [
     {
-     "zh": "民主黨控制新國會，國會領導層偏向推進全國性AI監管。參議員桑德斯呼籲立即行動，國會準備在2027年主導AI規範制定，顯示聯邦層級監管意願提升。",
+     "zh": "民主黨控制新國會，國會領導層表示2027年將主導AI監管。參議員桑德斯呼籲立即採取行動，偏向推動更嚴格的聯邦AI規範，可能優先於州法。",
      "links": [
-      {
-       "source": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5"
-      },
       {
        "source": "Bloomberg",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5"
-      }
-     ]
-    },
-    {
-     "zh": "州法與聯邦權力衝突浮現。紐約州簽署嚴格數據中心禁令，與聯邦FERC加速許可政策相悖。新國會偏向推動聯邦統一標準，可能削弱州級限制。",
-     "links": [
-      {
-       "source": "Crain's New York Business",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGZkbloteS1HblFKeVlqdjBXVDJoRGJ3TklIYVdyOWI1OTJwQzFodmZydm1uc2pRRThzcHpuSTR6UzFzc0FSVVdxQUpqQTNhRmN2MUNicWpqeEJqODVqSFRKckQyZ21ZcXZ3UWQ5NGZVejZDcUo2blEycUtzNS1zZXczc3Y1dw?oc=5"
       },
       {
-       "source": "Gizmodo",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVF6UEcwNG9EeDA0N1JISHBtVDVRUW1HdmVGdzdocHNhS19IWFY1bU5BeGx0Y3ZlMDdBLU9TRHhjeEZ2cmJ5ZTEzOXg2UnF5TnJ2V0NGTFdxZG81aHZTSGVSdHhmR0s3Zzc4MXNEb2w4VHlEVjBER0VKLXJ2NDVkR21vbE12aEVxT0NGZzdjUTBpVW9TWllBYlNTYmtVMTFPT1FmLWt4dEFxQQ?oc=5"
+       "source": "The Hill",
+       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeUp5clpGR0R4dnJfSldfX29NQ0dRVmc3ckY2RDZpRUVReUNRWkJESEJwcHZnWF9mZTVROS1Ta0MzdTBVaGpNZVNMSnFadW4yZTJfcngxVmhJSmNaczQ2Ym4wbk9FaTdORVVfSjU5dVc0Vk0waTJXYzUwQWZ2ZUdxYjBLYVpLeEVsTjNz0gGQAUFVX3lxTFBSYWczaFdpR20ycnBHZVdCQmN1bnMxMFBSaXAzNlBxZVpNYzl1TVJqTld5ZHNEcmtoTEFIOU1YSFVQcE1YMlV3YTNqc0lnS2szeWFRaDZwWGdYSzhmVnEyN18xMk9uay04WTNCbmJuRERrZ3gybFZNRlNfR0FYXzFpTEhHQlVTRHJDdUxSbGFvSw?oc=5"
       }
      ]
     },
     {
-     "zh": "數據中心用電許可加速推進。FERC批准天然氣管道、電網運營商縮短等待時間，聯邦監管機構採取介入式政策支持基礎設施。新國會偏向繼續簡化許可流程。",
+     "zh": "聯邦能源監管委員會加速數據中心許可，批准新墨西哥州天然氣管道與甲骨文-OpenAI項目，偏向優先發展而非環境審查。",
      "links": [
       {
        "source": "Reuters",
@@ -4962,15 +4949,28 @@
      ]
     },
     {
-     "zh": "民主黨內部推動數據中心稅收與成本轉嫁。進步派與溫和派議員提議對數據中心課稅，紐約州要求開發商承擔升級費用。新國會偏向探索財政手段平衡產業發展與公共利益。",
+     "zh": "民主黨進步派與溫和派推動數據中心稅收政策，國會擬定許可改革法案。新國會偏向在聯邦層級統一數據中心規則，制約州級禁令。",
      "links": [
       {
        "source": "Bloomberg.com",
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZWcweGhyRjZfd1AzaFVyN2RDbXFGalRyTDVoNzhFTkdoYVI2djBsMDA0OW14MjR5ZmxLN25wWVdiWnpLcFJwejgwTjJCbDViR0hFSDFoN1lQaGFyWFJtODhCX3RPM3ltaG5SNmszckg4dEw5NTJWLUM3bVR2bmlvc3lubFhHU1dOa3dTdlFOc0Z2NndsSnZ2cWhRSHMyYzNxbWlMeWFha0w3eHJTdllj?oc=5"
       },
       {
+       "source": "EnergyNow.com",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVHZVbUJUV19fcGxuQ0hkMHN5ejctdXNKdkhrWnNjLVgxcmhfM18ybXNPeGdTeXhUT192ajRwUl9sU1RfT0pPLUthSVkzMld5MnJQOEo4bTkwQXZZZnZMVk85Sy0wUWozbWljSG5Kdzc2TUsxRTBvcEJjdXlsajNueWxielFxQzkyUmR2SjgwN0hCcDRBeGhVNlAxWWl5M1dEOF9lSm9pUHQ5cF82akVvcw?oc=5"
+      }
+     ]
+    },
+    {
+     "zh": "紐約州簽署嚴格數據中心法規並延長禁令，與聯邦加速許可方向相悖。新國會偏向推動聯邦優先權條款，限制州級監管權。",
+     "links": [
+      {
        "source": "Crain's New York Business",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOGZkbloteS1HblFKeVlqdjBXVDJoRGJ3TklIYVdyOWI1OTJwQzFodmZydm1uc2pRRThzcHpuSTR6UzFzc0FSVVdxQUpqQTNhRmN2MUNicWpqeEJqODVqSFRKckQyZ21ZcXZ3UWQ5NGZVejZDcUo2blEycUtzNS1zZXczc3Y1dw?oc=5"
+      },
+      {
+       "source": "Gizmodo",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVF6UEcwNG9EeDA0N1JISHBtVDVRUW1HdmVGdzdocHNhS19IWFY1bU5BeGx0Y3ZlMDdBLU9TRHhjeEZ2cmJ5ZTEzOXg2UnF5TnJ2V0NGTFdxZG81aHZTSGVSdHhmR0s3Zzc4MXNEb2w4VHlEVjBER0VKLXJ2NDVkR21vbE12aEVxT0NGZzdjUTBpVW9TWllBYlNTYmtVMTFPT1FmLWt4dEFxQQ?oc=5"
       }
      ]
     }
@@ -4978,10 +4978,10 @@
    "at": "2026-12-29"
   },
   "IA": {
-   "hash": "dd4693d1af09",
-   "policy": "州長當選人 Rob Sand 支持對資料中心設置防護措施但反對全面禁令；州經濟發展部門反對暫停令；部分地方城市考慮永久禁令。",
-   "impact": "若州政府推行防護措施但未設全面禁令，偏向對現有專案時程影響有限；若地方禁令擴大，可能延遲新專案核准。",
-   "risk": "中",
+   "hash": "5c4a22bf6713",
+   "policy": "州政府傾向支持資料中心發展，反對設置暫停令，但主張應建立適當監管框架。",
+   "impact": "若州政府維持親資料中心立場，偏向有利於Google、Meta、Microsoft等專案如期推進。",
+   "risk": "低",
    "links": [
     {
      "source": "Radio Iowa",
@@ -4996,18 +4996,18 @@
      "date": "2026-12-15"
     },
     {
-     "source": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPazlfemdGTS1NWHVOZTA4UWtOMVhQcl8tbGhsTmR3ZEJkT2NCeVlrRW9TRmtSZnRaaWZLd21qbjJlQUljU3lIVkxsMjlQS1REM1FlZjBWNFFGV1N0Z0c1XzU1eGJIT0VnN2Y0c1REMHF0TDBwcXFKVGhJckwzekZTa3o2RlZ1S2hZUHdmZzRxeTlxTlktbEZyVDA0UDd6YVhGcldsZWZMZw?oc=5",
-     "title": "Marshalltown Iowa Weighs Permanent Data Center Ban",
-     "date": "2026-12-09"
+     "source": "Iowa Capital Dispatch",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXFMTm5VcTNEb3A1WDI1NmthamVSalFoeFlUOGktWVY3TmxpTE05VFFPQ3NYUDF4aWdWUTdvVHJtTXhfazEtN2FfTTFycUt0bzV0dGhodkxYanFYR3ZRcWxSa0Z3RnpLdUhRTDBzNUxZWDVmZGd6TzU4TWNSXzJUWE1QV19mbTlMVVVNYWhTb24ySmxTUW1xdXhIRHRsalc2VTRjOEJqVDFXWUc1UGFlM1hvRkU5LVByUlE?oc=5",
+     "title": "State economic development head: Iowa shouldn’t have data center moratoriums",
+     "date": "2026-12-03"
     }
    ],
    "at": "2026-12-29"
   },
   "MS": {
-   "hash": "fdbbe2516f41",
-   "policy": "密西西比州政府未見明確的 AI 資料中心政策調整。現有標題反映環境監管執行（NOx 排放限制）與居民關切，但無新政策方向公告。",
-   "impact": "若環保部門加強排放監管執行，可能延長許可審批週期；若居民反對升溫導致政治壓力，偏向影響建設進度。",
+   "hash": "6323dc4b4392",
+   "policy": "密西西比州對 AI 資料中心的環保監管趨嚴，涉及空氣污染排放標準的執行。",
+   "impact": "若環保部門加強 NOx 排放監管，則可能延長許可審批時程；資料中心遷址調整也可能影響原定建設進度。",
    "risk": "中",
    "links": [
     {
@@ -5017,19 +5017,13 @@
      "date": "2026-12-16"
     },
     {
-     "source": "PBS",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdUh5ZnJEVllVUzROS1EzZnJGb0ZEMnJ2b210STJibmtwN1UzVXg0YmVFSmZ0VmtjcWRsZlh5d2FnRUtQMVZrbnBISGpmNFlldHFRbXlpZGFSaTFpVGJSS2dZTDFwSk1Wb0Y3V1BLMHlmOG5HS1kyT2FfdjhqTDJRVVJxX1Z6SDRnbEcydGVVdGtVUUZXbUwzd1ZSWWs4VTlSMDY4NkowZGI3X3Y5d1RyNGp5SW1abzQ?oc=5",
-     "title": "'This is torture': Mississippi residents describe toll of living near xAI data center",
-     "date": "2026-12-10"
-    },
-    {
      "source": "WAPT",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMk9qNFp4TkJqQ0xUX3pJVW1XeEhZMXJBaHNoWEJOVUlBb08zSGhwR01QLUZkNGVUMC1LVGlBYmpfdUxlMjIzNm1RbTlDbjhidTVCVWEzQ3NsMjJnazhTRFhzQXN1dVNOTEJILVh1WThrYXhwUEpQT1hqaXFtZjJlaC13?oc=5",
      "title": "Prado AI shifts 2,400-acre data center from Jackson to north Mississippi",
      "date": "2026-12-04"
     }
    ],
-   "at": "2026-12-28"
+   "at": "2026-12-29"
   }
  },
  "notes": {
@@ -5350,5 +5344,5 @@
    "zh": "Building 1屋頂約90%完成，施工進度良好；北側變電站施工進度良好但未完成。"
   }
  },
- "at": "2026-12-29 11:13（台北）"
+ "at": "2026-12-29 11:19（台北）"
 }

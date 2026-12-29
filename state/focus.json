@@ -1,6 +1,6 @@
 {
  "hash": "",
- "text": "美國對古巴採取軍事打擊後，華爾街反應相當平淡，多位分析師形容這是「不痛不癢」的事件。12/28 道瓊指數波動有限，10 年期美債殖利率下滑，黃金價格意外小幅走低，儘管 VIX 恐慌指數一度跳升約 9%。接受訪談的投資研究與市場策略人士指出，投資人的注意力仍放在 AI 交易，以及美中晶片出口管制上；這兩項才是那斯達克指數回檔、稀土類股飆升的主要推手，古巴局勢並未改變市場主軸。¶12/28 的報導標題指出，美國商品貿易逆差創下歷史新高，主因是與人工智慧相關的進口激增。目前只有標題，沒有內文，因此逆差的實際金額、進口品項與官方解讀都無從得知，只能確認創紀錄的逆差與AI帶動進口這兩點。\n川普下令對哈瓦那進行隔夜打擊後，稱古巴是美國的「直接威脅」，這是他對這個加勒比海島國採取軍事行動的最新升級。\n印度盧比可能因年底美元買盤與油價走勢而進一步貶值，分析師警告匯率壓力將在月底前持續。",
+ "text": "美國12/28對古巴發動空襲，但華爾街普遍視為「無關痛癢」的事件。道瓊指數波動有限，10年期美債殖利率下滑，黃金出現意外回檔，僅VIX恐慌指數上升9%。投資人的焦點仍放在AI交易，以及美中晶片出口管制上；這兩項被認為是那斯達克回檔與稀土類股飆升的主要推手。上述解讀來自接受訪問的分析師與策略長，並非單一官方說法。¶美國商品貿易逆差在AI相關進口激增帶動下創下歷史新高（12/28報導標題）。此項報導僅有標題，內文未提供，逆差的具體金額、涉及的進口品項與各方解讀無從得知，這裡只能轉述標題字面所述。\n川普在對哈瓦那發動夜間空襲後，稱古巴是美國的「直接威脅」，並表示這些打擊是為了回應古巴對美國的挑釁行為。\n印度盧比面臨年底美元買盤壓力，加上油價波動，可能進一步貶值，分析師指出年終結匯需求通常會加重新興市場貨幣的下行壓力。",
  "links": [
   {
    "title": "Why 10-year yields and gold are ignoring the Cuba strikes",
@@ -256,15 +256,15 @@
   }
  },
  "text_source": "model-content",
- "at": "2026-12-29T03:13:12.800291+00:00",
+ "at": "2026-12-29T03:19:26.964365+00:00",
  "layout": "main",
  "topics": {
-  "hash": "2e5c16ce86c81fb9",
+  "hash": "0d5478b05183e885",
   "items": [
    {
     "id": "fed",
     "label": "聯準會",
-    "text": "川普稱聯準會是美國「最危險的敵人」，再度要求降息，指控央行摧毀美國財富並阻礙經濟成長；Warsh 主席12/9升息25個基點至4%–4.25%時曾辯稱通膨仍過高，11月美國通膨率3.7%，遠高於聯準會2%目標",
+    "text": "川普稱聯準會是美國「最危險的敵人」，再度要求降息。他指出聯準會摧毀美國財富，阻礙過去兩年建立的經濟成長引擎發揮作用；同時點名瑞士、日本、歐元區利率低於美國，質疑美國應「支付全球最低利率」。Warsh 12/9 為升息 25 基點至 4%–4.25% 辯護，稱通膨仍過高",
     "links": [
      {
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -277,26 +277,20 @@
    {
     "id": "long",
     "label": "長天期美債",
-    "text": "美國 10 年期公債殖利率維持在 5% 上方，巴西財政部預測債務占 GDP 比重將持續上升至 2031 年，反映長天期債市對全球債務前景的關注焦點已轉向新興市場財政狀況",
+    "text": "巴西財政部預測債務占國內生產毛額的比重將在2031年前持續上升，反映該國在盧拉第四任期內面臨的長期財政挑戰。同時美國10年期公債殖利率維持在5%上方，聯準會會議紀錄成為市場關注焦點",
     "links": [
      {
-      "title": "Brazil's Treasury sees debt-to-GDP ratio rising through 2031",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGVqdUJvcEdqUlhaWEtCTVRsZEtJdGhmTFpiNnFTLTY5Nm5lRlYtOEY2YXVOVTRjbEkzSC1SWjc3Wm1Rc2dFcUpMMWs1YzdKbVczcnhUTUhidERmekJnc1REcEh6X3pLMHd0aHlJOWRQWDhjdmRfZ1lpMXFaUjhIOVVUNkZFeUxMdk5wYmRkaHBaNUE0cnZBYzA0UjA0WGFPMEN4NUFoaWtHM1piU05Z?oc=5",
-      "source": "Reuters",
-      "at": "2026-12-28T18:58:13+00:00"
-     },
-     {
-      "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLUdXYklfSGJpeDdqX3hNQndFeTMweXZCNUJHTmxyckdyb2wxSTkwRXd3NXRSbmF0V3VuSmZ4eXp2N1FxZXRzRjNNeGJSdHZUM09RRnZKaGxYeE1iWjktdzNEcmN1WFloODNwOEZ1VV9HOFpweUpiWTRwT3JIcHAyMWx1S05xUjJwRXYtRjRkbVlldG9qYnNfMjNjRzAxNHVuZVVTOGxyLW9NN3pVbkkwUUN2bTdIQQ?oc=5",
-      "source": "Bloomberg",
-      "at": "2026-12-28T20:21:17+00:00"
+      "title": "US Treasury yields slip as 10-year yield stays above 5%, Fed meeting minutes in focus | Hindustan Times",
+      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVHk4UUo1ZFJIN1dFVVdVc01EenVGWGRLcWNiYWZvZ3RUN0xXQk1hZXZJZGxUOXA2c0ROR1BfeTZmNGlXRWVjOVlDVGtVVE9NU2x0UzJWa09URDhTWmxlaEhQQVpHUHlKZkE3cG9hRTNDLWc5ZnB2M2ctTlBsZXpQSWRWTjF4Y0pBdF9SN01icF9XdnBrNWJmQ3NrN1doQTctWFM1RERFQzUzWUFzVnZVVDRadGlIclZiM1dwNWY3VnFGVVAxX2x1a09YaW5vcm41QVlFanhqMk5Db2xaUzZQQ0N3b19mV3puWEHSAe8BQVVfeXFMTmtBdGRBdWdXTFpBc2RaNE5sLUg5aVkwOEkxbzk1OWxVRUdWMlVtN2xwaWlhTEUyaXNQWUxJOGVKTUxMMEg0bXhGbHlFc0s4Y283YVNiVjVVUjViLWNvRjl2V0sySk1uZExCSUtFTl9PdHJNSno4cFZpaHNDUnRNbXc3cldhMl9ZekRySWJIbDduaUFTTnJkQXBneXA1dHEtN0NCWjBfbC1qUHJkX0tRdEtRX210TVJhcTJ3ZkR6YWpJSV9pSVExWkM2UGxrNHZiV1AyaEtNcDQ5cjJEdHBJVGVEV0Y0ZUJ1NTNfR2pvRms?oc=5",
+      "source": "Hindustan Times",
+      "at": "2026-12-28T11:11:02+00:00"
      }
     ]
    },
    {
     "id": "oil",
     "label": "油價",
-    "text": "日本11月原油進口量月增5.3%至1,220萬公秉，連續第2個月增長；對中東依賴度大幅下滑16.1個百分點至76%，其中自美國進口原油飆增317.8%至258萬公秉，創下歷年同月新高",
+    "text": "日本原油進口量連續第2個月增長，11月進口量較去年同月增加5.3%至1,220萬公秉，其中來自美國的進口量飆增317.8%至258萬公秉，顯示日本正大幅降低對中東的依賴度",
     "links": [
      {
       "title": "日本原油進口量續增、中東依賴度大降 美油飆3倍",
@@ -309,7 +303,7 @@
    {
     "id": "equity",
     "label": "美股",
-    "text": "那斯達克跌0.38%、標普500跌0.16%、道瓊跌0.11%，科技股因新AI晶片出口管制與古巴地緣政治風險承壓；新堡能源漲26.65%、GoPro漲25.86%，MicroStrategy跌3.49%、特斯拉跌1.95%",
+    "text": "美股 12/28 收跌，那斯達克下跌 0.38% 至 25,091，標普 500 下跌 0.16% 至 7,419，道瓊下跌 0.11% 至 50,482。科技股承壓主因為新的 AI 晶片出口管制法案與古巴地緣政治風險；新堡能源漲 26.65%、GoPro 漲 25.86%，微策略跌 3.49%、特斯拉跌 1.95%",
     "links": [
      {
       "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
@@ -322,21 +316,27 @@
    {
     "id": "semi",
     "label": "AI 與半導體",
-    "text": "美銀預測晶片股2027年初觸底反彈，費城半導體指數已從高點下跌40%，可能再跌10–15%至8,000–8,500點；美銀首選包括博通、美光、新思、邁威爾及Coherent，輝達目標價從280美元大幅下調至180美元，理由是客製化晶片帶來市佔風險上升",
+    "text": "Reflection AI 宣布其 5,010 億參數旗艦模型 Beam 現僅需 4 顆輝達 B300 晶片即可運作，較先前需 8 顆晶片大幅降低硬體門檻；透過精度壓縮技術，FP8 版本保留原始模型 99.93% 的評測分數，NVFP4 版本保留 98.98%",
     "links": [
      {
-      "title": "輝達竟落榜！美銀估晶片股明年初將觸底反彈　點名博通等5大首選股",
-      "link": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E7%AB%9F%E8%90%BD%E6%A6%9C-%E7%BE%8E%E9%8A%80%E4%BC%B0%E6%99%B6%E7%89%87%E8%82%A1%E6%98%8E%E5%B9%B4%E5%88%9D%E5%B0%87%E8%A7%B8%E5%BA%95%E5%8F%8D%E5%BD%88-%E9%BB%9E%E5%90%8D%E5%8D%9A%E9%80%9A%E7%AD%895%E5%A4%A7%E9%A6%96%E9%81%B8%E8%82%A1-022700991.html",
-      "source": "Yahoo奇摩新聞",
-      "at": "2026-12-29T02:27:00+08:00"
+      "title": "Reflection AI 砍半硬體門檻 旗艦模型僅需 4 顆輝達晶片即可運作",
+      "link": "https://tw.stock.yahoo.com/news/reflection-ai-%E7%A0%8D%E5%8D%8A%E7%A1%AC%E9%AB%94%E9%96%80%E6%AA%BB-%E6%97%97%E8%89%A6%E6%A8%A1%E5%9E%8B%E5%83%85%E9%9C%80-4-031305444.html",
+      "source": "Yahoo奇摩股市",
+      "at": "2026-12-29T03:13:05+00:00"
      }
     ]
    },
    {
     "id": "twf",
     "label": "台指期",
-    "text": "台股29日開高走高，盤中最高衝38,707點，較前日上漲825.91點漲幅2.18%；摩爾投顧郭哲榮認為年底震盪是明年布局機會，預估短線先挑戰40,000點再朝42,000點邁進",
+    "text": "台股12/29盤中反彈逾900點，台積電盤中漲20元至2,155元、成交額167.39億元居冠，聯發科漲5.18%至3,655元，投信季底作帳行情帶動穩懋等個股強勢",
     "links": [
+     {
+      "title": "台股大反彈逾900點！台積電炸167億成交額盤中漲破20元　聯發科被「這檔逼漲停股」擊敗：…投信作帳行情發酵",
+      "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E5%A4%A7%E5%8F%8D%E5%BD%88%E9%80%BE900%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%82%B8167%E5%84%84%E6%88%90%E4%BA%A4%E9%A1%8D%E7%9B%A4%E4%B8%AD%E6%BC%B2%E7%A0%B420%E5%85%83-%E8%81%AF%E7%99%BC%E7%A7%91%E8%A2%AB-%E9%80%99%E6%AA%94%E9%80%BC%E6%BC%B2%E5%81%9C%E8%82%A1-%E6%93%8A%E6%95%97-025900100.html",
+      "source": "Yahoo奇摩新聞",
+      "at": "2026-12-29T02:59:00+08:00"
+     },
      {
       "title": "台股重返3萬8！郭哲榮拉單槓認錯不看空　曝明年「這波行情」先衝4萬2",
       "link": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%87%8D%E8%BF%943%E8%90%AC8-%E9%83%AD%E5%93%B2%E6%A6%AE%E6%8B%89%E5%96%AE%E6%A7%93%E8%AA%8D%E9%8C%AF%E4%B8%8D%E7%9C%8B%E7%A9%BA-%E6%9B%9D%E6%98%8E%E5%B9%B4-%E9%80%99%E6%B3%A2%E8%A1%8C%E6%83%85-%E5%85%88%E8%A1%9D4%E8%90%AC2-025300374.html",
@@ -346,9 +346,41 @@
     ]
    },
    {
+    "id": "election",
+    "label": "期中選舉",
+    "text": "川普對古巴發動空襲的決定與中期選舉投票人意願相悖，顯示政策執行與選民民意之間存在落差",
+    "links": [
+     {
+      "title": "Trump's Cuba strikes defy voters' midterm rebuke",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWG53Nnd5c1M2V2IzdDRzVTQ2NFZGTlhrVnRzbWx4S1NETHEydlBPOVRGZ1RGWUhJUUdqQW1LY3YxeDFGMjg0a0RXTHJVUTNvczBJdWt3djRuLTgtYUJIT3lIMEtldmhJUXhwcDhPbkNzaTlrek0xTTBpdGZiZTRFeUZKS1FpQ3kyd29wc1l3T05YcFRDYWw1SHp5VFpPZw?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-28T18:25:07+00:00"
+     }
+    ]
+   },
+   {
+    "id": "gold",
+    "label": "黃金",
+    "text": "黃金12/28下跌超過1%，美元升值與聯準會升息預期成為主要壓力，但隨著投資人等待聯準會會議紀錄尋求利率線索，金價隨後小幅回升",
+    "links": [
+     {
+      "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-28T19:45:46+00:00"
+     },
+     {
+      "title": "Gold inches higher as investors await Fed minutes for rate clues",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+      "source": "Reuters",
+      "at": "2026-12-29T00:42:17+00:00"
+     }
+    ]
+   },
+   {
     "id": "fx",
     "label": "匯率",
-    "text": "新台幣兌美元開盤貶值 1.9 分至 33.050 元，上午盤持續走貶，最低跌至 33.052 元，貶幅擴大至 2.1 分，反映美元相對強勢",
+    "text": "新台幣兌美元12/28開盤貶值1.9分至33.050元，盤中最大貶幅達2.1分至33.052元，反映美元走強對新台幣的持續貶值壓力",
     "links": [
      {
       "title": "《國內匯市》09:45，新台幣兌美元為33.052元，貶值2.1分",
@@ -365,14 +397,14 @@
     ]
    }
   ],
-  "at": "2026-12-29T03:13:34.033816+00:00"
+  "at": "2026-12-29T03:19:48.802543+00:00"
  },
  "main_source_titles": [
   "Why 10-year yields and gold are ignoring the Cuba strikes",
   "US goods trade deficit hits a record on AI-led imports surge"
  ],
- "headline": "華爾街對美軍打擊古巴反應冷淡焦點仍在AI",
- "rate_note": "古巴打擊未明顯牽動美債，對利率影響不大，方向不明確，仍取決於 AI 與晶片管制題材是否擴大市場波動；10 年期 12/28 收盤 +1bp 至 5.04%，與報導所稱殖利率下滑的描述不同，以官方收盤數字為準。",
+ "headline": "美軍空襲古巴市場反應平淡",
+ "rate_note": "這起事件對利率的方向不明確：避險需求可壓低長端殖利率，但市場目前並未把它當成利率主線，仍取決於AI與晶片管制的後續發展。10年期12/28收盤上升1bp至5.04%，與訪談中提到殖利率走低的說法並不一致，市場尚未明顯反映這起事件。",
  "recent_mains": [
   {
    "headline": "川普痛批聯準會是美國最危險敵人",
@@ -394,19 +426,19 @@
    "at": "2026-12-29T02:02:58.792618+00:00"
   },
   {
-   "headline": "華爾街對美軍打擊古巴反應冷淡焦點仍在AI",
+   "headline": "美軍空襲古巴市場反應平淡",
    "titles": [
     "Why 10-year yields and gold are ignoring the Cuba strikes",
     "US goods trade deficit hits a record on AI-led imports surge"
    ],
-   "at": "2026-12-29T03:13:12.800291+00:00"
+   "at": "2026-12-29T03:19:26.964365+00:00"
   }
  ],
  "archive": {
   "2026-12-29": {
-   "headline": "華爾街對美軍打擊古巴反應冷淡焦點仍在AI",
-   "text": "美國對古巴採取軍事打擊後，華爾街反應相當平淡，多位分析師形容這是「不痛不癢」的事件。12/28 道瓊指數波動有限，10 年期美債殖利率下滑，黃金價格意外小幅走低，儘管 VIX 恐慌指數一度跳升約 9%。接受訪談的投資研究與市場策略人士指出，投資人的注意力仍放在 AI 交易，以及美中晶片出口管制上；這兩項才是那斯達克指數回檔、稀土類股飆升的主要推手，古巴局勢並未改變市場主軸。¶12/28 的報導標題指出，美國商品貿易逆差創下歷史新高，主因是與人工智慧相關的進口激增。目前只有標題，沒有內文，因此逆差的實際金額、進口品項與官方解讀都無從得知，只能確認創紀錄的逆差與AI帶動進口這兩點。\n川普下令對哈瓦那進行隔夜打擊後，稱古巴是美國的「直接威脅」，這是他對這個加勒比海島國採取軍事行動的最新升級。\n印度盧比可能因年底美元買盤與油價走勢而進一步貶值，分析師警告匯率壓力將在月底前持續。",
-   "rate_note": "古巴打擊未明顯牽動美債，對利率影響不大，方向不明確，仍取決於 AI 與晶片管制題材是否擴大市場波動；10 年期 12/28 收盤 +1bp 至 5.04%，與報導所稱殖利率下滑的描述不同，以官方收盤數字為準。",
+   "headline": "美軍空襲古巴市場反應平淡",
+   "text": "美國12/28對古巴發動空襲，但華爾街普遍視為「無關痛癢」的事件。道瓊指數波動有限，10年期美債殖利率下滑，黃金出現意外回檔，僅VIX恐慌指數上升9%。投資人的焦點仍放在AI交易，以及美中晶片出口管制上；這兩項被認為是那斯達克回檔與稀土類股飆升的主要推手。上述解讀來自接受訪問的分析師與策略長，並非單一官方說法。¶美國商品貿易逆差在AI相關進口激增帶動下創下歷史新高（12/28報導標題）。此項報導僅有標題，內文未提供，逆差的具體金額、涉及的進口品項與各方解讀無從得知，這裡只能轉述標題字面所述。\n川普在對哈瓦那發動夜間空襲後，稱古巴是美國的「直接威脅」，並表示這些打擊是為了回應古巴對美國的挑釁行為。\n印度盧比面臨年底美元買盤壓力，加上油價波動，可能進一步貶值，分析師指出年終結匯需求通常會加重新興市場貨幣的下行壓力。",
+   "rate_note": "這起事件對利率的方向不明確：避險需求可壓低長端殖利率，但市場目前並未把它當成利率主線，仍取決於AI與晶片管制的後續發展。10年期12/28收盤上升1bp至5.04%，與訪談中提到殖利率走低的說法並不一致，市場尚未明顯反映這起事件。",
    "links": [
     {
      "title": "Why 10-year yields and gold are ignoring the Cuba strikes",
@@ -421,7 +453,7 @@
      "at": "2026-12-28T15:13:19+00:00"
     }
    ],
-   "at": "2026-12-29T03:13:12.800291+00:00",
+   "at": "2026-12-29T03:19:26.964365+00:00",
    "weekly": false,
    "points": 2
   },
