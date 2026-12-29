@@ -553,6 +553,13 @@
     "core_yoy": 3.4
    },
    "actual_at": "2026-12-24T09:56+08:00"
+  },
+  "employment|2026-12": {
+   "key": "employment",
+   "period": "2026-12",
+   "date": "2027-01-08",
+   "banks": {},
+   "bad": []
   }
  }
 }
