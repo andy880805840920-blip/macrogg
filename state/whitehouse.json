@@ -870,7 +870,36 @@
   "p:us_china_truce:462d3fc37f58": "2026-12-24",
   "p:us_china_truce:76a4aa6da821": "2026-12-24",
   "p:us_china_truce:247ddcbaf564": "2026-12-24",
-  "p:us_china_truce:1c5f2c38e60f": "2026-12-24"
+  "p:us_china_truce:1c5f2c38e60f": "2026-12-24",
+  "d275f580b21f": "2026-12-29",
+  "5cac88ae5270": "2026-12-29",
+  "p:fiscal_cr:509a1891a04f": "2026-12-29",
+  "p:fiscal_cr:7a6b83145034": "2026-12-29",
+  "p:fiscal_cr:58809af58492": "2026-12-29",
+  "p:fiscal_cr:e8c211c47b00": "2026-12-29",
+  "p:fiscal_cr:3b86cbc4497d": "2026-12-23",
+  "p:fiscal_cr:3a657b572145": "2026-12-23",
+  "p:fiscal_cr:e3e8776591dd": "2026-12-23",
+  "p:h200_china:03fc06c6bf98": "2026-12-28",
+  "p:h200_china:6649fdda7cbb": "2026-12-24",
+  "p:h200_china:9c71a5afb9a8": "2026-12-24",
+  "p:h200_china:8ca1a8ee32b6": "2026-12-24",
+  "p:h200_china:133cf07a6fbe": "2026-12-24",
+  "p:h200_china:745bdee56515": "2026-12-23",
+  "p:h200_china:5aa86181512f": "2026-12-23",
+  "p:h200_china:1420b00f6ce7": "2026-12-23",
+  "p:h200_china:d2ff0a936598": "2026-12-23",
+  "p:h200_china:9840b5322fc2": "2026-12-23",
+  "p:us_china_truce:9cbe0a1a7f6f": "2026-12-24",
+  "p:us_china_truce:32f0bfc081cc": "2026-12-23",
+  "p:us_china_truce:df802ea0f590": "2026-12-23",
+  "p:us_china_truce:8799b8029bf0": "2026-12-23",
+  "p:us_china_truce:51b7549d6533": "2026-12-23",
+  "p:us_china_truce:c1da7480ee1a": "2026-12-23",
+  "p:us_china_truce:1a01df2d4abb": "2026-12-23",
+  "p:us_china_truce:144dcf10eb7d": "2026-12-23",
+  "p:us_china_truce:21a728afdbf2": "2026-12-23",
+  "p:us_china_truce:dc6509e0e2fc": "2026-12-23"
  },
  "items": [
   {
@@ -1018,20 +1047,20 @@
   },
   "h200_china": {
    "date": "2026-12-30",
-   "note": "Trump於12月24日宣布將簽署晶片出口管制法案，表明國會限制法案已進入簽署階段，政策可能從「審議中」進展到「國會限制」階段。",
+   "note": "12月28日Trump同意晶片出口管制法案成為法律（未簽署即生效），國會限制法案已進入最終階段，政策可能即將進到「國會限制」階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VcUZBdlV0dUtOZGpVR1dUdGFfZngxV01EOGVhMUo2d1M2VzJKSWJMaUJBd3FLTUw3XzBtanoxRXczaUFJcDNGMGxtN2ZTNTBsdzFzeGprRVRSeXlOaDFSQmxTbVhUb19WVmVqQXBURkZCX3dERGJ4UV9Gdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGFCb0VrWEJpUGdUTDNzd3ZSR25xY2dSNHlkYldleU1URVVYdG5wZkRpSUJwaGk2ZXNvdXhycEF1MmFuTkt3eElXb2lhdXhtTXhvZEdLNk5WQmpNSkhhcmZFLU5SSXBRY2pmVzlmMkJWQ01zbU1LREROazZ2cjd3amZLMUxsc0JqNXBGY2lTNUxTNHZWTXVUV0liU2ppMWIxQ1BXeUthSVE?oc=5",
-    "https://news.google.com/rss/articles/CBMirAJBVV95cUxQa0I5UlVNODM2LUhxYUthWXN6RTBEQTFxOTk2VW5MdjdXSlp2ekQySVpoMVRMSFBaNFRQdXB0ZWV1SjJUd0FMRVlwSklQNFgxY2lGdUltTHdBeDZjd1NQOUM4ZFMxUDhDWnU2NzdiLXVMUGJ3TzQzMVlKQXJnUXFaQnI1TlRreXh5ZzFFaGxsMWxmUVlsWk9KT2ZMZUtyajJJNHNkRnNPNmROYzdMTDJlUTVpZE8tYXlhM1Z2Y0xQdko3ZFpmZnJUcFZpVmdpSE5Rb3JfTkhxeXlrTDkydXhqMjZ4X1JXVXR2NmpJM1VKRDF4dDEtUHhWQVZPSWpHUUJmRlh6RW5FbHM2RVUzdEdQMDBvbHYyOUZpZnJuanRhaFB6M1lOOW9oNTQ1WTg?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BU21IS3dydm1xNzF2TnRNUnI0UHVpeUN3ckpWRThBVUFkb3dEOVNPMUZadm1nQS0tNkRKMU9aX2hsSUh2VkcxWFVLZjFxTVpDRl84UG8xVWdScXFsUEJNa1lENzhGbTZxNHpSZUdrdHJzblA4b0psV0lSTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOXBEVWhkakVkN2tHUDF5eEpleDdoM2xlakRKOXFDcDVTd3Z5b3N2QnR6RjBkR084d0NtOHk0ak9uV2h2RWRGUkxZYU9mUlpKTktkTm1NRjFuQlJqSHVKRktCOUJGTXFZSWpJNjNFTDlYcFlZS2xXOThKdHlZX1praEtQMjhwalZGN3U3VmpiUzQwWGF3XzBV?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91WnJiNmJkODJ0a3lPdHZ5elB1RTc0aS1KdmYtZ1ZYRWUybFpRdzl4WGliVFAxN3JjaUs5TGxZT3pFa2E5b1ZWVWdkZ19rUE56dFJqb01uemlPUms?oc=5"
    ]
   },
   "us_china_truce": {
    "date": "2026-12-30",
-   "note": "多則新聞報導美中貿易休戰延長6個月至2027年7月10日，休戰到期日期從2027年1月10日改為2027年7月10日。",
+   "note": "多則新聞報導美中貿易休戰延長6個月至2027年7月，下一步到期日期從2027-01-10改為2027-07-10。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3AybWRhVG9VSVh5bjViVUgwZDM2X1FiRWFLMEpBeEJiazlmaFZwQ0d3WXVKTDdudkVTTjRyV0YwWl92MTVlbmoxTnlKUFhUdGlBeWRXandXNFZhbk9CZjhSanZSSXlZdW9JR0ZTZ1RTRC0za0gtYS03YWFmYUxwZnJ0Ump3YkFqWU1IV2xyd3ZhY2Q5dlBCOHdaOGVUc3hnWEFPN05IQjcyUGZPdlhmX2NyX0p3MzVwUGg0?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcnQ4X0lWaVRJYUxPR0ZwQzF1S2pXU1RxMHBSeFE2MFdaTzN6R1d4Z2lMWjRiOXJEdmlhTXJTSkRpLVFrcWFZcXpXVzNhYVlEeGJNVVZ0RVE4VkZTYjhEb2pfd1RMeXRYN2xnMmVPOFJRZUhXdkt3WklHMmx4Q3VYUWNJSWdzWml1SXI0TFM5MzZJeEw0MVlCV2I5Q0RZbXFXOG5NYThTaw?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rbFNJLWsyYlZLUDBGQldUMU00SE5ReGVJbl9DbGJXRkxObnp3MHFlbFRvNnJ0UHNfNzRsb28zbTdBc3F0SkI0QUdsQzdBbDhxakhoQzFFVnhNQ0ViUmhsNXdnMWNOOFhlY3NNa0tsMjcwMkktQ1E?oc=5"
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYZkxtZ0VZTVNBQjVLOWRNaVNkcG9IdFBOdTBWLTlSa3JfVVVQeW9kc25nNDMwa3NEV1lkRmxPZ1BqVzBYdW5VbWFyZXhvT1JIeFppVW5DQ1NfNjEwSGN1dUYySQ?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQmVkNFZ3Z0dWNnhyYTd3eWRqTHFyMXowb3htWmc2N0tmTGhNNHR3MlRoZjcxZllhVVpJOW5CZWxQcDQyZkozTVpPMjhiajhhY05vUk9wbWNBZ2JUV0xLRGhJUGJCcW1meWRFT2piLW9leldoZ1lPbnpvWnV5TkxWaGVDVHFFSnUzbUdkN2pHdWVaLUdCQ1luaDJJZE5scThm?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtla2x6OHlPcTdMVmVPU0c3RU9NcG5ud00tVFVIYVFLYU5CaWs4TDJtU2hIbWNnaWhGWDR3SXNMZmdyR1E1WlhwaURnd0ZKVEJVNHRMS2Fxc3pNT0tmOGZfbG9Ed0NSa0Vsc2huTDQ2bkgwbF9uQTJFUVhlZWJiUjQtTml6UHhORmU1dVFzeDdpTG0wa1F5OG9PeTdsanhpUEo5SndrczJFTXVmQXdF?oc=5"
    ]
   },
   "dc_grid": {
@@ -1070,5 +1099,5 @@
    ]
   }
  },
- "at": "2026-12-30 04:24（台北）"
+ "at": "2026-12-30 05:30（台北）"
 }

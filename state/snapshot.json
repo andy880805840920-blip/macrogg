@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T04:23:05+08:00",
+  "at": "2026-12-30T05:29:06+08:00",
   "modules": {
     "labor": {
       "current": {
@@ -709,7 +709,7 @@
         "metrics": {
           "dgs10": {
             "label": "10 年期殖利率",
-            "value": 5.04,
+            "value": 5.07,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -717,7 +717,7 @@
           },
           "dgs30": {
             "label": "30 年期殖利率",
-            "value": 5.44,
+            "value": 5.46,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -984,7 +984,7 @@
       "inflation": "高"
     },
     {
-      "at": "2026-12-30T04:23:05+08:00",
+      "at": "2026-12-30T05:29:06+08:00",
       "vintage": "labor:2026-11|inflation:2026-11|2026-11|fomc:2026-12-09",
       "name": "傾向緊縮",
       "regime": "inflation",
