@@ -1,110 +1,5 @@
 [
  {
-  "at": "2026-12-10T23:13+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "cpi",
-   "claims",
-   "auction_30y"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed Rate-Hike Anxiety Overshadows Wall Street Bankers’ Win - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 2,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed's Warsh doesn't want to take on his board, Trump says - Reuters",
-     "Trump Says Warsh Doesn’t Want to Take on Fed Board on Rates - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed to Finalize Big Bank Capital Changes in Win for Wall Street - Bloomberg"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Split Fed vote on bank capital rules could make them a Democratic target - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed rate hike exposes Trump's dimming influence over US central bank - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Fed raises rates, sees more hikes coming; Warsh says inflation is too high - Reuters"
-    ]
-   },
-   {
-    "score": 13.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Wall Street Split on Fed Restarting Reserve Management Purchases - Bloomberg"
-    ]
-   }
-  ],
-  "prior_old": [
-   "Canadian Stock Market Today: TSX Futures Ease As Falling Yields And CPI Data Loom"
-  ],
-  "background": [
-   "聯準會升息重擊市場 美股週四盤中狂瀉逾千點",
-   "聯準會無畏川普施壓升息1碼 美元指數衝向年度高點",
-   "力抗通膨 Fed升息1碼 明年可能升2至3碼"
-  ],
-  "main": "Stocks Fall as Fed Bets, AI Jitters Rattle Trading: Markets Wrap - Bloomberg",
-  "main_why": "最高分",
-  "second": "Treasuries Slip as CPI Data Backs the Case for More Fed Hikes - Bloomberg",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 175 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "出現材料裡沒有的數字（4.25、0.5、26、75）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
-     "主軸 188 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "Fed 升息一碼 CPI 仍高美股重挫"
- },
- {
   "at": "2026-12-11T12:12+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2793,5 +2688,106 @@
    "重點二": []
   },
   "result": "美軍空襲古巴市場反應平淡"
+ },
+ {
+  "at": "2026-12-29T16:22+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "fomc_minutes"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Wall Street muted as AI trade jitters, rising yields sap risk appetite - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Google says attacker stole code of two Gemini AI models in data breach - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+   "聯準會主席凱文·沃什終止前瞻指引 保留利率快速轉向空間"
+  ],
+  "main": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "出現材料裡沒有的數字（0.6）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
+     "主軸 203 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "用了相對時間（今日、周三），請改寫成月/日"
+    ],
+    [
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 171 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "美國收緊對中晶片出口管制，美債殖利率攀升"
  }
 ]
