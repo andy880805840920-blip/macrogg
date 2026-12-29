@@ -1,96 +1,5 @@
 [
  {
-  "at": "2026-12-11T12:12+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "cpi",
-   "claims",
-   "auction_30y"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg"
-    ]
-   },
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Gold rises on softer oil and yields, set for weekly loss on Fed rate-hike bets - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "UBS sees further Fed tightening in 2027 as inflation pressures persist - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+3",
-    "titles": [
-     "Fed rate hike exposes Trump's dimming influence over US central bank - Reuters"
-    ]
-   },
-   {
-    "score": 10.5,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+1.5、熱度+3",
-    "titles": [
-     "Bessent’s market interventions fade as investors bet against ‘the house’"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Japan wins new foreign bond buyers, but loses some shelter from global shocks - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+1",
-    "titles": [
-     "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids - Bloomberg"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+2",
-    "titles": [
-     "Split Fed vote on bank capital rules could make them a Democratic target - Reuters"
-    ]
-   }
-  ],
-  "background": [
-   "Wall Street Selloff Stokes ‘Fear Gauge’ Spike as Markets Test Correction Levels",
-   "Dow Jones Futures Rise, Oil Prices Dive After Market Sells Off, Nvidia Nears Lows",
-   "Can the U.S. stock market withstand another two Fed rate hikes? UBS weighs in"
-  ],
-  "main": "Stocks Plunge, Bonds Rally as AI Concerns Mount: Markets Wrap - Bloomberg",
-  "main_why": "最高分",
-  "second": "UBS sees further Fed tightening in 2027 as inflation pressures persist - Reuters",
-  "points": 1,
-  "retry": {
-   "重點一": []
-  },
-  "second_fail": "輸出反覆評論材料本身（後設字眼）",
-  "result": "AI疑慮升溫股市重挫資金湧入債市"
- },
- {
   "at": "2026-12-11T14:15+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2789,5 +2698,101 @@
    ]
   },
   "result": "美國收緊對中晶片出口管制，美債殖利率攀升"
+ },
+ {
+  "at": "2026-12-29T20:24+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "fomc_minutes"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Treasury Options See Heavy Buying of Bullish Wagers for January - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+4",
+    "titles": [
+     "Wall St slips as AI jitters, rising yields curb risk appetite - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Dollar reaches 22-month high as Fed minutes loom - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Gold falls as dollar firms, traders eye Fed minutes - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "主角+1、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Trump Attack on Cuba Rattles Bond Market, Dismays European Allies - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "US Stock Futures Dip Amid AI Chip Tension, US Strikes on Cuba - Bloomberg.com"
+    ]
+   }
+  ],
+  "background": [
+   "Update: US Equity Indexes Slip as Big Tech Wobbles Amid Thin Trading Volumes, Higher Treasury Yields",
+   "日本升息步調引發分歧 學者示警過度緊縮恐扼殺薪資成長"
+  ],
+  "main": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 234 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "古巴遭攻擊引財政通膨疑慮，美債走弱"
  }
 ]
