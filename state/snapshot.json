@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T10:28:57+08:00",
+  "at": "2026-12-31T07:42:59+08:00",
   "modules": {
     "labor": {
       "current": {
@@ -234,6 +234,7 @@
           "shelter_drag",
           "above_target",
           "ppi_pipeline",
+          "expect_low",
           "expect_anchored"
         ],
         "flag_titles": {
@@ -242,6 +243,7 @@
           "shelter_drag": "住房落後項推升整體讀數",
           "above_target": "核心 PCE 顯著高於目標",
           "ppi_pipeline": "上游漲價還沒轉嫁完",
+          "expect_low": "長期通膨預期錨定良好",
           "expect_anchored": "短期預期偏高，但長期仍錨定"
         },
         "flag_leans": {
@@ -250,6 +252,7 @@
           "shelter_drag": "dovish",
           "above_target": "hawkish",
           "ppi_pipeline": "hawkish",
+          "expect_low": "dovish",
           "expect_anchored": "neutral"
         },
         "metrics": {
@@ -329,7 +332,7 @@
             "value": 4.673381597293158
           },
           "exp5y5y": {
-            "value": 2.17
+            "value": 2.2
           }
         }
       },
@@ -706,7 +709,7 @@
         "metrics": {
           "dgs10": {
             "label": "10 年期殖利率",
-            "value": 5.07,
+            "value": 5.06,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -714,7 +717,7 @@
           },
           "dgs30": {
             "label": "30 年期殖利率",
-            "value": 5.46,
+            "value": 5.47,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -722,7 +725,7 @@
           },
           "tp": {
             "label": "期限溢酬",
-            "value": 0.6729,
+            "value": 0.7026,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.08,
@@ -738,7 +741,7 @@
           },
           "exp5y5y": {
             "label": "長期通膨預期",
-            "value": 2.2,
+            "value": 2.17,
             "unit": "%",
             "delta_unit": " 個百分點",
             "threshold": 0.03,
@@ -981,7 +984,7 @@
       "inflation": "高"
     },
     {
-      "at": "2026-12-30T10:28:57+08:00",
+      "at": "2026-12-31T07:42:59+08:00",
       "vintage": "labor:2026-11|inflation:2026-11|2026-11|fomc:2026-12-09",
       "name": "傾向緊縮",
       "regime": "inflation",
