@@ -836,14 +836,16 @@
   "p:us_china_truce:68df9db72119": "2026-12-23",
   "p:us_china_truce:368dd2aacb02": "2026-12-23",
   "70a141390d8b": "2026-12-30",
+  "66de64dfc141": "2026-12-30",
   "db42f5af8915": "2026-12-24",
-  "a2d57b160970": "2026-12-30",
   "aa658c144121": "2026-12-30",
+  "a2d57b160970": "2026-12-30",
   "9ae851cdba4a": "2026-12-30",
   "6594524dd4cc": "2026-12-30",
   "e67f174ef9c1": "2026-12-30",
   "0d399e7fe89a": "2026-12-30",
   "6526328fbe14": "2026-12-30",
+  "74f56dbad0ce": "2026-12-29",
   "32be3b49aa7a": "2026-12-29",
   "9304975d1044": "2026-12-28",
   "e8cc867e2004": "2026-12-28",
@@ -870,7 +872,6 @@
   "p:debt_limit:fd02b685f45b": "2026-12-30",
   "p:debt_limit:7c41976f7486": "2026-12-30",
   "p:fed_cook:637e314bebbe": "2026-12-30",
-  "p:fed_cook:4c07f7f5c9f9": "2026-12-26",
   "p:fed_cook:3a09368f56c3": "2026-12-30",
   "p:fed_cook:b58bd4a9885a": "2026-12-30",
   "p:fed_cook:4c750a24f688": "2026-12-29",
@@ -883,7 +884,6 @@
   "p:h200_china:db0cce64e3e5": "2026-12-30",
   "p:h200_china:10421b85be6e": "2026-12-25",
   "p:h200_china:e392aab3bd3a": "2026-12-25",
-  "p:h200_china:807875197bac": "2026-12-24",
   "p:chip_232:9c15e6ff6cfd": "2026-12-29",
   "p:ai_preempt:92aef519275f": "2026-12-30",
   "p:ai_preempt:bb82a13a8aba": "2026-12-30",
@@ -897,8 +897,8 @@
   "p:us_china_truce:bafdf6b241f1": "2026-12-24",
   "p:us_china_truce:e4eae5bd002b": "2026-12-24",
   "p:us_china_truce:bc8cf35d9c39": "2026-12-24",
-  "p:us_china_truce:e90163001802": "2026-12-24",
-  "p:us_china_truce:ddebd67c5afb": "2026-12-24"
+  "p:us_china_truce:ddebd67c5afb": "2026-12-24",
+  "p:us_china_truce:5dfba4c5b55b": "2026-12-24"
  },
  "items": [
   {
@@ -956,7 +956,7 @@
   {
    "id": "d9b8359ca63b",
    "topic": "關稅",
-   "channel": "其他",
+   "channel": "行政命令",
    "zh": "川普對加拿大實施50%關稅政策正式生效。",
    "date": "2026-12-28",
    "links": [
@@ -1013,7 +1013,7 @@
  "summary": {
   "hash": "9af63533dc10",
   "date": "2026-12-31",
-  "text": "本週川普持續批評聯準會，稱其為「最危險的敵人」並呼籲降息；同時對加拿大實施50%關稅正式生效，美國汽車業警告1月1日關稅政策將造成災難性衝擊。近期關鍵日期為1月1日新關稅政策生效、1月10日美中貿易休戰框架到期。"
+  "text": "本週川普持續批評聯準會，稱其為「最危險的敵人」並呼籲降息；同時對加拿大實施50%關稅政策正式生效，美國汽車業擔憂1月1日進一步關稅措施。近期關鍵日期為1月1日州AI法生效與1月10日美中貿易休戰到期。"
  },
  "suggestions": {
   "fiscal_cr": {
@@ -1027,7 +1027,7 @@
   },
   "debt_limit": {
    "date": "2026-12-31",
-   "note": "多則新聞報導美國國債已達 40.9 兆美元，接近 41.1 兆美元上限，顯示政策已進入「接近上限」階段，比預估的 2027 年提前約一年。",
+   "note": "多則新聞報導美國國債已達 40.9 兆美元，接近 41.1 兆美元上限，顯示政策已進入「接近上限」階段，預估時間提前至 2026 年底而非 2027 年。",
    "links": [
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakhTbTh2M010LXdya0gtUi1RaTN3b3NJOXpRZG9wVjFUUmZFY1RSeGFWbEZpS3ZyWDdlTVd2OE12SmFTeF9ORG0wRTVOYi15WVhmdy1HNFMxVU5qdkVGd3RGbE1BQjRaVEFteUNzNEo0dDhDY1lJMzZWQkZQSUd4S1NSMHZLYVczZjlvV1dhbVNrR2FrYzVNNW91T0dFY05zdG9N?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUR6NGdFX3dsbEtqQ2xiOXgyc1pqMnpaVmIwS3JjU3J1Qnd5NmdJMUtiVHNybEVZRGdYTmVxSWxKWEgwck9ORFN0TGhMTXhmM2MtUnJkWjZPWUR0bDBrQVFoUGRISEZLejJzWk40M2V4YW1lY3FuQ283SVhNUUFLNF9SWnlEaG83UXlJ?oc=5",
@@ -1036,7 +1036,7 @@
   },
   "h200_china": {
    "date": "2026-12-31",
-   "note": "多則新聞顯示美國出口管制法案將於2027年1月1日生效，國會限制法案已進入最後階段（眾議院已通過），下一步日期應更新為2027年1月1日。",
+   "note": "CBS News、dukagjini.com等多則新聞報導新法案將於2027年1月1日生效，限制對中國的先進AI晶片銷售，顯示國會限制已從審議進入即將實施階段。",
    "links": [
     "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcW9DUjNqSG0zRWVkV1YwVlV5UTJ2bm8xS0lsOVgtNkR5ZUp4ZmxWbTAxX05MV21RNVpCeEJOQk1xU1ZWTFBlaHpfMWY0QVR6WkZIUkFNV0JHc1BUWldJWkF5LXEwZzgzOTJHTXlhX1EwZl9wQ0J2T1R1RE9IeVFyMFFBaVY?oc=5",
@@ -1071,12 +1071,12 @@
    ]
   },
   "fed_cook": {
-   "date": "2026-12-31",
-   "note": "WPDE報導指最高法院似乎傾向維持Fed理事Cook的職位，儘管川普試圖解職，顯示案件可能已進入最高法院階段並有初步判決跡象。",
+   "date": "2026-12-24",
+   "note": "12月22日新聞顯示川普委員會正在評估是否撤除聯準會理事Cook，表明白宮調查可能已進入委員會決議階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOVFyTWdCRjQ3clcwNk1GSms0ZjhUSGlWbEFZaktUX0lxc3pEcGljTEhGN3czcGhXQV9aY3pleWNVUUFaV0lBVVFrRlhJeFJVdDZTUks5azJXRGdXdEZXZzM0M2JrTlAzNmJLWHI1MHpHVWZqUkI1Zl92a1hySHVUeENEbDVXZUNkSkszR0N1bERCQTg5WEJIaTZHWThqS2htaFVvNFpYaXlHaGlWcHFOcGpfd2FZNXBGR2oyOFJZV1Zfa1dPRUdxbGVSeDlFbjBFQjNJVlBaYk9aeks0aUE?oc=5",
-    "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQQjAwcVFMT2VSa256RDVtV2U3aWs3QjF5S1VPTFVSVFRKR1Q1UUw3SS01bksyTEl2OVZVSXFmOWoyblpLOHhVZm5jOFhQWU9ZT01hQ3RNTjBfSlFDQmJ0d0NsWHdxYTRTY3hyNXFjVDBXU2xVMFUxMHgtSF93QzN3ajB0d0NqN3FhU1V6SkVBWENIT1o1Z1ZGdVNGeDByV1paMFFnMTBSeGRiNFdvTHZ4RzMzY05PU1pXd1NETEdpOWxZOUxTSEJiNzB5UENFbGlDeURsZU45VENMbXBvZ1BZNkVWdDRYdG9JN2hqM21HQW91d25oc3B2NlQ2MDRmbzhQM1I0S25aMDRZRWl0cEp5Q0R1MmI1OUJqeHNPZXI0RDRicnFHZWFFSWtfbGxZZGdNZmNpWE1pallTTm1BRk1sbWo0eGpwNS1YMXcxSE4tZUV4UGZkTXc?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zaHMtRWl2cTdRTHF6TGVXTVZZWGJGaXVYRU9ZYXp5RU5qcDFUYUxoSVladDZlR3k1T2hHWDlHd1oxelc1S1czVGVNXzQtMjVCWkV4QWJHaExhZktjSEhqVzhDa1U5QnJWVFNIMmUzOVVxbnREU2c?oc=5"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDV4U3lXWlRPTHY5M1ljNzBTUEdlZEx2R2c5N1VSQ0NSLXAxbUp5bW1PREhFV2YtX3VaX0JnTWQteGJHazFYWE9vdXp2ZDVrTkdmREhLVWpkVXUtN0tQQUZfdVNFYUFKWmxWdEZ4a3NfelpMS2lNWjc2V3hpcWdoeldIOHFTRkNRU2hmdV9yNmFVd0NBNmt6U0JiZVU0NUJEeHpkLXo4QThUaWlk0gGyAUFVX3lxTE9nUFNSZ0VyeGtKYkluY181dEdkR3lvdlZNck83dWlhbXAyMzA4aTI3Um8tY01RdkVGWkVDLVhuTUg2b2dDXy1jbFpHMjBnLWZBYm0yV3lLeG9ZSWRUOG56U24xd05NTlBEM2JhMktaaFR4a0VacURFckVIOTFqT2dlNGdKa2Z5ZC1MN2FNUFdIdWNvTWxabG9lMVlmY1owNjF6NlM5VGU3NDRMT29zdUJCcXc?oc=5",
+    "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNDN5M3RFbU9OaGxabkxfQnAtNXcyWEJ5aWJwb19zakRmaGViLU14TTRhWllQVEFsc0RkY0FYUTFzZ1NsS3dFSGNicXE4b3NsampYNDY0R1BsZ0RIQzJvM3FsY0Vwb3J5V19xX21WeExxQUZvQ0xBbjlXcnVaZC03eXZhMXh6MjhGQkVoN0ZDVlk5c2pZcDludXZjVk9CcUhLcWJISV9ZS2YxeVQtMTJWblZqdldvMkpXd3FkQnpfaW5pTDhnbmtHWHNzZ1ZfQUMwemI3RW5QRVZsYTc0bmxWUTJzT1FoYWVoWjR2eDVYN2g0ZDM1V203ZnBWNkhQTHNsblhRT3p3?oc=5",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxOMEtsZEo4M1pHYWZQTlkzVW1GNmlUOWFONzhoODY4Sm5vb2RDemNveFVJUHNhYk5mSDdWZ1pMdTlZRnM1c2NDdUVkOG15SVRUZGc2bGFTRjdCYWpXbHFmMzdmM1FwVF9UNGgtTUF0a0VZc2xuVV9ZbmpJb3k4djhHZEEtMEpWVUpNMHdFajZCTktEdzA0T3RTV3NmVFJqdw?oc=5"
    ]
   },
   "ai_preempt": {
@@ -1088,5 +1088,5 @@
    ]
   }
  },
- "at": "2026-12-31 07:44（台北）"
+ "at": "2026-12-31 07:51（台北）"
 }

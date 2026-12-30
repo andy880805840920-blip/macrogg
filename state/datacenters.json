@@ -1959,7 +1959,7 @@
       ],
       "note_en": "Estimating building 1 is operational by the end of the year, judging from the building currently completed, the completed power substation to the southwest. The surrounding yard work/construction will likely still take several months, judging from the slow pace.",
       "note_d": "2026-12-31",
-      "note": "Building 1預計年底前運營，建築已完成，西南方電力變電站已完成。"
+      "note": "Building 1預計年底運營，建築已完成，西南側變電站已完成，周邊場地工程需數月。"
      }
     ],
     "add": {
@@ -2417,7 +2417,7 @@
       ],
       "note_en": "Buildings 1-3 are operational. Based on the visible progress in the October satellite image, and the expected completion date reported by [local news](https://corridorbusiness.com/scope-of-qts-data-project-in-cedar-rapids-continuing-to-grow/): âA QTS spokesperson said in July [2025] that the first phase of the project was expected to be completed in late 2026.\"",
       "note_d": "2026-12-31",
-      "note": "Buildings 1-3運營中。預計第一階段2026年末完成。"
+      "note": "Buildings 1-3運營中。預計2026年末完成第一階段。"
      },
      {
       "name": "Google Cedar Rapids",
@@ -3760,7 +3760,7 @@
       ],
       "note_en": "We estimate Buildings 1 and 2 will be fully operational by the end of 2026 because there are at least seven months since cooling and emergency generators have started to be installed. This estimate is also in line with similar QTS data center campus construction timelines.",
       "note_d": "2026-12-31",
-      "note": "Buildings 1-2預計2026年末全面運營，冷卻與應急發電機已開始安裝。"
+      "note": "Buildings 1和2預計2026年末全面運營，冷卻和應急發電機已開始安裝。"
      },
      {
       "name": "Meta Eagle Mountain",
@@ -4146,7 +4146,7 @@
       ],
       "note_en": "According to the [schedule](https://ir.applieddigital.com/news-events/press-releases/detail/128/applied-digital-finalizes-additional-150mw-lease-with), Building 2 should be online sometime in the second half of 2026. We can estimate the end of 2026 for 250 MW operational.",
       "note_d": "2026-12-31",
-      "note": "Building 2應於2026年下半年上線，預計年底250MW運營。"
+      "note": "Building 2應於2026年下半年上線，預計2026年末達250MW運營。"
      }
     ],
     "add": {
@@ -4642,8 +4642,8 @@
  "reg": {
   "TX": {
    "hash": "bef5dec2cd93",
-   "policy": "民主黨州長當選人Gina Hinojosa承諾收緊資料中心政策，州議員推動廢除稅收優惠、限制用水及電網負荷，審計曝露前州長政策漏洞。",
-   "impact": "若新州政府推行稅收優惠廢除與電網管制，偏向延緩Oracle、Google、Softbank、Microsoft等公司的建設時程；電網延遲已影響18個AI項目。",
+   "policy": "民主黨州長當選人Gina Hinojosa承諾收緊資料中心政策，州議員推動廢除稅收優惠、限制用水與電力需求。",
+   "impact": "若州政府落實稅收優惠廢除與電力管制，偏向延遲Oracle、Google、Softbank、Microsoft等公司的建設時程；電網延遲18個AI項目審批。",
    "risk": "高",
    "links": [
     {
@@ -4669,8 +4669,8 @@
   },
   "WI": {
    "hash": "2c477d084901",
-   "policy": "新州長Crowley將AI監管列為優先事項；民主黨控制的州議會瞄準取消資料中心稅收優惠；州監管機構加強資料中心規管力度。",
-   "impact": "若州議會取消稅收優惠或加強監管，偏向增加Microsoft與Oracle的營運成本與許可複雜度，可能延緩建設進度。",
+   "policy": "新州長Crowley宣示AI監管為優先政策；民主黨控制州議會目標取消資料中心稅收優惠；州監管機構加強資料中心規範審視。",
+   "impact": "若州議會通過取消稅收優惠，偏向增加營運成本；若加強監管，偏向延長許可審批時程。",
    "risk": "中",
    "links": [
     {
@@ -4696,8 +4696,8 @@
   },
   "NM": {
    "hash": "072aff611ede",
-   "policy": "州長宣布上任首日將阻止新資料中心；州政府對Google及Lea County的$130-135億資料中心債券交易提起訴訟。",
-   "impact": "若州長兌現承諾阻止新資料中心，OpenAI Stargate New Mexico建設將面臨重大障礙；Meta Los Lunas項目亦可能受州政府訴訟影響。",
+   "policy": "州長宣布上任首日將阻止新資料中心；州政府對Google及Lea County的資料中心債券交易提起訴訟。",
+   "impact": "若州長政策落實，OpenAI Stargate與Meta Los Lunas建設可能面臨延遲；綠辣椒管道再次延期將影響能源供應時程。",
    "risk": "高",
    "links": [
     {
@@ -4723,7 +4723,7 @@
   },
   "IN": {
    "hash": "e59ea781bba8",
-   "policy": "印第安納州政府支持資料中心發展，批准電力費率下調5%並提供8.25億美元稅收優惠，同時強調保護州民利益與環境考量。",
+   "policy": "印第安納州政府支持資料中心發展，批准電力費率下調5%並提供8.25億美元稅收優惠，同時承諾保護州民利益。",
    "impact": "電力費率下調與稅收優惠政策偏向加速三座資料中心建設；若環保疑慮升溫則可能延緩許可審批。",
    "risk": "中",
    "links": [
@@ -4750,8 +4750,8 @@
   },
   "LA": {
    "hash": "46f404d0c150",
-   "policy": "路易斯安那州公用事業委員會批准 Entergy 興建 7 座燃氣發電廠為 Meta 資料中心供電，總投資約 15-16 億美元，預計為州民帶來 40 億美元客戶效益。",
-   "impact": "若…則…：監管批准加速電力基礎設施建設，偏向支持 Meta Hyperion 按期完工；惟新 BAAJA 法規與社區反對可能延緩許可程序。",
+   "policy": "路易斯安那州公用事業委員會批准 Entergy 興建 7 座燃氣發電廠，為 Meta Hyperion 資料中心供電，總投資約 15-16 億美元。",
+   "impact": "若批准順利執行，則有利於 Meta Hyperion 2029 年 12 月完工時程；惟面臨環保人士挑戰新 BAAJA 法規，可能延緩許可程序。",
    "risk": "中",
    "links": [
     {
@@ -4777,9 +4777,9 @@
   },
   "OH": {
    "hash": "9c1f6b539a0c",
-   "policy": "俄亥俄州議會通過資料中心法案，要求大型資料中心自備電力，同時鎖定稅收優惠。州長面臨否決呼聲，最高法院將審理AEP電力費率爭議。",
-   "impact": "若新州長Amy Acton否決法案，資料中心電力自備要求可能延遲；若AEP費率爭議不利，Meta與Google等項目電力成本與時程面臨不確定性。",
-   "risk": "高",
+   "policy": "俄亥俄州議會通過資料中心監管法案，要求大型資料中心自備電力，公用事業委員會核准新電價方案，部分資料中心獲稅收優惠豁免。",
+   "impact": "若州長簽署法案，大型資料中心需自備電力恐延遲建設時程；電價爭議待最高法院裁決，可能影響成本預算。",
+   "risk": "中",
    "links": [
     {
      "source": "NewsBreak: Local News & Alerts",
@@ -4804,8 +4804,8 @@
   },
   "MI": {
    "hash": "afacdc21cb1a",
-   "policy": "州政府推動資料中心稅收優惠政策，同時面臨民主黨內反彈；議會提案賦予選民5英里內否決權；檢察長推動暫停令。",
-   "impact": "若選民否決案通過，可能增加Oracle Stargate項目的地方審批障礙；稅收優惠批准偏向加速融資進展。",
+   "policy": "州政府推行數據中心稅收優惠政策，同時面臨民主黨反對；州議會提案賦予選民5英里內否決權；州檢察長推動暫停令。",
+   "impact": "若選民否決權提案通過，則Oracle Stargate Michigan可能面臨地方反對；稅收優惠偏向加速建設，但暫停令提案偏向延遲。",
    "risk": "中",
    "links": [
     {
@@ -4831,8 +4831,8 @@
   },
   "TN": {
    "hash": "4e60f783f0c3",
-   "policy": "田納西州議會提案暫停新資料中心稅收減免近三年，並針對稅收優惠與建設位置進行立法管制。",
-   "impact": "若稅收減免暫停生效，偏向延緩SpaceXSI與Meta新項目的投資決策與融資時程。",
+   "policy": "田納西州議會提案暫停新資料中心稅收減免近三年，並限制資料中心建設與選址，反映對稅收成本與電力影響的關切。",
+   "impact": "若暫停稅收減免與建設限制通過，偏向延遲SpaceXSI與Meta的項目完工時程；現有項目可能獲豁免，但後續擴建面臨不確定性。",
    "risk": "中",
    "links": [
     {
@@ -4879,8 +4879,8 @@
   },
   "VA": {
    "hash": "e27beecc93a1",
-   "policy": "州長提議對資料中心徵收碳稅並限制運算能力；議員推動道德規範與暫停令；討論發電機新規則與稅收重分配方案。",
-   "impact": "若碳稅與運算限制實施，則可能增加QTS Richmond、STACK、CoreWeave等項目營運成本；暫停令若生效則偏向延遲2027年前完工的擴建計畫。",
+   "policy": "州長提議對資料中心徵收碳稅並限制運算能力；議員推動道德規範與暫停令；討論發電機新規則與稅收重分配。",
+   "impact": "若碳稅與運算限制實施，則QTS Richmond系列與STACK NVA02擴建成本增加；若暫停令通過，則2027年前完工項目面臨延期風險。",
    "risk": "高",
    "links": [
     {
@@ -4890,15 +4890,15 @@
      "date": "2026-12-30"
     },
     {
-     "source": "WVTF",
-     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOR2JtbTdCOVlpOVVEdlU3VW9yX1NHcHVoWlRUOHBFRTRjNUFuSlRlYm14ODVkemR5UUtGbU1CYXZTNml5alI0RmYwckdwRjVWX1ZBeFJsZ25TR2pSaUp4ci1aV3hlbVQyRERBc2JNZGRTQUhaa0QxY1VsQmZMR0IzUmZ1aEk3ZmVITFJLWEYtZ3BsUE1kTHc?oc=5",
-     "title": "Virginia weighing new rules for data center generators",
-     "date": "2026-12-28"
-    },
-    {
      "source": "StateScoop",
      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbDloT2RPMTFJUXFrT1U4OG1Wdlktb0JYOTltS29BSUl0UTUzZlRhaE5ka3Zob3Fkc1JQNWs2UUZMZjZQZUV4Slo5NmE4OFJoLTZ6cy1xN2RNU0xoLS1vTENBd2lGTmhQZ1V2ZkVuX1ZFYnA2Y1N0cm1JaEtjUFI3ZmFHbjdpWHNfbnQ4bmNQMnlTTkg1Z3hVN3JKX3RxOTV3b2xqY1kxalJQYm5KOUhF?oc=5",
      "title": "Virginia governor proposes sweeping AI regulations, including limits on computing power",
+     "date": "2026-12-10"
+    },
+    {
+     "source": "The Business Journals",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ2xhdmZFRXBGWDdvejFNeG5HREYtWGJsZmc4Tmx4LVJwa3lybk1YQWtjaUs0UU8wWm92NzRHaG4yOHV6UVdlWW9vdzVpMkwxckMxNC1ybktpSG5xZEV3U2ZEamlmd0U1dHhsUVdQd2RmTGZWLWlfdTBnaXRwaXMxZjJvUlpSNTNyTkRSZUU4V1RzY3NFcFU5MUlYdjRsUFh1c0dCa002VWE3Y3M?oc=5",
+     "title": "Spanberger proposes bills that would regulate AI in Virginia",
      "date": "2026-12-10"
     }
    ],
@@ -4934,7 +4934,7 @@
   "GA": {
    "hash": "5aa05a9a131c",
    "policy": "州長Bottoms重申競選承諾暫停資料中心建設，州議會研擬2027年資料中心規則，Georgia Power調整能源成本分配予資料中心。",
-   "impact": "若暫停政策實施，偏向延遲Microsoft、CoreWeave、SpaceXSI等現有專案完工時程；州預算緊張偏向影響基礎設施支持。",
+   "impact": "若暫停政策實施，偏向延遲Microsoft、CoreWeave、SpaceXSI三項專案完工時程；州預算緊張偏向影響基礎設施支持。",
    "risk": "高",
    "links": [
     {
@@ -4962,7 +4962,7 @@
    "hash": "62eecdb5e637",
    "points": [
     {
-     "zh": "民主黨控制國會推動國家級AI監管。多位科技CEO（馬斯克、奧特曼、祖克柏等）被召集作證，顯示國會優先推進統一監管框架，偏向制定聯邦層級AI規範而非依賴州法。",
+     "zh": "民主黨控制國會推動AI監管立法。眾參議院召集馬斯克、奧特曼等科技領袖作證，顯示國會優先推進全國性AI規範，偏向強化聯邦層級監管權限而非州法優先權。",
      "links": [
       {
        "source": "Bloomberg",
@@ -4975,7 +4975,7 @@
      ]
     },
     {
-     "zh": "聯邦能源監管委員會（FERC）核准新墨西哥州數據中心天然氣管線，未進行排放審查。顯示聯邦機構偏向簡化許可程序，優先支持數據中心基礎設施建設。",
+     "zh": "聯邦能源監管委員會（FERC）核准新墨西哥州大型數據中心天然氣管線，未進行排放審查。顯示聯邦機構偏向簡化數據中心基礎設施許可流程，優先支持能源供應。",
      "links": [
       {
        "source": "Reuters",
@@ -4984,7 +4984,7 @@
      ]
     },
     {
-     "zh": "地方社區對大型數據中心計畫提出反對（緬因州水下數據中心案例）。反映州/地方層級與聯邦優先權存在張力，新國會可能面臨州法優先權與聯邦監管的平衡議題。",
+     "zh": "地方社區對大型數據中心開發提出反對。緬因州小城鎮抵制水下數據中心計畫，反映州地方層級對聯邦優先權的挑戰，新國會偏向需平衡聯邦效率與地方利益。",
      "links": [
       {
        "source": "Gadget Review",
@@ -4997,8 +4997,8 @@
   },
   "IA": {
    "hash": "87da26256fdf",
-   "policy": "州長當選人 Rob Sand 主張設立資料中心監管框架，但不支持全面禁令。州經濟發展部門反對地方暫停令。",
-   "impact": "若州政府推行監管框架，偏向延長審批時程；地方暫停令遭司法駁回，偏向利於現有專案進行。",
+   "policy": "州長當選人 Rob Sand 主張設立資料中心監管框架但反對全面禁令；州經濟發展部門反對地方暫停令。",
+   "impact": "若州政府推行監管框架，可能延長審批時程；地方反對聲浪若升溫，則 Meta、Google 專案面臨地方阻力。",
    "risk": "中",
    "links": [
     {
@@ -5023,9 +5023,9 @@
    "at": "2026-12-31"
   },
   "MS": {
-   "hash": "6323dc4b4392",
-   "policy": "密西西比州對 AI 資料中心的環保監管趨嚴，涉及空氣污染排放標準的執行。",
-   "impact": "若環保部門加強 NOx 排放監管，則可能延長許可審批時程；資料中心遷址調整也可能影響原定建設進度。",
+   "hash": "55ff34b93002",
+   "policy": "密西西比州政府面臨空氣污染監管壓力。SpaceXSI資料中心氮氧化物排放超標，州政府與營運商就環保合規性產生爭議。",
+   "impact": "若環保部門加強排放監管，Amazon資料中心可能面臨許可審查延遲；SpaceXSI污染爭議可能引發州政府對新資料中心項目的審慎態度。",
    "risk": "中",
    "links": [
     {
@@ -5035,13 +5035,19 @@
      "date": "2026-12-16"
     },
     {
+     "source": "Tom's Hardware",
+     "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxPUE5CaGNJWTBzNnRqUkIzOXpZSzI2WERmNkxrR3ZmazlTUjFULVJPYWUwMlE0TnhadFk5QjZVRG5EajNiUUxubTdiaGNJSkp1akxOOGZIZVYyZTQzXzRnX0FROWRrbWJpYWM3UzVHYW51RjNoQlJ3T2trR3JpVU1nOGpOLWJqaEpXdnJrT01GT0lodXBEcnJ2V3ZvZkRNdXRuM1VwbTJwWE1lWU8zcFVFdzBCeTBaOUk4UHV1cVN6ajVRcW93VnRKSVNIdDdmQ2FoNDNaNzNYcEFlN2d4MkFZN3htOTdzV3FQNXJ4bXl6akhYUktYRjFDN2ZJd2t0d01oTjlUWGFhdFp4NGtOdjRJNWpCY0RaeUxhM3o1cTdzVjFVWHk5OU1ib1h4VUEyTzFqX2c0TEhvdkJPdTkwTTdsUnY3ZlNfVi1RNVZQRTYtMW5BcmYzOXZKSUpEVWF5VnVMZDFEaWZSVFEzelczaEg2cU5FWGM2anZaWVZJd0k1TmFuNnNzbVBSNV9FUWpXamEyWnY0TGNrN0dXMGxn?oc=5",
+     "title": "Elon Musk's SpaceXSI AI data center emitting so much pollution the nitrogen dioxide plume is visible from space — 69 portable gas turbines emit 19x the permitted rate, Mississippi gas turbines were driving 1,200 kg per hour of emissions",
+     "date": "2026-12-09"
+    },
+    {
      "source": "WAPT",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMk9qNFp4TkJqQ0xUX3pJVW1XeEhZMXJBaHNoWEJOVUlBb08zSGhwR01QLUZkNGVUMC1LVGlBYmpfdUxlMjIzNm1RbTlDbjhidTVCVWEzQ3NsMjJnazhTRFhzQXN1dVNOTEJILVh1WThrYXhwUEpQT1hqaXFtZjJlaC13?oc=5",
      "title": "Prado AI shifts 2,400-acre data center from Jackson to north Mississippi",
      "date": "2026-12-04"
     }
    ],
-   "at": "2026-12-29"
+   "at": "2026-12-31"
   }
  },
  "notes": {
@@ -5143,7 +5149,7 @@
   },
   "CoreWeave Muskogee OK": {
    "hash": "634d5d046ac9",
-   "zh": "Building 1預計年底前運營，建築已完成，西南方電力變電站已完成。"
+   "zh": "Building 1預計年底運營，建築已完成，西南側變電站已完成，周邊場地工程需數月。"
   },
   "Meta Prometheus": {
    "hash": "5f0d68f98c4d",
@@ -5199,7 +5205,7 @@
   },
   "QTS Cedar Rapids": {
    "hash": "1b8567c1fc65",
-   "zh": "Buildings 1-3運營中。預計第一階段2026年末完成。"
+   "zh": "Buildings 1-3運營中。預計2026年末完成第一階段。"
   },
   "Google Cedar Rapids": {
    "hash": "353e736d4168",
@@ -5299,7 +5305,7 @@
   },
   "QTS Eagle Mountain": {
    "hash": "6bd7e22cdfb1",
-   "zh": "Buildings 1-2預計2026年末全面運營，冷卻與應急發電機已開始安裝。"
+   "zh": "Buildings 1和2預計2026年末全面運營，冷卻和應急發電機已開始安裝。"
   },
   "Meta Eagle Mountain": {
    "hash": "21d8d7c6112f",
@@ -5323,7 +5329,7 @@
   },
   "CoreWeave Ellendale ND": {
    "hash": "16194d603556",
-   "zh": "Building 2應於2026年下半年上線，預計年底250MW運營。"
+   "zh": "Building 2應於2026年下半年上線，預計2026年末達250MW運營。"
   },
   "CoreWeave Lancaster Greenfield site": {
    "hash": "4151ce466b87",
@@ -5366,5 +5372,5 @@
    "zh": "Building 1鋼構架已立起並部分屋頂完成，Building 2早期施工中。現場正接收移動燃氣渦輪機。"
   }
  },
- "at": "2026-12-31 07:44（台北）"
+ "at": "2026-12-31 07:51（台北）"
 }
