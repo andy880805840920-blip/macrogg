@@ -898,7 +898,21 @@
   "p:us_china_truce:e4eae5bd002b": "2026-12-24",
   "p:us_china_truce:bc8cf35d9c39": "2026-12-24",
   "p:us_china_truce:ddebd67c5afb": "2026-12-24",
-  "p:us_china_truce:5dfba4c5b55b": "2026-12-24"
+  "p:us_china_truce:5dfba4c5b55b": "2026-12-24",
+  "e4a3002c215f": "2026-12-29",
+  "24f8132ba4c4": "2026-12-30",
+  "a138f60e2214": "2026-12-25",
+  "p:fiscal_cr:327e5de82637": "2026-12-29",
+  "p:fiscal_cr:3f21dc6cf4f9": "2026-12-29",
+  "p:fiscal_cr:7cad08ec0e18": "2026-12-29",
+  "p:fiscal_cr:fb875b7d72f0": "2026-12-29",
+  "p:fiscal_cr:042fe80c4a31": "2026-12-28",
+  "p:fiscal_cr:7b6d28ab9fc6": "2026-12-24",
+  "p:h200_china:1b98682cec2e": "2026-12-31",
+  "p:dc_grid:ccf9d803c06d": "2026-12-30",
+  "p:us_china_truce:54c8590fb516": "2026-12-24",
+  "p:us_china_truce:e90163001802": "2026-12-24",
+  "p:us_china_truce:bd450631c0f9": "2026-12-24"
  },
  "items": [
   {
@@ -1045,11 +1059,11 @@
   },
   "us_china_truce": {
    "date": "2026-12-31",
-   "note": "多則新聞報導美中貿易休戰延長六個月至2027年7月，下一步日期應從2027-01-10改為2027-07-10。",
+   "note": "美中同意延長貿易休戰六個月至2027年7月10日，下一步日期應從2027-01-10改為2027-07-10。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRmZGLXRlaG8zLUFSTDgyWmswSW0tMlBOTHVuWEluVEhaZWVjZFlCT3hjMWlCYzNjUnlsRmF0dlRPczJiRFFJRk9YWEwxbUJmLUdsRkF3QzBoelJMXy1VMzJZb3FkSjNoc1poWDc0c3VqVFh0UFZzelZMTGFGUndUQ1M4QTdwa2lxeUhMeHpzN1hCRWxSNDk4RWtXYkZrY0FRRkJjbTFrLWVqQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM2FnTXgwOG9yVm5IbVpGU29Wd0lodmttcjhlRTR0ZUZEZFlnY251MG1GdDNzZjJpM3Z4bzFoSmJQVXFBOXM0TlBUWkRUYXAwVzU5dnNaVmdNV3M2T0J3RGU3STR3TnVxVG9hUkg1WEl4TE9hTFFIenNjRzVMNEdVb0Z1SQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSUFTSlE3aFJhQnZROGR1dnAzU2dPbENKWF9mSmZPLXJEU0hKUk1RUkJrLWVEa05pcDFQX0FwSUs1TzlfSWZMZExzaWhCcV9SVS16OVNGcjktUm5tckR1empYdm1TYlN1dGlZMUxuNUZmbkhVUjduam5xSkx4N1l0X29EbkpESWtv?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSFNpRWRJZG45QlB4ZlF1NVJkcGI5N0VnUjNTQVNVSEZSR1lERWkzYXF0T050VF93d3pyaWtUeDVGckFfN0VtcVV0UmtXMWtZazBGMklaSkt2VnZkVWg4SjhvU2lNZzdGRVQwQXF5Z01hQkxNWF9mZVNlVEVDRXVvNXhOSTB1dmk1eXlsYjc5ODNqSHB1c0hNS3NZeWYxSkYtd0FGNU13M0lGODJPU3I1a9IBwwFBVV95cUxOR0x0eHRqWWtGblhtT0w3TWktWmFkZ2JqLUlsOFFkQ2Y4S3RGeHMzSEJRZk1Zc0dnaVpBWHRfT3U1OWpETXFIU2VlSkhiQkRTRlJxNFNWcUN1MjFQaTJCZ0gzX0JVVkZnTXh0NUc1TzZpNGJPWUhLQ1huNThCN0xQNW1vWTZYaUktYUJGdEZ3c09CR2FOS3p4dWl0ZEVhblJRSE5KMG9BRmZ1Y0w4TE96VWk5YnlGeklCUHo3QzNCdzRuWlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JdEpBTmJ2b1VJOHItU3YzR0ZUZkxURWVabTR0TEF0WTBDVklyNFItazlFQ1VpRHVQTThuX2l6OHI5RWlRaWNNZHpTRTluREdFTm1nZ2VXWnNwcWlJWUNiZE5tVjA?oc=5",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4yRFZRYzhxbGwtOWYxWU9mellGUnB6YnhHWnNkWktUa055Vk00bXBHVWNUOGhqb0ZQYVlCRTQzRThOeHI0X1R0MHRUUkVTOXBPam1CNzFXYU5janZfSC1zaVNQbE45VGk2?oc=5"
    ]
   },
   "dc_grid": {
@@ -1088,5 +1102,5 @@
    ]
   }
  },
- "at": "2026-12-31 07:51（台北）"
+ "at": "2026-12-31 10:13（台北）"
 }
