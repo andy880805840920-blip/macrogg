@@ -4695,9 +4695,9 @@
    "at": "2027-01-01"
   },
   "NM": {
-   "hash": "d8229dc3ad9c",
-   "policy": "州長宣布上任首日將阻止新資料中心；州政府對谷歌Lea County資料中心協議提訴。",
-   "impact": "若州長政策落實，偏向推遲OpenAI Stargate與Meta Los Lunas建設；綠辣椒管道延誤將影響電力供應時程。",
+   "hash": "766afedc40e8",
+   "policy": "州長Deb Haaland宣示上任首日將阻止新資料中心，州政府並對Google與Lea County的135億美元資料中心交易提起訴訟。",
+   "impact": "若州長兌現承諾阻止新資料中心，OpenAI Stargate New Mexico與Meta Los Lunas建設可能面臨延遲；Green Chile Pip",
    "risk": "高",
    "links": [
     {
@@ -4707,16 +4707,16 @@
      "date": "2026-12-18"
     },
     {
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PT3RWS3ZtWlpwSjFWWHFmMkZSejFRdWRWNUUxRGFhWjZMWkJtNUhWbTFNZm01aTNNUWptRjF3ZEg1NEF2U2Z5UFcwMFhhNllBdVJPZXNuc1Q3QVZzRUdGY2ZhanNNU3JRSWRfaGJrWDZzRmZhVEE?oc=5",
+     "title": "Green Chile Pipeline Delayed Again, Clouding Oracle-OpenAI New Mexico Data Center Timeline",
+     "date": "2026-12-18"
+    },
+    {
      "source": "Law Commentary",
      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzkwaldjdTNXQUhMY0JQWmRJbWJOcjB4V2JjcXpfMjRHSjJtYllIME9UOTNfSWxydGlVNXEtQzBJcl9FanhjOHpiUGl5SlRmdzVYb2ZrMDItMlN6YkRVRHhOOTVFOWlQWnIxdDdiZjVCLWJfQUJNMndiZ29IWGdha0drMDRHVkREeGw0eWZGSmxxd00?oc=5",
      "title": "New Mexico Sues Google and Lea County Over $135 Billion Data Center Deal",
      "date": "2026-12-21"
-    },
-    {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWdZY0dxbGdlb09ZdEFjUjkxM3FtYWphN3V5MTduQWRjQWo4Rndhd2pqdklnVmdfUDA3TWIyaGl0OFBIblF0YXV0a1dyVXJreXJXampyRFVyRWhYV2ppYWFIVkFUdTJ0QVZOTDI1TzdYZWppaUowYjliZDJ6UWN3OFVraktwczdua3VKWHZRczBxamRO?oc=5",
-     "title": "New Mexico sues Lea County and Google over $130B data center bond deal",
-     "date": "2026-12-18"
     }
    ],
    "at": "2027-01-01"
@@ -4776,31 +4776,31 @@
    "at": "2027-01-01"
   },
   "OH": {
-   "hash": "9c1f6b539a0c",
-   "policy": "俄亥俄州議會通過資料中心監管法案，要求大型資料中心自備電力，公用事業委員會核准新電價方案，部分資料中心獲稅收優惠豁免。",
-   "impact": "若州長簽署法案，大型資料中心需自備電力恐延遲建設時程；電價爭議待最高法院裁決，可能影響成本預算。",
+   "hash": "61c3933d6946",
+   "policy": "Ohio州政府簽署資料中心監管法案，要求大型資料中心自備電力，並建立新的電價框架。部分最大資料中心獲豁免。",
+   "impact": "若資料中心須自備電力，可能延長Meta Prometheus、Meta Bowling Green、OpenAI Stargate Lordstown等項目的電",
    "risk": "中",
    "links": [
+    {
+     "source": "News 5 Cleveland WEWS",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1QeWtBOG42eHpfdzhfN0l5TEdReUNrR3F4cEtjcjkzNnV0NEg5dy1XaFRwckRZNEt5VVB4cEdKSmRRYTdXT1I0OWFEVUREUURGRnZtQzV3Z2VUVGhCMFV6Xy1VUXVlRDRaY3A5bHZ2SElVZTlLS1dGbmNsdzFtS3VBd0xDWVpWR2lFeWVLRXpZYjRSTW44bnprd3NUbDc3X3RaNy1kZThoaE41TXc?oc=5",
+     "title": "Ohio Gov. DeWine signs bill regulating data centers",
+     "date": "2026-12-31"
+    },
+    {
+     "source": "NBC4 WCMH-TV",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONzFxbTNIR3Y5VDlBRkl5cVFJUkRLY0ZVUVJ1aUZrUER5dnh1aHN1WElKaktIUlI5bDYzZS1GaHFNQi1lUjBZS19ZamNhcFBPazV0QlFsU0JrQ2dWS19NRGVCMERvZ1oxWU92anpfRmYxTWtKRFdSdGRrcmxmTThfX2pCWmZUNUtpazc4MFhuRFcwd9IBlwFBVV95cUxPc19UeGM1RXR2YndnVnJMeGFTWEN2Mms4YXpUb3BCWk44aXltUkxyZC03djdSaXlnbVdlOV9vTmJoOV8tSF8zeGhOcnM0b256NHBmX3cyZDloakV6cEJEYnJPX0VOMkZtS1cyODNvbGpONFo2elJ3WnZ4RnpkemhUSDRTMkFYNHNDQzRRc2RMNTVsekZjUlZv?oc=5",
+     "title": "Ohio Gov. DeWine signs major data center regulations",
+     "date": "2026-12-31"
+    },
     {
      "source": "NewsBreak: Local News & Alerts",
      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLS10Q2Y5WWVNekhFWkVZVTFsall1MzBVdUpkWVVuTnFYN2ZBUTdZUHFxdGFuYk9Oekd4TUhVSFBoVVpIR040Yzl2RVh4djN0RE0zdkNYNXhsd3V0NnZ4Y09MNE8zSU50cUludDAzYTdLTWx1aGpTWGNmVjhRbTJvTklUMU9jdGRid2V1aHl1OXN6eC01dS13QUFtRW9ZM3NJemdlcnFodTFmY2JRR0lGcW05YVVBam44ekJ5M185U2FuMjVCZHVTa2NMcHFHREk?oc=5",
      "title": "Ohio Supreme Court to Hear AEP Data Center Power-Tariff Dispute Jan. 5",
      "date": "2026-12-30"
-    },
-    {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcmlBeUhCSWxGTDJoaENJRzg0U0tHaWFPc2p4Z1BqRkhrX3Q0QTdWcmh3bkhsMm5kT1NMUzdiaGFieTYwMC1hTzBvRTZOeGJrak9HOGpOYkgwcEVNQlgtT0lJLVVBYjV3WGRidElpRW5mSkZUY3FBcjlOUVdwWE1SaTZOUkUtY0ZyNTdJT3hfb3VZZw?oc=5",
-     "title": "Ohio Supreme Court to hear AEP data center power-tariff fight Jan. 5",
-     "date": "2026-12-30"
-    },
-    {
-     "source": "The Statehouse News Bureau",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNENCYVl6S1d0T3Y3TTNpNFNHSUhBSmFya2U5N3Y0Ym5jT0lGaXNjT3dtSXItUTIwWFAyMElmcGlHSjdJdmt4TWhYWlA2cHV6dkg4WC04VXVXWFo4R0RGNUpQa2xWZWhWRDNIT3B3Y1U3LVFRTUg2REVCbkZNb2Z0aHkyWFlqRkJBQXFULUh0T2kwLWcyaXdtNU9qSUNaSWJlc3hWVzItY1ViblE3R0Qzc3FmbUVmbWFEaFNoczJWNm10WE9LTU9BZUw1aV95dG5USTZVQnBOODQzNERuZUNDLUdicTE4VG5oTUE?oc=5",
-     "title": "Concern about how new Ohio data centers would generate energy leads some critics to call for veto",
-     "date": "2026-12-29"
     }
    ],
-   "at": "2026-12-31"
+   "at": "2027-01-01"
   },
   "MI": {
    "hash": "2d4514bc4243",
@@ -4932,10 +4932,10 @@
    "at": "2027-01-01"
   },
   "GA": {
-   "hash": "21e7a7a539a0",
-   "policy": "州長 Bottoms 承諾暫停新資料中心，議會研擬 2027 年資料中心規則，監管機構開始推動限制措施。",
-   "impact": "若暫停政策實施，偏向延遲新專案核准；Microsoft、CoreWeave、SpaceX 既有專案完工時程面臨不確定性。",
-   "risk": "高",
+   "hash": "3b39f2926474",
+   "policy": "州長Bottoms重申暫停新資料中心承諾，惟州預算緊張。議會研議2027年資料中心規則。環保團體推動更嚴格管制。",
+   "impact": "若暫停政策實施，偏向延遲新項目核准；Microsoft、CoreWeave、SpaceX既有項目可能受環評或許可審查延長影響。",
+   "risk": "中",
    "links": [
     {
      "source": "Chattanooga Times Free Press",
@@ -4944,25 +4944,25 @@
      "date": "2026-12-21"
     },
     {
+     "source": "Columbus Ledger-Enquirer",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50WC1Mb0ZHRFNXX2pFV3hLTEFUc2xINlZfV1ZjOEsxR3ZBdms5VHJzOUQzWVN3aTk3T3dmeGhNcnp3eXpLR19QUy03VTVhTUh5R3h0SGg1S0p3WGM3MHFPR3dYYXYxSmVOR3BqSF9CZkVfdWJVc1NxMDRR0gF6QVVfeXFMT1RNT2E4S1hCUlFUSjBkNkZVWWRLRUJBcWkyUjVmOEtZYlRRZzRheGxDbExOeUVHM1JhcTRiQlFzTWxrNUxoNzYtcnRvaXRVY0k0QWp4NDItUnpiaTFjNHFYa2JRVnRfYU83OGhaMFdLV0F0WGp2RmpreUE?oc=5",
+     "title": "How will new Georgia governor handle possible data center moratorium? Activists demand she fulfill...",
+     "date": "2026-12-18"
+    },
+    {
      "source": "The Daily Signal",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHNrU3JWUDk4dkU1elBaX3QxUkxERVdCalNwUVZkVXNFWWRnMGF4eVBKQ1pnWXdIMmhoaFBFSzc2UXN5VEtNTDg1VnB4TEN6MjUwX1ZzWHZpQm9KenBoVzB0S3JCREpicUdBOHZmUjRhMFJCQm1BTEhFb1Q4Y2l0aWZoU21GcGJGbXRoN09jdw?oc=5",
      "title": "Georgia Lawmakers Weigh Data Center Rules for 2027",
      "date": "2026-12-26"
-    },
-    {
-     "source": "Inside Climate News",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd3RPTFdVTDEyTTBBWlhnVnRMWjVMTmYyVlhaTEhTaFBGYm0ySi1DaEZQNWRkZ2tHMUlrV2ZuNUptaGhLX080dzI2THRHZDNPaUc0aGFYMlIxdjE4ajFxbmcyRmpjX2UwdWNVNE54WkRGTFBFSGNlOGtlaXlZY2FOdTRkSXlvSC11RW5uSVotV0JuSHNpX0trWnpNdw?oc=5",
-     "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
-     "date": "2026-12-17"
     }
    ],
    "at": "2027-01-01"
   },
   "_fed": {
-   "hash": "5ee9991da7b1",
+   "hash": "480674f1d452",
    "points": [
     {
-     "zh": "民主黨控制新國會推動聯邦AI監管。多位科技CEO（馬斯克、奧特曼、祖克伯、皮查伊等）將於2027年2月出席國會聽證，討論AI監管方向。國會偏向加強聯邦層級監管力",
+     "zh": "民主黨控制新國會推動AI監管。Musk、Altman、Zuckerberg等科技領袖將於2月赴國會作證，顯示國會對國家級AI監管的決心增強，偏向制定聯邦統一標準",
      "links": [
       {
        "source": "Bloomberg",
@@ -4975,28 +4975,28 @@
      ]
     },
     {
-     "zh": "聯邦機構採取「干預主義」轉向，加速數據中心許可審批。同時州級數據中心禁令持續存在，暗示聯邦可能推動州法優先權以統一標準。新國會偏向支持聯邦優先權框架。",
+     "zh": "聯邦機構加速數據中心許可。美國監管機構採取「干預主義」轉向，加快數據中心建設審批，但地方社區仍有反對聲浪，偏向聯邦層級優先推進基礎設施建設。",
      "links": [
       {
        "source": "EnergyNow.com",
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnd3WmlXcVpnQ1UtYklyTGl4V3pZMVV4cjRXLW5VcnhWcjFTZDBfb1FDZl9qYUp6U19JV0lSb0Nac0YyYXNmUFVMaXNPUlU2ZmFUSjJsLVBYWjRLTS1PaW9XZ3h4Yng3YTM4ZW5kd0xKcnM1ZWdmbzItVzhHcWRiVUNpT2NncTZ3TWFqWTRzZ2hLSFkxcGJrag?oc=5"
       },
       {
-       "source": "Electric Choice",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE50QXY4N21nUVZ3TEZKY0tSNVhvOGpGNkpyelNfNnl1S0pFNEVkNTVxTlpJMzZNYUp6REwzalNmOFo1RzQ5THVVRVJ4dDBaSVU3Znd2ejhsd2lnOGQwVWF0UlVmaXExdw?oc=5"
+       "source": "Gadget Review",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYU1MXzRpdzlRRG13ZVZIRVhxR3l0Wkc3VUNud0lhVG1yUHdyTkxMRmhQdHBnNXlLZERmRHJNNnRFcndqMzJlNXBpUXJMZ0tWa3NPVUV5eUdrNThrcnU2Tnl2ZVFYMnFRdUNSaUZDZFVjenBOazd3dHk2SThyTEdCTGdKOERYSjd4dUIzTlp1T2hfUnFkVXl2ejZSUGM5Mll2aFc4MER1b2F6a25rclNkeHNR?oc=5"
       }
      ]
     },
     {
-     "zh": "業界對國家級AI監管出現共識。科技領袖主動赴國會作證，表明監管談判進入新階段。民主黨國會偏向推動更具體的AI規範立法。",
+     "zh": "新國會可能偏向聯邦AI監管優先。民主黨掌控眾參兩院，結合國會聽證會籌備，偏向制定聯邦層級AI規範，以統一標準取代州級分散監管。",
      "links": [
       {
-       "source": "WSJ",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1TdGVFY2l3Yml4MHU1d1VmMlN0UXZKX0Y1R2xxQWZuMXpCaDBiUTB4SzdHWmRyWU5LdEJOU3hoRlp3WjNSQWRsLVlhUEFXckhPblRRNWVqY1NkQXA3YlpDTUFjY21qaXlVdzVrYUhHUmJGRTNBa2Nz?oc=5"
+       "source": "Bloomberg",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMGlQVlVPa2JEd0RpeFMyOHREYWJRWGlhZGZTWU1iQ21fY2NLWkdwWHZOOFNNQ0xBTWNGcklaaWRMTzczaTdvSWNiY0tVcDZNY3M1TXhzSFlRMlNTVnM5RU1LUGp6RTU3bVQzanZZWDRtZElnM0NTcG9lcEFzRTZ5ZVF2U0NlaDJtQW9zZDVFMFlmaGFHTVZrYWFFTkE5T1dacFBEMVpOQnVkOGZkUFJXblU2QV8?oc=5"
       },
       {
-       "source": "SiliconANGLE",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWV91Uk5EYVN6T24wMXpEVFFZUU1HUk1IcjltMjdVbGFpRkZnYThMRDQ5WmZNeVZobDZmWC1BTkV5NUs5ckVvd0hqWmI4QmJqMHNCYzBhNGNQWjkyRXF3T200M2cyYzFYeEZ1cTEwRTh4OHdRbXg3OExtX0drWWVnZ0JvM0JtU1ZmTnJWOWs0LXdNRFdIdWVTLThLSkY?oc=5"
+       "source": "헤럴드경제",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zajdKVVc3SUp6Z1lZZGkwMV90YktLa2tjWk9XX294UU5MMFRqXzlrMmhZbndXVW1NZldOcUY2TThScGZEdm8yM2pMZEJaazN0WmtUc2NB?oc=5"
       }
      ]
     }
@@ -5004,9 +5004,9 @@
    "at": "2027-01-01"
   },
   "IA": {
-   "hash": "9dde3b37a9ec",
-   "policy": "州長當選人 Rob Sand 傾向支持資料中心產業但主張設立監管框架，反對全州禁令。州議會出現跨黨派呼聲要求制定規範。",
-   "impact": "若州政府推行監管框架但未實施禁令，偏向對 Meta、Google、Microsoft 既有專案許可影響有限；若地方禁令擴大，可能延遲部分擴建計畫。",
+   "hash": "2fe04ee01c4d",
+   "policy": "州長當選人 Rob Sand 傾向設立資料中心監管框架但反對全面禁令；州經濟發展部門反對地方禁令；州議會出現兩黨呼籲監管聲浪。",
+   "impact": "若州政府推行監管框架，可能延長審批時程；地方禁令解除趨勢偏向有利於建設進行。",
    "risk": "中",
    "links": [
     {
@@ -5017,7 +5017,7 @@
     },
     {
      "source": "Radio Iowa",
-     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUVAxR0lfVFlvMXk4clJBQ0dYNVM3RkRIemZHR25IUEZ3X3VNQ2w3WmxKMW1XZlV1aDJHaG9nM1Vud1dsTnFuZUxrd2w0dEU0bkdfYXl2djdrOWszaDNPLW92eTFKQUU1RTVLNTcwdE1YVVpCVTl0anpwZjdmaFFLQ3REYnpLbVZnQ242N1ljYVJ6Rk84U2NqS3lkSVpHYnF4Y3h1ZlU2TXNJZUlxRkF3?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KNmVEVWlTcnY5UG5mS0pYUlZSaGpSMTEwNFN2Q2JNQ2FoUlQwenJWREhFYWNoYk1RbWJRWjgyZGpHbVN4Um9lMUVUOA?oc=5",
      "title": "About three dozen Iowa counties have or have had data center moratoriums",
      "date": "2026-12-31"
     },
@@ -5374,5 +5374,5 @@
    "zh": "Building 1鋼構架已立起並部分屋頂完成，Building 2早期施工中。現場正接收移動燃氣渦輪機。"
   }
  },
- "at": "2027-01-01 04:10（台北）"
+ "at": "2027-01-01 05:04（台北）"
 }
