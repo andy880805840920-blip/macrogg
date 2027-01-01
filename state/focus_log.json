@@ -1,103 +1,5 @@
 [
  {
-  "at": "2026-12-15T12:15+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "ppi"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+3",
-    "titles": [
-     "Don't bank on the Fed's interest rate forecast, market expert says - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+3",
-    "titles": [
-     "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+1、時效+2、來源+3、熱度+4",
-    "titles": [
-     "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.5,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+0.5、熱度+3（有內文）",
-    "titles": [
-     "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+3（有內文）",
-    "titles": [
-     "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "主角+4、時效+1、來源+3、熱度+1",
-    "titles": [
-     "Treasuries Rise as Gains Fade for US Stocks and Oil Prices - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Positive Oracle earnings result does little to ease AI jitters - Reuters"
-    ]
-   },
-   {
-    "score": 9.0,
-    "sources": 1,
-    "why": "時效+2、來源+3、熱度+4",
-    "titles": [
-     "Nvidia’s Stock Swings Wildly as Huang Scrutiny Lingers Over Firm - Bloomberg.com"
-    ]
-   }
-  ],
-  "background": [
-   "JPMorgan says the Fed is the biggest risk as stocks face a potential 20% wipeout",
-   "聯準會連兩度升息至 4.25% 油價夾擊亞洲開發中國家償債能力",
-   "It's Not Just \"Trumpflation\" -- President Trump's Policies Are Driving Investors Away From U.S. Stocks. See What Global Pension Experts Had to Say."
-  ],
-  "main": "Don't bank on the Fed's interest rate forecast, market expert says - Reuters",
-  "main_why": "最高分",
-  "second": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 180 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 206 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
-    ]
-   ]
-  },
-  "result": "聯準會連兩度升息摩根大通警告政策恐成股市最大風險"
- },
- {
   "at": "2026-12-15T14:09+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2880,5 +2782,101 @@
    "標普500指數2026年全年漲幅6%至8…：跟主軸重複"
   ],
   "result": "川普加徵精煉銅與加拿大汽車關稅銅價飆漲"
+ },
+ {
+  "at": "2027-01-01T20:24+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+4",
+    "titles": [
+     "Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "聯準會升息至4.25% AI基建熱潮引發全球金融穩定疑慮"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "美國2026年GDP估增2.4% AI基建助攻企業投資創高"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold - Bloomberg"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+1",
+    "titles": [
+     "US raises tariff on Canadian autos, intensifying trade war - Reuters"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Trump’s Cuba Fascination Began With Golf Resort Dreams, Not Politics - Bloomberg"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year - Bloomberg"
+    ]
+   },
+   {
+    "score": 9.0,
+    "sources": 1,
+    "why": "時效+2、來源+3、熱度+4",
+    "titles": [
+     "Trump Says Nothing Imminent on Iran Amid Worries of New Strikes - Bloomberg"
+    ]
+   }
+  ],
+  "background": [
+   "川普重倉股名單曝光！外媒點名買「這2檔」",
+   "川普跨年盛會！金寶董座許介立現身海湖莊園   貝森特、馬斯克也在場"
+  ],
+  "main": "Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg",
+  "main_why": "最高分",
+  "second": "聯準會升息至4.25% AI基建熱潮引發全球金融穩定疑慮",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 174 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（彭博），來源會列在下方，直接寫事實",
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "主軸 207 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "result": "川普擬對加拿大車輛與零件課35%關稅"
  }
 ]
