@@ -583,8 +583,8 @@
       "h": 10478016.165811038
      },
      "2028": {
-      "mw": 7072.0,
-      "h": 17396412.27429081
+      "mw": 6968.0,
+      "h": 17093228.848318096
      }
     },
     "sites": [
@@ -708,8 +708,8 @@
       "users": "OpenAI",
       "now_mw": 0,
       "now_h": 0,
-      "end_mw": 857,
-      "end_h": 2496210,
+      "end_mw": 753,
+      "end_h": 2193027,
       "end_d": "2028-12",
       "ms": [
        {
@@ -720,8 +720,8 @@
        },
        {
         "d": "2028-12",
-        "mw": 857,
-        "h": 2496210,
+        "mw": 753,
+        "h": 2193027,
         "f": true
        }
       ],
@@ -1209,8 +1209,8 @@
       "h": 7804143.506821628
      },
      "2028": {
-      "mw": 2101.0,
-      "h": 6918396.108479774
+      "mw": 1997.0,
+      "h": 6615212.682507059
      }
     }
    },
@@ -4632,8 +4632,8 @@
     "h": 34830215.30907575
    },
    "2028": {
-    "mw": 32606.329709999998,
-    "h": 62458914.58889283
+    "mw": 32502.329709999998,
+    "h": 62155731.16292012
    }
   },
   "missing": [],
@@ -4722,22 +4722,22 @@
    "at": "2027-01-01"
   },
   "IN": {
-   "hash": "dc27322f40a8",
-   "policy": "印第安納州批准電力費率下調5%以支持資料中心協議，州長與能源領導人推動資料中心成長同時保護消費者利益。",
-   "impact": "電力成本下降偏向加速建設進度；若環保疑慮升級則可能延緩許可審批。",
-   "risk": "低",
+   "hash": "cbde97c3eca5",
+   "policy": "印第安納州政府推動電力費率優惠政策吸引資料中心，同時兼顧用戶保護；批准5%電價下調並提供稅收優惠，惟引發環保疑慮。",
+   "impact": "電力成本優惠與稅收激勵偏向加速三大資料中心建設；若環保審查趨嚴則可能延緩工程進度。",
+   "risk": "中",
    "links": [
+    {
+     "source": "The Republic News",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNWMUFVT0hQRGtfZ0RXenlQdkR6NVJ3MHFkUTdhWndlbmVKM1JBT2xJcDZSYzFjOUZLcHZRTnRCVl9YdndwcGdWbUZrRzU0Ny1WOHluc2Y3dmJKVFZ3emtfd3hBTGlzc2xSdmNLQ1dueG92OHhvMjl2N0pqS0FEMG1YRDJKRGdxWktqODBJMXM0bjVfenVHTGhYYklOR2R4YkdoRElrZWVndGtHTHdQSXV0VjRwYy02SXc?oc=5",
+     "title": "Indiana’s electricity rate cuts touted as national model for data center growth",
+     "date": "2026-12-14"
+    },
     {
      "source": "MLQ.ai",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOLXNiSkRHOTBheUFvYkFLRkRSdGtYLXktMjBIRU51TjFlbU84dS15NzM4ZTBoRlBJWDlCd1dCUFdNeHlXUzRaMmdNcmF5eUY1ZDl5QnlaTkx6c2Q4eFV3VTdZdTNBQjk2MGRmb1ZtSmFlYVRqbDc5ZzFWZm9icVNOOVdublVrSm1XSFE?oc=5",
      "title": "Indiana approves 5% power rate cut backed by data-center deals",
      "date": "2026-12-14"
-    },
-    {
-     "source": "Indiana Capital Chronicle",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPR21PXy0tS0luVDYtRU1uNXNfdXh6ZkJCQnhSWHh5QjQxbktDTzlRZVNHZmhrMENwTGJ5SXJHZEpWeTM0LTBYcDk1RXJBQUQ5cUdtdU5XQkZUd2gyQ05ydWRjTTdTMlVkUTE0b3J1aS1kU2Y0bmV2MW1BUGluVzd2Wkl0bUdCbFV5SHFfYlZTZlBPMmNTU0lXaTk3OVd2aXdmRmlRc1pqWHpSLWh1RUFZTHFyX3FobE9oaFliSUVUQVBZT2FB?oc=5",
-     "title": "Indiana’s electricity rate cuts touted as national model for data center growth",
-     "date": "2026-12-11"
     },
     {
      "source": "WTHR",
@@ -4749,11 +4749,17 @@
    "at": "2027-01-01"
   },
   "LA": {
-   "hash": "2f0e16156de8",
-   "policy": "路易斯安那州公用事業委員會核准 Entergy 興建 7 座燃氣發電廠，為 Meta Hyperion 資料中心供電，總投資約 15-16 億美元。",
-   "impact": "若核准案順利推進，Entergy 新電廠建設將支撐 Meta Hyperion 2029 年 12 月完工時程；惟環保人士挑戰可能延緩進展。",
+   "hash": "96f30186856e",
+   "policy": "路易斯安那州公用事業委員會核准Entergy興建7座燃氣發電廠，為Meta Hyperion資料中心供電，投資約150-160億美元。",
+   "impact": "若監管核准維持，Meta Hyperion電力供應獲得確保，有利如期2029年12月完工；Anthropic River Bend因電網容量分配可能面臨延遲風險",
    "risk": "中",
    "links": [
+    {
+     "source": "Broadband Breakfast",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0lkMUNiZEtxWmgxY0RFSDEzd3lGR0xoODFXLS1aTzFWazhUSXJJaDNxVjlZM1pBSHRkNUdlRnBSN01rZklhV0JRdGdKSk81N05Ub1pZUWM5WVl5V0NUTE5lMTFsaDBaODJtVVdEZ2VMNEhWWkUwd1UyYlVlTVh6bk5uOUpiemt4V1pOeHh5NmV4dlI0aFE0Qm1uNWFHN1hHYWs4aWdUSQ?oc=5",
+     "title": "Louisiana Approves Seven Generation Units for Meta Data Center Expansion",
+     "date": "2026-12-21"
+    },
     {
      "source": "Utility Dive",
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjRiNTRPLXJZS21pSm1KcGpmOFRHczNRa2dIZ0o0Yk5KRzQ4WUUtOHJQNkVfT1FZWjllTXdXZmd5b29zdzRJdEZXOEFqRWhxZ2FTdXV3ZWNpWnBTY3E0czFpZmVkRDR5X2EyUXlVYjVZcnlHdlVwTC1IZGdHZjdmQkx5dndzakE4VGxFWmtCOXFxNHlOdW1NQmpCcEZWZXJ3UWc2QXNZS2l1cEFOa3J0Q2hXTm1OQQ?oc=5",
@@ -4764,12 +4770,6 @@
      "source": "Quartz",
      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLWl0X1RTSGdYMGZCYVhoUkxBOHpiZXU3TlBkS3NPY3V2UDZOaFBVQ1E0UXpfbDRieDUzcVV4SnZqSWlZZFNESzR1eFVoM1AxbmE5QmpNLVRDbXBLM3c4VEF4Q2hSamtUV3ZIQ3hqdVg2b2N6T25id1R6aGoyaEtNeWdn?oc=5",
      "title": "Louisiana approves about $15 billion Entergy plan to power Meta's biggest data center",
-     "date": "2026-12-17"
-    },
-    {
-     "source": "Crypto Briefing",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObGFhR2xldDdJRWdXbHRBMzZUeXR2VXcxWDRSQzdTN1NOUnFIdmNxY1lNenZxZ2hzdmxrMUZhTUFJaXlSTGVDUVJiQm1pQXN2aExhaHIzb0ZVRmRWSmhuRGhDTU5SdFlvQkl6ZnJyZzJyRUctTFZCbVp5Nl8yelhmRWpOUVM2NjJ4WTlZa2RTSGMwaG0zZmdpRWZPR2g5T2FlYkZjOA?oc=5",
-     "title": "Entergy Louisiana approved for 7 gas plants to power Meta’s Hyperion campus",
      "date": "2026-12-17"
     }
    ],
@@ -4803,17 +4803,11 @@
    "at": "2027-01-01"
   },
   "MI": {
-   "hash": "2d4514bc4243",
-   "policy": "密西根州面臨資料中心監管分歧：法院暫停Oracle-OpenAI稅收優惠，同時議會推動賦予選民否決權的法案，州稅務委員會則批准Saline Township豁免。",
-   "impact": "若法院訴訟持續，Oracle Stargate專案稅收優惠可能延遲；若選民否決法案通過，當地社區反對可能影響建設許可進度。",
-   "risk": "高",
+   "hash": "afacdc21cb1a",
+   "policy": "州政府推動資料中心稅收優惠與許可制度，同時面臨地方與環保團體要求投票權與暫停令的壓力。",
+   "impact": "若地方投票權法案通過，可能延遲Oracle Stargate Michigan的許可流程；稅收優惠與許可批准偏向加速建設。",
+   "risk": "中",
    "links": [
-    {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRHY1YjNyZ0ZPQ0ZOaTFJTHFTbnkxSEZUdjZzaTdJeFhaT2gzT3lrVkd6akRxcnBxN0JKVG9kdm1BMkpkOHIwb1RLMklCWHk5Rkl3WWxhZzVXRDVCcU5CRVQ0U3RoMEdmY0ltWXN2QkRFbDJsWGg4ODRJNEVDRnc5NUIyazNSdFBwcDdyY1F6ek41OTA?oc=5",
-     "title": "Judge pauses tax break for $43B Oracle-OpenAI data center in Michigan",
-     "date": "2026-12-30"
-    },
     {
      "source": "WILX",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVlhkUE5WdzZ1RlV2eW5TclluSzRkNVZKZDhIVHJoUllJZFlYemcycVVucksxOHItVFVPRy02NFc5LWJUdUg1ODBnSHEzZTVHdzBsX3NwZWhOc05BeHV0QVZTQXhUTUdsSzZfcVVnaXAyZFZicnkzODl6UzAzRTdsUUNrVVB5ZG9ISS05WFFB0gGiAUFVX3lxTFBQNGlxczczVF9hLWZRdWVPM2l5RmZrQ04yME1Kbl94b1dyN1V3ZnhSVHNSYTRjVXQzZ3l3Nkd5bUxSb3p3Z0JhbXRTN0pmTV9pY05DMUhZTnE2SVdPUnJncEVOLXBFRGZhdUJIcWhkaXhEYjFNVWdBc3ZHcUlOR09MeGQ1M2NSLUIyVVFKa0pQVTIwU0JiTFo1elI2eGlBLWJVdw?oc=5",
@@ -4825,6 +4819,12 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS0diMTJSWnc1NmJYazRDXzFJQXcwLU1TYWp5RjhEbU1jVmN0OUlLZmlxa0I2VEFQalR2Y0FIUFVUU1NQWWRYUWVZMlFzWm1YT1E2TkFBX093b0hhLWxBck1JTnRLNlVEelllR0dCQnVZS1pDZzFQaHRlMnhsMFo3a1lwYXBtTUw2WG05QkNia1NsclkzYzhGMzJIa3BOWUlDeDVnZzdKWmM4Tk5NeWxKbnYtc2ZQcm1KTnltVGNsLWV3OWdTb0oxc3JR?oc=5",
      "title": "Michigan Bill Would Give Voters the Power to Block Data Centers Within 5 Miles of Their Community",
      "date": "2026-12-18"
+    },
+    {
+     "source": "The Detroit News",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWFVCemtuOUY3Uk5ubmxRMDRPb2pXZTgzXzJyLUxzUEhCVm40MnM4ZExvTXd3SHc2VmNrQzFUa1FMN2JtZDlmTW1laUpucXI1MmVvZ1NKQnYxVEdSdThwWXJETEszWm9zdWZyVGUxR3hlUE92OVo2QkRrdlNWcmJrWmFGb2s5VnFLTmJOeXNabEJYczAtWHJLM2F1OElCNm5mdVZoYUJZQ3pUdmo5UDVDX0xSMHFSWjQtaXdQTzROLVFraHd5T3RBNi1Sb2w0RkFMczNDWUkzaWh2dw?oc=5",
+     "title": "AG Dana Nessel pushes for data center moratorium in Michigan",
+     "date": "2026-12-14"
     }
    ],
    "at": "2027-01-01"
@@ -4932,9 +4932,9 @@
    "at": "2027-01-01"
   },
   "GA": {
-   "hash": "3b39f2926474",
-   "policy": "州長Bottoms重申暫停新資料中心承諾，惟州預算緊張。議會研議2027年資料中心規則。環保團體推動更嚴格管制。",
-   "impact": "若暫停政策實施，偏向延遲新項目核准；Microsoft、CoreWeave、SpaceX既有項目可能受環評或許可審查延長影響。",
+   "hash": "edf69ed47589",
+   "policy": "州長 Bottoms 承諾暫停資料中心，州議會研擬 2027 年資料中心規則，面臨環保團體要求更強管制與州預算緊張壓力。",
+   "impact": "若暫停政策實施，偏向延遲新項目核准；現有三項目若已獲批可能受保護，但後續擴建或新增容量面臨審查風險。",
    "risk": "中",
    "links": [
     {
@@ -5004,9 +5004,9 @@
    "at": "2027-01-01"
   },
   "IA": {
-   "hash": "2fe04ee01c4d",
-   "policy": "州長當選人 Rob Sand 傾向設立資料中心監管框架但反對全面禁令；州經濟發展部門反對地方禁令；州議會出現兩黨呼籲監管聲浪。",
-   "impact": "若州政府推行監管框架，可能延長審批時程；地方禁令解除趨勢偏向有利於建設進行。",
+   "hash": "701492418ab1",
+   "policy": "州政府與議會就AI資料中心監管方向出現分歧。州長當選人Sand傾向設立規範但反對全州禁令，經濟發展部門反對地方禁令，惟多個縣已實施或考慮禁令。",
+   "impact": "若州政府推行統一監管框架，偏向明確建設標準；若地方禁令擴大，則可能延遲Meta、Google等專案核准時程。",
    "risk": "中",
    "links": [
     {
@@ -5022,10 +5022,10 @@
      "date": "2026-12-31"
     },
     {
-     "source": "Storm Lake Radio",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1o5VTB1NkZoTkJWSFg1TldrSkw0SHk0SjlzSkNXYm50T3E0S2FkQ0Q5NXlZZUMtbU44WFhXYmVkN3duUDg2UzBoYXU2WXk5czFtbklET2l2MGQ0cEtxU0tYVWM4OTNPcFlrUFoyaVhaWlhveE1ubTlmWnhPVVdFVlN5dExmcVZvcHNfSFFjZGpweUZycEN5ckFaR2JvS2JqNnAxZVN2aDNtWWpORldkTHRJYw?oc=5",
-     "title": "Durham says Iowa should have guardrails, but no moratorium for data centers",
-     "date": "2026-12-28"
+     "source": "Business Record",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ21Zb1BJc0Z4LUxsaVRnNFpOZkplOV9mTGdXdEtFZGp0OGVlN1lSUG5mQjJmMVRRRndyS1o4NWpjbElWazRyTElkdktLTm43WUMtWGpLaXVVZXdFWGJrQW1NZk1YZi14V1lua3VLZVJkOEpZaVJaUGxHTDBVdFZ6UHJzUUlBUmNpcjg4SEFRWU8?oc=5",
+     "title": "Data centers in 2026: Regulations take shape across Iowa",
+     "date": "2026-12-31"
     }
    ],
    "at": "2027-01-01"
@@ -5374,5 +5374,5 @@
    "zh": "Building 1鋼構架已立起並部分屋頂完成，Building 2早期施工中。現場正接收移動燃氣渦輪機。"
   }
  },
- "at": "2027-01-01 05:04（台北）"
+ "at": "2027-01-01 10:31（台北）"
 }

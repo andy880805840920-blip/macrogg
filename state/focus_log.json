@@ -1,104 +1,5 @@
 [
  {
-  "at": "2026-12-14T23:13+00:00",
-  "mode": "daily",
-  "window_h": 18,
-  "events": [
-   "ppi"
-  ],
-  "locks": [],
-  "clusters": [
-   {
-    "score": 12.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+3",
-    "titles": [
-     "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Don't bank on the Fed's interest rate forecast, market expert says - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Treasuries Rise as Gains Fade for US Stocks and Oil Prices - Bloomberg.com"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed's Cook not under DOJ investigation, White House economic adviser says - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed's Musalem tells CNBC that interest rates need to rise - Reuters"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices - Bloomberg"
-    ]
-   },
-   {
-    "score": 11.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、來源+3、熱度+2",
-    "titles": [
-     "Amundi Bond Head Says Market Risks Getting Inflation Wrong Again - Bloomberg"
-    ]
-   },
-   {
-    "score": 10.0,
-    "sources": 1,
-    "why": "主角+4、時效+2、熱度+4（有內文）",
-    "titles": [
-     "無視聯準會放鷹與AI融資警訊 美股期指週一全面反彈"
-    ]
-   }
-  ],
-  "background": [
-   "G20交鋒，川普以台積電投資為例捍衛關稅政策，習近平反批保護主義",
-   "川普簽署美越貿易協議！越南對美工業品全面零關稅 加碼採購波音客機",
-   "無視聯準會放鷹與AI融資警訊 美股期指週一全面反彈"
-  ],
-  "main": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
-  "main_why": "最高分",
-  "second": "Don't bank on the Fed's interest rate forecast, market expert says - Reuters",
-  "points": 2,
-  "retry": {
-   "重點一": [
-    [
-     "主軸 246 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（今日），請改寫成月/日"
-    ]
-   ],
-   "重點二": [
-    [
-     "主軸 167 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
-     "用了相對時間（上週），請改寫成月/日"
-    ]
-   ]
-  },
-  "result": "G20川習交鋒關稅，川普簽署美越貿易協議"
- },
- {
   "at": "2026-12-15T12:15+00:00",
   "mode": "daily",
   "window_h": 18,
@@ -2876,5 +2777,108 @@
    "重點二": []
   },
   "result": "川普宣布元旦起課精煉銅關稅美銅期貨大漲"
+ },
+ {
+  "at": "2027-01-01T02:31+00:00",
+  "mode": "daily",
+  "window_h": 18,
+  "events": [
+   "claims"
+  ],
+  "locks": [],
+  "clusters": [
+   {
+    "score": 12.0,
+    "sources": 2,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg.com",
+     "Trump to hit Canadian cars with 35% tariff in escalation of trade war"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+3",
+    "titles": [
+     "Trump Cuts Auto Tariff Rate For Firms That Expand US Production - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 12.0,
+    "sources": 1,
+    "why": "主角+4、時效+1、來源+3、熱度+4",
+    "titles": [
+     "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg.com"
+    ]
+   },
+   {
+    "score": 11.5,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+1.5、熱度+4",
+    "titles": [
+     "Oil and Treasury yields jump as Trump weighs new strikes on Iran"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "US raises tariff on Canadian autos, intensifying trade war - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Fed injects $20.5 billion in repo facility ahead of year-end - Reuters"
+    ]
+   },
+   {
+    "score": 11.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、來源+3、熱度+2",
+    "titles": [
+     "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters"
+    ]
+   },
+   {
+    "score": 10.0,
+    "sources": 1,
+    "why": "主角+4、時效+2、熱度+4（有內文）",
+    "titles": [
+     "美股2026年回報勝全球 AI降溫與升息隱憂成後市變數"
+    ]
+   }
+  ],
+  "background": [
+   "川普對進口精煉銅課徵15%關稅　全球銅價飆漲供應恐更吃緊",
+   "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins"
+  ],
+  "main": "Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg.com",
+  "main_why": "最高分",
+  "second": "US Bonds Drop as Oil Jumps on Report Trump May Strike Iran Again - Bloomberg.com",
+  "points": 2,
+  "retry": {
+   "重點一": [
+    [
+     "主軸 222 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀",
+     "正文寫了媒體名稱（彭博、金融時報），來源會列在下方，直接寫事實",
+     "用了相對時間（今日），請改寫成月/日"
+    ]
+   ],
+   "重點二": [
+    [
+     "出現材料裡沒有的數字（2.57、1.43、84）：只能用材料裡有的數字，沒有出處的請刪掉或改成文字描述",
+     "主軸 176 字，太長了（約 100 字就好）：只留最重要的事實、數字與一句解讀"
+    ]
+   ]
+  },
+  "supp_dropped": [
+   "標普500指數2026年全年漲幅6%至8…：跟主軸重複"
+  ],
+  "result": "川普加徵精煉銅與加拿大汽車關稅銅價飆漲"
  }
 ]

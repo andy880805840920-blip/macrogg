@@ -896,9 +896,75 @@
   "p:us_china_truce:aba4c7818375": "2026-12-25",
   "p:us_china_truce:f9653c10f234": "2026-12-25",
   "p:us_china_truce:dfde4572bd2e": "2026-12-25",
-  "p:us_china_truce:86d052f01def": "2026-12-25"
+  "p:us_china_truce:86d052f01def": "2026-12-25",
+  "54a819110ad7": "2026-12-31",
+  "287c24e390a8": "2026-12-31",
+  "9e06f7bcd7d6": "2026-12-31",
+  "c64993cde672": "2026-12-31",
+  "037531fd2ead": "2026-12-31",
+  "f247666c142d": "2026-12-31",
+  "1226c70b4b74": "2026-12-31",
+  "d00e550833fb": "2026-12-31",
+  "8d5a25c1b327": "2027-01-01",
+  "01194e2cec1f": "2027-01-01",
+  "76a605fe3d29": "2027-01-01",
+  "291994305a2c": "2027-01-01",
+  "05261a1eae88": "2027-01-01",
+  "8a71331a0611": "2026-12-31",
+  "742b4908a365": "2026-12-31",
+  "955a1899c50a": "2026-12-31",
+  "9b228648a03a": "2026-12-31",
+  "745a012e4842": "2026-12-31",
+  "59fefd7b6093": "2026-12-31",
+  "112590978e50": "2026-12-31",
+  "899825fcdd03": "2026-12-31",
+  "1f45c35526ec": "2026-12-31",
+  "bd342f6d24f3": "2026-12-31",
+  "6c8e9fc41dbc": "2026-12-31",
+  "p:fiscal_cr:6ad34dd241d1": "2027-01-01",
+  "p:fiscal_cr:855416be240f": "2026-12-31",
+  "p:debt_limit:72812b828683": "2026-12-31",
+  "p:h200_china:44d0975e6389": "2026-12-31",
+  "p:h200_china:1bbfced605ea": "2026-12-30",
+  "p:h200_china:b3799bd4dfbc": "2026-12-28",
+  "p:chip_232:112590978e50": "2026-12-31",
+  "p:chip_232:28d0315a8fd0": "2026-12-31",
+  "p:us_china_truce:d30e22a81b81": "2026-12-31",
+  "p:us_china_truce:eb0df2f7633e": "2026-12-31",
+  "p:us_china_truce:65f3dfb0c7a5": "2026-12-30",
+  "p:us_china_truce:163d3f5bc8bf": "2026-12-29",
+  "p:us_china_truce:01661dad5ac6": "2026-12-29",
+  "p:us_china_truce:2aab949ad3fb": "2026-12-28",
+  "p:us_china_truce:f3ddad94fa74": "2026-12-28",
+  "p:us_china_truce:fbe28dd3f6e3": "2026-12-28",
+  "p:us_china_truce:c63c48853dd8": "2026-12-28",
+  "p:us_china_truce:a104f7757e52": "2026-12-28"
  },
  "items": [
+  {
+   "id": "086bcbcb15dd",
+   "topic": "關稅",
+   "channel": "行政命令",
+   "zh": "川普對加拿大汽車及零件提高關稅至35%。",
+   "date": "2027-01-01",
+   "links": [
+    {
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "source": "CNBC",
+     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5"
+    },
+    {
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "source": "Financial Times",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5"
+    },
+    {
+     "title": "Trump Raises Tariffs on Canadian Autos to 35%",
+     "source": "WSJ",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5"
+    }
+   ]
+  },
   {
    "id": "d0dcfdc0155b",
    "topic": "關稅",
@@ -1012,37 +1078,35 @@
  "suggestions": {
   "fiscal_cr": {
    "date": "2027-01-01",
-   "note": "12月31日The Sun報導拜登簽署法案以避免聯邦政府停擺，顯示暫時撥款已簽署，政策可能已進入「協商」階段或已完成本輪暫時撥款。",
+   "note": "第一則新聞顯示預算案已於12月28日送達總統辦公室進行憲法規定的審查程序，政策可能已進入「簽署」階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamRzeHZyZEFudzdPTkc4N0NreTZfY0hscXd6SkZEVWZta1FwLVdoaDU1NXdpdFVBY2kxWXNuQUQwUTBiUGV1S0dvalJLLUhGbXQ3OFplR2liZXZmdzNjUXc2UlBYcE1mOTJTU09qTTF4UlJ4OFFlbkN2YTVaaUIzdmNQRHhKTTY1dTNzU3BUT1NyZ2s?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVldLNHVqZlBiNWl1T2RmT3JGdVItdGZzNFMyUXdRd091QUUtcUJSZXdrTFNoQUxmOFpqS0x6UVNSSG5DV1pvc0VUcU1yd2NLTk5Jc0NBeG1oam9HVF9tVFYzSFlIRWVPUXczb3ZMMDRUNF9ycERVbEZSWXBUVndEZVZKQXpVTm5NV3J6QUJkT0FCUUFCSkdkSmVBUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5XVFdwVEhoXzdmcWNmdThCVlhTcV82RkMzU085czhzakppN2tSZzNuNnZhMFhSMkc4NkRIckpPLWtXTGJ0NGpDejd6MlBhWWxldDN0VEI2VEcxdjZXWG1BX3RoU3JBUXhZclctZS1KdTVFbnJudnI3a3Zhdw?oc=5"
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPN2c2UHctU0tYd1pCU1N3WnBrWGs3OHo4bFUydTZtUFpUeXFNeW1Tb3VjTF9LMjRJVDY1Vm9BWmlYUG9pYzdsU2xRWjlKYzBzXzA1VHVENzlkZl9vUmNjU3NqZHVzQkF1R0VnSl9Ic0N5Xzg3ejNuUjM4clNBY3Y0Sm9CUTFCTm1LRHZWaU9IcFRpcVVMajBjV2dodUtJa3VzUVBxNWM4MWp5MUZ6SVdwNFhnV0d6cHNRS0pTN2pyaUxkZFZkQkRtd0ZKWjUzQlc4OEozdzQzZ1ZLNGFDNVE?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVldLNHVqZlBiNWl1T2RmT3JGdVItdGZzNFMyUXdRd091QUUtcUJSZXdrTFNoQUxmOFpqS0x6UVNSSG5DV1pvc0VUcU1yd2NLTk5Jc0NBeG1oam9HVF9tVFYzSFlIRWVPUXczb3ZMMDRUNF9ycERVbEZSWXBUVndEZVZKQXpVTm5NV3J6QUJkT0FCUUFCSkdkSmVBUQ?oc=5"
    ]
   },
   "debt_limit": {
-   "date": "2026-12-31",
-   "note": "多則新聞報導美國國債已達 40.9 兆美元，接近 41.1 兆美元上限，顯示政策已進入「接近上限」階段，預估時間提前至 2026 年底而非 2027 年。",
+   "date": "2027-01-01",
+   "note": "Money Crashers 報導債務上限僵局可能延遲社會保障和聯邦薪資，顯示已接近上限階段，時間點提前至 2026 年底而非 2027 年。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOakhTbTh2M010LXdya0gtUi1RaTN3b3NJOXpRZG9wVjFUUmZFY1RSeGFWbEZpS3ZyWDdlTVd2OE12SmFTeF9ORG0wRTVOYi15WVhmdy1HNFMxVU5qdkVGd3RGbE1BQjRaVEFteUNzNEo0dDhDY1lJMzZWQkZQSUd4S1NSMHZLYVczZjlvV1dhbVNrR2FrYzVNNW91T0dFY05zdG9N?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTUR6NGdFX3dsbEtqQ2xiOXgyc1pqMnpaVmIwS3JjU3J1Qnd5NmdJMUtiVHNybEVZRGdYTmVxSWxKWEgwck9ORFN0TGhMTXhmM2MtUnJkWjZPWUR0bDBrQVFoUGRISEZLejJzWk40M2V4YW1lY3FuQ283SVhNUUFLNF9SWnlEaG83UXlJ?oc=5",
-    "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUdQOVRvTlMzNktQWFZNMTJtaU5abnpNaGF5UU0yUFBwaE9oQzJjWEhpWWZ5c3dtdDA5UFVrMEV0X0JBRTEwbG5iYXJ3STBZZGtESlJCQXRyVENWanhIRzZTdktVLTJTOFI2bEpjdHU5aHVaLU5HWkZqNFFnLU5Id3NSMThscENZWUVJdURSMXJRVkFLTXN1bzd2Q0VsRjhSbXkxS0lfMjJWMUNhUUVlSEJxYlhHTF82ckJsM3FpNEhoUmp2STVsU0pvMlc1SnhQSnJKUlBlWUJaVjduVlZTaGdfQ1BYZ18zY2fSAe8BQVVfeXFMTjJNM1E0TFBSVVc5Mk1mSjBTc3VYNEQzSVdNeVpBWWFybEZaTEQ4Z0RFYmVDWmlTaTRaYzlRUzZCMktlTEJTMnJnZFhNZ29Edy1jY3BEUGFhVjZReDBURDBVaER6dFRqdVRyZFhsd3pWU2lRT2hVTWpCd29IZ2tUeEd1Skd2N1RlT1c1TWdmaTZwaW5YQldwWGpqRzBsQ281ckhSYW5wc1lvaE9GYnJIUC1vUHBEZ0p4Y21zZC1TV0pIWGIxSXB2bXgxY1cxQlQ0TmYyY3lISzBKZ0V1WkNlV25uT1V4aU5mVzhiQkxFbTg?oc=5"
+    "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OcVI1d0FPSjExdmdZVmNXNzVPQkhMRmdaRG1KckdyQ01iOV9lNmFHTm5zb1hGMW5teG1Mczh0YzhNQTJ5TEZENzJrZDZ4Y3U2ZGJJVTBmaXRlS3NtRFYzWC1SSTdGN3JXLWc?oc=5"
    ]
   },
   "h200_china": {
    "date": "2027-01-01",
-   "note": "ABC News報導川普表示將簽署國會一致通過的晶片出口管制法案，顯示國會限制法案已進入簽署階段，政策可能推進到「國會限制」階段。",
+   "note": "12月31日天下雜誌報導74台受限制Nvidia伺服器走私至中國，顯示出貨管制執行出現漏洞，可能加速國會推動限制法案；12月28日報導川普讓晶片法案通過，暗示國會限制措施正在推進中。",
    "links": [
-    "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPT3FKdFZBaGJVODZfakY3aXpiVGgwR0hhX3hYa3JUaHlNRjZ5OGk5RDY0ZG5LU0pXYVZhdjVlY2lEYWtMRlFZZllvVkNPa2puSllXTlBnQUk0M1VlMHQ4R3lOb3pIc0JqREtLWnVEWGVZb0JRVTloa2hJV2FhcVRpNThhY2REdWlab0FBMDhPa1hvQ1J3Vk9XdjVHSTJOWk9zN2dBWnBValBHQS1Jd2hTc1kzWTlhM1BGbzBxN203dTFvcnpzQ2l3VldpZUV3QS1WS1RyUVJORU92NUxYbFM5VGNiaWtTV2FJbWRR0gHwAUFVX3lxTFBsVmRZNmpRaldVYkVna2s5X2FRZ2FiMUx6QlVFSGk0VlZWOTFvNTdZYlVsOU5kbklsbnBPbDVoa3VHUm5FTUNLUGMyN1dCQ1JOWTdhV0FvaFBZNGczM0x1XzhyemZhaVI1MVpUMmhsRF9SbHhEZmdOY1g4VXE1c29yTVVJY0VqOElOWmJXbXdJczdKM011SXVvNEFWbmx0dndXcGdjbTl1Zm5oWmJMSHRfQUNMOGlKOUxoVnRwTExzY1duZ0x3SzBqWUFRVmdzeEZDc1hSM211Ny1Wb1dBa1NQLTlzZl9XX3g4S2VlMERTVw?oc=5",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQbW1ET2FlQUhOS1dyTkhtVmdJOEZQdEtYaF9ITlRxVTRROEZ5ODVOa3pNZi1HbkR1X2RrOVMwdkNaVHpUZmRLR01SbmJSYVhIS0J4ajB3ZFZQb0MyMUEtMlNMekM4S0lkRVJaU2k3bl9ILVlGN05iQlJpQzMtMThTSWQxbkh0WXVlTElKQ0lXajVTUHAwdEVQX3NNdi1rd9IBowFBVV95cUxNa1FFT0RNcVp1cDU2QUhrZGxsd2JxMW9ldEtXeTVwT1oxOFpKVGZfNm9uVG45NjNvM0tfRlBvbVljN3dUWDJYTXl2Mm1kNi16VlljOXRvMVJyTDdQdWltWkpKcEV4OS1NbldfN3lfYV9abThGV1owRXdHcjIwOEJDM295NGF3emktYkZrUUdBYWJURS1PYjlqbWM5WnBfTWFJRTRR?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yQXg1NTczOWJTR3Q2OVl6UDJCZ2Z5bmNrZkc1dDhUaGdsT05qeU03QmVoSko2emlGU0VsUU5qYXRCY0RyN3o3THF1LURJYXFSWU1QS0EzRHNsMEc0S2FCc1dJalJ3WmM?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZlp2Ym1fTjVrUzJkcGNsbUJvM21iN3YteHVveEVaM1ZmYnZrZzRKNy1jRll0Nm11a0xXU09QeGdUUFF6S1I3MTgzTjBHWTlSbHpDWTEwTjN3YW93WmR3T09rc0d2Rl9ObmZaSVliUnlrSXFOd2N0T09zY0V2QW41UnJaclMyNG80ZXZrRjFqWDNvTGJZM2s0?oc=5",
+    "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOVB1cFJGYUVBS2dDSHFjajV1WGF5ekZrZFpaUWNXOHkxblcxN1FIdW1Xb1BwZUZYbjlZNUFyN0h1YThBNlZfY3NUQjVpUXZBVzc2WmJHamZqVFF4UTRsRGRvRmtFamZQczNkR29PeVlpcGJDTWlNelMtV1pjWjNwTVNoS0IzZDFnWmxIYlhnNThDdHF1Tm9rZ1cxSlNleGtrVEdqdng2MExyOVdPaW45dEdMd2d2OXNpSUh2WjZtUllCcGZmSE81XzBNUHZkbTl2UTdFa0dXVURlYTEzcnJz?oc=5"
    ]
   },
   "us_china_truce": {
    "date": "2027-01-01",
-   "note": "多則新聞報導美中貿易休戰延長六個月至2027年7月，休戰到期日期從2027年1月10日推延至2027年7月。",
+   "note": "根據12月28日St Joseph Post和HKTDC Research報導，美中貿易休戰已延長至2027年7月，原定1月10日到期的日期已改變。",
    "links": [
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM1dTa1NyZGM5WUVTVDFoMWpiYkhJVUNmdnY0UUNBRVNrMVJCTmFweUR0V2FBS3JJczBlOVZTekNDX1ppU3ZtUTQwNzV2Q1hheUtGaXhBSnd0eVFldzJrYk1kNDU4ZGJNTURTM3JxTk9FUFg0aTl1alM4czlrTWNBRElwYjZsOHdZZGVSZmlUcmRSbWRIWkFOR29CZHZqVUZHNGdUakY5TW55azFTTHc?oc=5",
-    "https://news.google.com/rss/articles/CBMifkFVX3lxTE5BNWRRWmtRYlltM1pkRU1kSTM4WHRoNTVLZjhxSWlCVmVEMGVaS3pKUjVYWEJZallsTEZNSXc0aUVLZ2xPUm1ZOEE3OFJaRlR6aFg2TmZDLUJPaFY4bkk5eFZCRkdWVHRvOWhvUWJDUjhlRUd5b0EzLUJVTmVxdw?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLUVQNjl0SHFkeVFCb2hoZmdHT1luLVZjaXhLUmszYWNVajZoeWpYbHRzMmlNdmlUcWpNeS1pWU5Da2xVZ2wxdkw3WEJlOFFCS2RzWXg0dVA0WWdLd2Q0YVZWZjFpT0R6bDNnWVVWaHdreTBEaHlNN29FazRUQUJ0ZHRUc2kwd05wV2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRnI0TDFFaDN3SVFfeGhUOUNjUm1BVlMwc1J2aHRPZWxtd1lTOTBEM2hOa042bVV2NGVvWkdKR3lOZmpuSEw2eksxc0R6aTRpU3FPajdYenJVOS1waV83MFRIeUw5cUIzQnZOQVB3c1VZVDUxYmlfM1NNS1JjYUN4TmRGMlluRktGcW9ueFJDVEZiTnVlemtEX0h0X241VjZ5Wnc?oc=5",
+    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOc2p2ckpJM2lscC1NOVEyNUItajBVNHY0VnZ2ZWlrU3V6NUZnSkFVN1JYaGNXdU5mNjMzSE9KZ2dPQ3Z6Nm91OFA1R3g1NmZ2MzVOMFRFd0dCOVBuZVNpeFJHTHZiV2NkcFNtZFpQQUhDOTlNWTF3S19MRWUtSml6OVZQUFNMWXpheGg4U0Q0eWdsS04zNHg5ZUhsY293ZUlOWVV3amFYcU9NY2gwOVNUd2xWVW03a3VaRFBONmZNVDd2REJxeUU2amJjRXZLMzcycEVmUi1zNEdXN1lRYUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6V1hSM2FVQkthMEVXMFJwTkdRLXJRWDd1M2ZBQ0dmc1lkTkxMYWhLbUN6MXFCb0JJZHpXR01tQ1BwMTVQNnhxcEZVN1dyZVlwM1hzN0NCTDFENzVGbE54T2lR?oc=5"
    ]
   },
   "dc_grid": {
@@ -1072,5 +1136,5 @@
    ]
   }
  },
- "at": "2027-01-01 05:04（台北）"
+ "at": "2027-01-01 10:31（台北）"
 }
