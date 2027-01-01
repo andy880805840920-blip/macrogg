@@ -883,7 +883,22 @@
   "p:us_china_truce:428bec7b9ba3": "2026-12-28",
   "p:us_china_truce:85f5b8f3f1f4": "2026-12-28",
   "p:us_china_truce:57602bd6fbfc": "2026-12-28",
-  "p:us_china_truce:f9c2ffcd6f5d": "2026-12-28"
+  "p:us_china_truce:f9c2ffcd6f5d": "2026-12-28",
+  "f23682427708": "2027-01-01",
+  "5d346d1da02c": "2026-12-31",
+  "e38e1bab4102": "2026-12-31",
+  "p:h200_china:49a221b567a6": "2026-12-30",
+  "p:h200_china:272873000e33": "2026-12-28",
+  "p:us_china_truce:9a7148536ee5": "2026-12-28",
+  "p:us_china_truce:5b168e191e5a": "2026-12-28",
+  "p:us_china_truce:0809d4bbb884": "2026-12-28",
+  "p:us_china_truce:b84f25e27088": "2026-12-28",
+  "p:us_china_truce:20e5b040546c": "2026-12-27",
+  "p:us_china_truce:59b6a3563b2a": "2026-12-27",
+  "p:us_china_truce:a9b0f5b84d91": "2026-12-27",
+  "p:us_china_truce:54efb08e9cd8": "2026-12-27",
+  "p:us_china_truce:0c5382eabb87": "2026-12-26",
+  "p:us_china_truce:f4a142c3fad5": "2026-12-26"
  },
  "items": [
   {
@@ -1039,20 +1054,19 @@
   },
   "h200_china": {
    "date": "2027-01-02",
-   "note": "2026-12-28 Tom's Hardware報導指出含AI晶片限制的法案將在2027年以超越否決多數通過，顯示國會限制階段已進入立法最終階段。",
+   "note": "12月28日新聞顯示川普允許對中出口管制法案生效，表示國會限制法案已通過並成為法律，政策可能已進入「國會限制」階段。",
    "links": [
-    "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQd0c2bm4yellFMkYxUXl5VlRUbEc5MW13em9HdTctcWQ5MzZKTERDZk5nSS1jTTU0X09xNl9PQ09Tek1DNENHcE00UUV1UXR5WnE2Z2UwWUJZWGdkYkhfUkwxdTJlcFdPTjhNelNHUUhEenpKMno3b2hjT0pkV3FKeGVreUx0N090Zm1CaEpCa0twUk5KZ2Y2b1NkVHBPZnBkbkNLS1Jra2M2Mkg1QjBMZTJaSy0xanh3Z1JFMDRSSUNLbzBrbGlJbUdXTWluLWhlT0l6RWtleVZSdHRJTHc?oc=5",
-    "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVHJmYW9obGlnVWRGYWV4bDJYejJRY21vWFRfUWlzWVl0djF3R1NLQjN4cTdheVpkc19EazNNXzEtQ3RjdnF5ZURfZlE2Qnc1UkM0OHdPU1JLeW9tZnh4SjNGMHp1ejhZQWZlWmRwNDU5Tk5KUWxPbVJha3VOclZycHN2MFN4Mi1VN3EzRjlUazUtZ0NTRWluUHlRckYxdExHTEZ0V1hsTE5leHNxbUx6a1I4UmtraFNuYk1pUVJDM1ZHTVJXT3BkSDBfejFSUnVxaHNRdzFxbm9kTFlpTkxxN0xTN0lsR0MyUTkzNFE5OVBHTkpnVzEta1VR?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxON3NXQ2M5M0xGWE5RanJFUmJYNERBSkZkdkF0S1gtQ1JSRzlJLXRHSlRmVmNRN3VLNzE0ekk5S1kwdXlhV3dMN0x0clZhNGVWd0tONzEyNTJVMXAzcFI3Nnc1dlotU1lwS0lvU0swN1hxTnZ0c3hRWHlINWtLc0FLYk1uMUZuWGh6aW5NN09HajE3TUpFNjJ1WnJwem9qVzBmVHVmUURTOGlvR2puN1IxcHJnOVBmT2diM0tTRw?oc=5"
+    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckhKN1poR3cxV0VhU2lZTDBvMC1URWdaaFljM1AyakZXYXJxeUg3RGxGUmprQVZBS3FWVGwzSVFqYmVQUXlSZW40NENTbDc3TmFtYzU4aU1Zcy1MYjMyd3c1X2FaVGUzMHo3anFFWkd0MjR2R05aYzZKalBVSWV1Q2tIVkpJd1VJU1RYcGRR?oc=5",
+    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkZUaVBOUFlnT25TNzQ2aTEyWW9ycGsxQ1UzN0EzOFBtdmxzdTU2bmpNc18teUxzVUk2Z3dXVzV2STFQMmlnQm9LSFU1MXZTYjNzdlBLVUFTM2NxYk9FcmdpdWZWVjBIaG5lck5wU2l0aXRXbmcxel9oejJadGRlVGF2ZEFCMDFISi1ZTGdjYThRdkU5YXcxQTJfVlZvZXc3NjNSczVldnN6ZjdBWlhZQTh4bDhWby02VlA1ck8zdERaWDFLZkVOVVFPTmpqQjhUZkY4UVphMEJicDNaTU9LV0tR?oc=5"
    ]
   },
   "us_china_truce": {
    "date": "2027-01-02",
-   "note": "多則新聞顯示美中貿易休戰已延長至2027年7月10日，超過原定2027年1月10日到期日期，政策可能進入「延長」階段。",
+   "note": "12月28日index.vn報導美中6個月貿易休戰延長，可能表示休戰已延期至2027年中旬左右，而非原定2027年1月10日到期。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBid2xVUE1GdTlabGRsTkJUQnlKQ0JTaUFVUDZ5c2ZzS0FmODhFcTFpRnVTeF9HSzdCVzJJN05uVmZJZl8wazh5YUhjOEFLM0FRY1E?oc=5",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSjJsR01qanhrRVotRXhFRnZTR0NwcGJRazFQLXpXRmhhN0RtMm81TVV2VUJvelpHTGFzNzc4RXJRYXBBZ0hpaGJfSUw5RWhJbGNqZ210UTNnSjBERnRBWURERzhqNnlvQ3J4WDNYX0tNYWpwalgwTjJuOUNoUGZDRnhGTW83ekJUYk8wc0RXb1M0a2xfdWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiakFVX3lxTE15SHFfZmcxNWpUWUV2VWRLWXFrMTl1QXBKOFEtamZTUnVoV084U2RpdURlbEVkdWloUmtJVUgyNGMwSENYY09fMlQ3bVRiTVhPNmdTbkMtUmt2d1psN1lUY240azRrNDZ0enc?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2g1bXgxSTg5Z25jVkw4T2V0Rl9uTFRLWk1EREFqaHNiclFWdEhPWnhGbGo3Vkt4TUlCRDA1UlpTNjZ3QnVDLWFvbnFNcVJRaEF4Z3dvN0FHZDZXOGRFanl3RTlueG5Ic1ZRX0pzc2FZZnhOcHNPTjFOVUVESUxNUk83ckZ1c0RXVVE?oc=5",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHNEVnZmNVJCM0wwVDFOOGx6cEliNGVSVWxrSkxiRW51dUJ4TnlFakRVOWcwb194RXpOZUtYSVBITXNlNGRMbkJ6ak1HaUJOOEtOMEVDSTg4TG56a3dJSkRCQUtmM043STdZTlBCQnREcnVqSjFZakFlMXFaNUZqUmFBYXFaWXQ3SEUtSA?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wTjkxaV9MbkVpaVZKY3pJU05xM0RKLWw4TzBXcUpZTmFjT0hTbi10N0ZJVWZQci1zWTU0TVpsUFhndDVqZk9OSmRLUzVqaklBOGpXaFJMRm9kX3VXQ3pFdmdOd0k0Skl4djBlRFpkOFNUbGEwbGhlaWtZbw?oc=5"
    ]
   },
   "dc_grid": {
@@ -1082,5 +1096,5 @@
    ]
   }
  },
- "at": "2027-01-02 04:24（台北）"
+ "at": "2027-01-02 05:29（台北）"
 }

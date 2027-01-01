@@ -4655,9 +4655,9 @@
  },
  "reg": {
   "TX": {
-   "hash": "dbfb07557769",
-   "policy": "新州長Hinojosa承諾阻止資料中心許可，副州長當選人支持資料中心管制措施。州電網營運商延遲18個AI項目。",
-   "impact": "若新政府落實阻止許可政策，則Oracle、Google、Softbank、Microsoft、SpaceX等多個資料中心項目面臨許可延遲風險，可能推遲完工時程。",
+   "hash": "33b593a5e4b6",
+   "policy": "新州長Hinojosa承諾阻止資料中心許可，副州長當選人支持資料中心管制措施。",
+   "impact": "若新政府落實許可阻止政策，則Oracle、Google、Softbank、Microsoft、SpaceX等公司的多個專案許可審批可能延遲。",
    "risk": "高",
    "links": [
     {
@@ -4709,9 +4709,9 @@
    "at": "2027-01-02"
   },
   "NM": {
-   "hash": "f5e0a32a987a",
-   "policy": "州長宣布上任首日將阻止新資料中心；州政府對 Google 與 Lea County 的 $130-135 億資料中心債券交易提起訴訟。",
-   "impact": "若州長政策落實，OpenAI Stargate 與 Meta Los Lunas 建設面臨重大阻力；Green Chile Pipeline 延誤將直接影響電力",
+   "hash": "f8dad5df7a6b",
+   "policy": "州長Deb Haaland宣布將於上任第一天阻止新資料中心，與聯邦FERC批准天然氣管線的決定形成對立。",
+   "impact": "若州政府落實阻止政策，則OpenAI Stargate與Meta Los Lunas的建設許可與電力基礎設施可能面臨延遲；綠智管線延誤已影響時程。",
    "risk": "高",
    "links": [
     {
@@ -4721,16 +4721,16 @@
      "date": "2026-12-18"
     },
     {
-     "source": "Law Commentary",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzkwaldjdTNXQUhMY0JQWmRJbWJOcjB4V2JjcXpfMjRHSjJtYllIME9UOTNfSWxydGlVNXEtQzBJcl9FanhjOHpiUGl5SlRmdzVYb2ZrMDItMlN6YkRVRHhOOTVFOWlQWnIxdDdiZjVCLWJfQUJNMndiZ29IWGdha0drMDRHVkREeGw0eWZGSmxxd00?oc=5",
-     "title": "New Mexico Sues Google and Lea County Over $135 Billion Data Center Deal",
-     "date": "2026-12-21"
+     "source": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PT3RWS3ZtWlpwSjFWWHFmMkZSejFRdWRWNUUxRGFhWjZMWkJtNUhWbTFNZm01aTNNUWptRjF3ZEg1NEF2U2Z5UFcwMFhhNllBdVJPZXNuc1Q3QVZzRUdGY2ZhanNNU3JRSWRfaGJrWDZzRmZhVEE?oc=5",
+     "title": "Green Chile Pipeline Delayed Again, Clouding Oracle-OpenAI New Mexico Data Center Timeline",
+     "date": "2026-12-18"
     },
     {
-     "source": "MLQ.ai",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWdZY0dxbGdlb09ZdEFjUjkxM3FtYWphN3V5MTduQWRjQWo4Rndhd2pqdklnVmdfUDA3TWIyaGl0OFBIblF0YXV0a1dyVXJreXJXampyRFVyRWhYV2ppYWFIVkFUdTJ0QVZOTDI1TzdYZWppaUowYjliZDJ6UWN3OFVraktwczdua3VKWHZRczBxamRO?oc=5",
-     "title": "New Mexico sues Lea County and Google over $130B data center bond deal",
-     "date": "2026-12-18"
+     "source": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVk43RnZEWUdwM29zd256TndIN3Y4RXV4NXBPUVRTVHJCTWVGenNwOGFHV2c1SnRseWR2cFh3Wi04RUd5aXpqQnRORW4zamphMXFWRkgwcHRyTEJlN3JiaHhvYUVfSEFIeUxlTU80U0xaa0x6eG44NFdjeTF0UlVNVWRtS0I0RE5UamZCNGw1eG9iT3VfXzVxMHBieS1rMU5mZzZwRmdURU5iR1FBSEVN?oc=5",
+     "title": "FERC OKs Gas Pipeline for Major New Mexico Data Center Without Emissions Review",
+     "date": "2026-12-17"
     }
    ],
    "at": "2027-01-02"
@@ -4790,9 +4790,9 @@
    "at": "2027-01-01"
   },
   "OH": {
-   "hash": "a1f1f07758b6",
-   "policy": "前州長DeWine簽署HB 176法案，規範資料中心稅收優惠上限50%、要求資料中心自付電力成本，但現有大型企業（Amazon、Meta、Google）保留完整優惠至2050年代。",
-   "impact": "若…則…新法對現有Meta、Google、AWS、OpenAI專案影響有限，因享有過渡條款；未來專案稅收優惠減半可能增加營運成本，偏向延緩新增投資。",
+   "hash": "d93150483bee",
+   "policy": "前州長DeWine簽署HB 176法案，規範資料中心稅收優惠上限50%、要求資料中心自付電力成本，但Amazon、Meta、Google等既有項目保留全額稅優至2050年代。",
+   "impact": "若…則…新法對既有Meta、Google、AWS、OpenAI項目影響有限（保留舊優惠），但未來擴建階段稅優減半可能增加成本壓力，偏向延緩後期擴建進度。",
    "risk": "中",
    "links": [
     {
@@ -4967,44 +4967,53 @@
    "at": "2027-01-02"
   },
   "_fed": {
-   "hash": "7ed21fd9d571",
+   "hash": "ddbc007dab73",
    "points": [
     {
-     "zh": "國會召集馬斯克、奧特曼等科技領袖就AI監管作證，民主黨主導眾參兩院，偏向推進國家級AI監管框架。白宮已發布AI立法框架，顯示行政部門積極推動統一規範。",
+     "zh": "民主黨控制新國會推動聯邦AI監管。白宮發布國家AI立法框架，馬斯克、奧特曼等科技CEO將赴國會作證。民主黨議員福希成為AI監管領導聲音，偏向推進統一聯邦標準而非",
      "links": [
+      {
+       "source": "Legal 500",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSkZmUjZWWExGT0Z1bFlTWlJqYnltTkNJcWFQV1FsQmZFc2dhamxYLVNXOXNOTFhYeS1TX2ZBUnNyckd3aUhGRDFSQ2s5SDNRR3lsLWJKQW9kM1FRRHkzakhGNzNhUm80dUh6QWUwc0cybTNqeTI3QTRDQ2NGNUZ6a1lYVlZKVkZEelFqRmVLdVhEV2tRb3E2QkQ1MGxoTzk0dTdKdzROSHp6UEJRVFBhdVNmQkpmSDFlQkE?oc=5"
+      },
       {
        "source": "Yahoo Finance",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVHAwZmZaU2VIQjlIbUJ5NXVKeTJSY0RGZkhUOUdPa2RGd1p6OFA4bWY4ZnZId2lULVczN1RMdWpiUUlVOTNlVDdPU2ZUT3Q2eEpfV0p6dDctdnZ3SWp4T0NuaDh6cWd1blljQXBhM21hZjlzV3BoNm9vYUh3Y3puMkZZbzljbk5jUzFqVU5UMnNtSVM1NjhZYlJPTFQ?oc=5"
-      },
-      {
-       "source": "Barron's",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5"
       }
      ]
     },
     {
-     "zh": "聯邦監管機構採取「干預主義」轉向，加速資料中心許可審批。同時地方層級出現反彈，緬因州等地居民反對海底資料中心開發，偏向州級管制優先。",
+     "zh": "聯邦機構採取干預措施加速數據中心許可。美國電力監管機構提出計畫縮短數據中心供電等待時間，主要電網向監管機構提案。偏向優先解決基礎設施瓶頸以支持AI產業發展。",
      "links": [
       {
        "source": "EnergyNow.com",
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUnd3WmlXcVpnQ1UtYklyTGl4V3pZMVV4cjRXLW5VcnhWcjFTZDBfb1FDZl9qYUp6U19JV0lSb0Nac0YyYXNmUFVMaXNPUlU2ZmFUSjJsLVBYWjRLTS1PaW9XZ3h4Yng3YTM4ZW5kd0xKcnM1ZWdmbzItVzhHcWRiVUNpT2NncTZ3TWFqWTRzZ2hLSFkxcGJrag?oc=5"
       },
       {
-       "source": "ET Telecom",
-       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeGRjc29yNUVFQnlzbWRTcVVPWWtjRDlzSmh2ak1OZWVaWFNmWDZIcC01NlZpV2Vhb0xGUG9yY1gwTk8wTFpWaVczSE5GNEdMeUs3X2xUOEM3TjYyalBkSXotMEh1ZlRrYkl0aDVMclM4SDhVMjhjUWdlYWRpTEJXVF8yVFI3RGdtZlVBLWdvbFZJQkJGX3JNcFpKUDhQZnZqdjJPZUxrMWlVRXBFbmlYNml5eTY5cElfM3NReDE0M1piVF9Vel9zamhuQnhBajZubUJObFlKS1lJLUNQUm9EbWFXSTNEWFBtbV85eDBOU3FWd0U?oc=5"
+       "source": "EnergyNow.com",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSmstaklUNVEtYkNIdlVhUVg2MTljX0VEamtnU25pMGgyUGxuQTBvOVNkVVdSdHVoQktua2pHQlFNdDdpR18xMWpKUUctREV4YVp0d3JsSi1LZXl3NVBmbnNFcGpMUmpNNEV4RmVpUVNYWEU0NEZURUt0NmpQaHpqYXI3QzhSNnZYRnBrV0ROV2lxbmtBNVNOZDEtZHd5d21pMWZXSG5HQ0pDNXUwNGJFVzF0Um5GdGNTeHBhLQ?oc=5"
       }
      ]
     },
     {
-     "zh": "民主黨控制新國會後，AI監管權重預期上升。肯塔基州等地計畫明年制定資料中心規範，偏向州法先行，但聯邦統一框架呼聲增強。",
+     "zh": "州層級AI監管持續推進，與聯邦框架並行。紐約州新年實施AI監管法，肯塔基州計畫數據中心監管，多州實施數據中心禁令。新國會偏向尋求聯邦統一標準以減少州法碎片化。",
      "links": [
       {
-       "source": "Rocky Mountain Voice",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHaUVQOEN1aWplM2t0QzBITnIxaU5LalowQW5yOW5mZG5Sb3FEc1g1NDdqMVNveW5WRWNuemp0ejZIV05PUjhUTHdZVGR4N2pib0MyRS1TekphWmhQZGhHVmZETXBYREo5ZkdBbGJtbDVnVE9scEN4VA?oc=5"
+       "source": "New York Post",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjhJLTRPUFVUR1MwQUpTaHZLZGNudFNPVVlHRXpjRi13TFFORnhiYXp0YnJrX2pjY1hsdjRSb3pQZldjb01TaU1QSEQzVGV3d3BKOE1wYzhfMUxjWVlRQndpeHYzRGRSMGU3WGlLN1Z3T01XbnF5OENjWnVKajQ3YXhRb0xOcnhPV2ptQ1pVaERPNzRTTERRWS1HZE52RWhMM1VkSjZmTQ?oc=5"
       },
       {
        "source": "Kentucky Lantern",
        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPb0ZQcGQ1LXN5VGRMTjA3NjhLVGxCeUR0SUhlSjNYaUdGcnFMTVpmX21CRmN4Mkwtb001ZUNRRENCTGNpV0JlLVhNcHZkZHVRazV6SlY1NEkxTVMtMTkxUUo3WXZmNXR6RnkzQlJqV1lZdTBncWl6QkdJdDVDbDRMWFluLXVoSFhmUW0xeFJyT3lsZ3RRVndlbjRmNWNJOXM2dkwxU0FMelNNNzdkdmdjSGhLMW5vNGFNVXJ2N1J2WXZQWE5uaXc?oc=5"
+      }
+     ]
+    },
+    {
+     "zh": "民主黨中期選舉勝利強化AI監管議程。報告預測GOP損失後AI監管在2028年權重上升。新國會偏向推動更積極的聯邦AI監管政策，對州法優先權採取制約立場。",
+     "links": [
+      {
+       "source": "Rocky Mountain Voice",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBHaUVQOEN1aWplM2t0QzBITnIxaU5LalowQW5yOW5mZG5Sb3FEc1g1NDdqMVNveW5WRWNuemp0ejZIV05PUjhUTHdZVGR4N2pib0MyRS1TekphWmhQZGhHVmZETXBYREo5ZkdBbGJtbDVnVE9scEN4VA?oc=5"
       }
      ]
     }
@@ -5382,5 +5391,5 @@
    "zh": "Building 1鋼構架已立起並部分屋頂完成，Building 2早期施工中。現場正接收移動燃氣渦輪機。"
   }
  },
- "at": "2027-01-02 04:24（台北）"
+ "at": "2027-01-02 05:29（台北）"
 }
