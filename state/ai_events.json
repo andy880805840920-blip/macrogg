@@ -3932,7 +3932,79 @@
   "9c81fac08ed6": "2026-12-23",
   "28cd6cee0b32": "2026-12-30",
   "6511a88f065b": "2026-12-30",
-  "7a561a43c35a": "2026-12-21"
+  "7a561a43c35a": "2026-12-21",
+  "d9e43a121e41": "2027-01-01",
+  "fcd51b0a2df7": "2027-01-01",
+  "5924108b0a0b": "2026-12-28",
+  "049cd9c01c7f": "2026-12-28",
+  "7a6d9bb4915d": "2026-12-22",
+  "1219e2581af4": "2026-12-22",
+  "cac2b38018b6": "2026-12-21",
+  "2944a2f9adf6": "2026-12-21",
+  "54ce58bd7f97": "2026-12-21",
+  "66a095453bfb": "2026-12-21",
+  "67a5c0d24f2a": "2027-01-01",
+  "3d6011f0950d": "2027-01-01",
+  "83dde62f8aef": "2026-12-22",
+  "6bd86edc8ca7": "2026-12-30",
+  "ddd5b7c73598": "2026-12-29",
+  "23bb6e22d60c": "2027-01-01",
+  "0d26767b70f7": "2026-12-31",
+  "4c6138f7fd4b": "2026-12-26",
+  "91eec21e9626": "2026-12-25",
+  "66745025c19d": "2026-12-24",
+  "0186433691d6": "2026-12-23",
+  "8b891e771c52": "2027-01-02",
+  "a3b98aeb420d": "2026-12-24",
+  "ea5b021f55a6": "2026-12-23",
+  "6f8f1e657fba": "2026-12-22",
+  "c272b141c3bd": "2026-12-22",
+  "730074d7850d": "2026-12-22",
+  "a4cb55db77d2": "2026-12-22",
+  "115b2d126b45": "2026-12-22",
+  "e8507d780375": "2027-01-01",
+  "4fda9a558173": "2027-01-01",
+  "66f5e9fee78c": "2027-01-01",
+  "f865e21ab577": "2026-12-30",
+  "345a296fba5b": "2026-12-30",
+  "1e8648e683c6": "2026-12-22",
+  "a84a99d9c7fe": "2027-01-01",
+  "bec1a00d35e6": "2027-01-01",
+  "9cdbf858a474": "2026-12-25",
+  "bec93a1c3c24": "2026-12-23",
+  "c1748dd31499": "2026-12-23",
+  "9b60194825f5": "2026-12-23",
+  "93d934f3b0c0": "2026-12-22",
+  "9eec89db3725": "2026-12-22",
+  "020c95eeb5f2": "2026-12-31",
+  "6ae618907f72": "2027-01-01",
+  "3070ada88e60": "2026-12-25",
+  "ab81d891c0c3": "2027-01-01",
+  "4dc035173c67": "2027-01-01",
+  "cf196f8fa2fa": "2027-01-01",
+  "997fdd1408f1": "2026-12-29",
+  "e5509af5a6a2": "2026-12-19",
+  "92f5bf70cdef": "2026-12-19",
+  "3af6fff9cf8a": "2026-12-30",
+  "80214a9fd1c3": "2026-12-30",
+  "db19db62a73e": "2026-12-30",
+  "987f3ee4b337": "2026-12-30",
+  "55196337943c": "2026-12-30",
+  "f7e07b753bec": "2026-12-30",
+  "13ec186bfb45": "2026-12-30",
+  "85376e49e557": "2026-12-30",
+  "b33776ba5f90": "2027-01-01",
+  "d1060e05c11b": "2026-12-29",
+  "045c12fff0e1": "2026-12-28",
+  "965eac9f1ec6": "2026-12-28",
+  "9addbe9d5a84": "2026-12-28",
+  "9bbf44c4d864": "2026-12-27",
+  "8d16b746486c": "2026-12-23",
+  "e766c9a29f1f": "2026-12-23",
+  "bd7d9cbc1aac": "2027-01-01",
+  "bcd1f958ed36": "2027-01-01",
+  "b091c1114117": "2027-01-01",
+  "aca1591b1d82": "2026-12-22"
  },
  "events": [
   {
@@ -4015,6 +4087,32 @@
    "first": "2026-12-29"
   },
   {
+   "id": "50ee7b27e1d0",
+   "co": "SpaceX",
+   "type": "資本支出",
+   "zh": "美國國防部向SpaceX授予28.4億美元無競標合約。",
+   "date": "2027-01-01",
+   "links": [
+    {
+     "title": "SpaceX got a no-bid Pentagon deal worth up to $2.84 billion days before Elon Musk joined war panel",
+     "source": "Fortune",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPU1pnUFM3dWFwQ3dFM0gwaXZIMkgxNllXN3NnOE1KS0thZ1FjMUJNcG9VWHZacGxyWVdEODV5Yjd2d0FLVzZFMU5tWGc0SzQ2TDF1V1R5d1VveHZzSHNpU3R4al81OEFWVWQzdTNQMWIzcFBlYzk5Z1pzaUtqbDI1UUNFOXAzVmVaZklJ?oc=5"
+    },
+    {
+     "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
+     "source": "Military.com",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWp3ck1yTEZkbHVLVXZqYm53a1BYQUNENW56aVdScU5vMGlPd1Z5TXBZT2RmdGdyRXJYTi04YWdFTHRtSGZ2Z2gzR3J1SnBMempjcTJHdkNPWkg3ZHY3VW9jNEhjNmgyX0JiV3AwRk1SR3ZuRlQydDJWWEp4OHZuWl9BQklPaUc0ZVVUN1BHckNnak5XNXFXdC1WekFxejJnLWhCQnY0WQ?oc=5"
+    },
+    {
+     "title": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5"
+    }
+   ],
+   "n": 3,
+   "first": "2026-12-31"
+  },
+  {
    "id": "44a2b74c13d2",
    "co": "CoreWeave",
    "type": "發債",
@@ -4081,27 +4179,6 @@
     }
    ],
    "n": 1,
-   "first": "2026-12-31"
-  },
-  {
-   "id": "50ee7b27e1d0",
-   "co": "SpaceX",
-   "type": "資本支出",
-   "zh": "美國國防部向SpaceX授予28.4億美元無競標合約。",
-   "date": "2026-12-31",
-   "links": [
-    {
-     "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
-     "source": "Military.com",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLWp3ck1yTEZkbHVLVXZqYm53a1BYQUNENW56aVdScU5vMGlPd1Z5TXBZT2RmdGdyRXJYTi04YWdFTHRtSGZ2Z2gzR3J1SnBMempjcTJHdkNPWkg3ZHY3VW9jNEhjNmgyX0JiV3AwRk1SR3ZuRlQydDJWWEp4OHZuWl9BQklPaUc0ZVVUN1BHckNnak5XNXFXdC1WekFxejJnLWhCQnY0WQ?oc=5"
-    },
-    {
-     "title": "SpaceX Awarded $2 Billion Contract from DoD a Week Before Elon Musk Was Made Director of Military Project",
-     "source": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOazVFOTFtUHA1ZXNCbmFzbTQ3Rndtd1ByOG9rZ3FZRHRfMVR6X01YY2pmS1VHYXpHRkoyRkJCckxWQ3k0dFFReEFvOEF6Mm4yNWw4TE9WX1hwMUpNN3kxRXhWWDZ5Vm0xVUVnRVVlLTNIRDE4TEZHRXl6cjhPSDY4M2pBOXFfd1RZVmh6enNwZjhyY09yNVREWg?oc=5"
-    }
-   ],
-   "n": 2,
    "first": "2026-12-31"
   },
   {
@@ -4569,9 +4646,14 @@
      "title": "Amazon Looks Like a Deal—Even With $220 Billion in AI Spending",
      "source": "Barron's",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuNGdQSHU4YkY2b1Y3UDhPTEo4bHdabDdPVUVOR3hCNzRZZ2ZQTXhBMlpORmxlemQzckREZWhqeVZpMXY0OE5IRFE5WXVrWDhHUklwTHBRWFE4YThGQ0x0ZXJzSEtqMmx6T3lSTkZ6V1BsWVJH?oc=5"
+    },
+    {
+     "title": "Amazon Looks Like a Deal-Even With $220 Billion in AI Spending",
+     "source": "Moomoo",
+     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbnNKX0VrWU5EaFQ2U1NUUkdXVll0Yi1zdVRLckI3dHRRQzA1a1lYS1RkaWxRRmltT1VGNDJsQlZ2czcySlRwSlBRQ3ZySEdfeEl1ck5YYXdVa0l1UHN4TUQ2ZEh2YWsyRmdVMmkyUmNpLVhKeENRQ3lNTWFmR3Q0UHM4UkhIQmFWY0hXTnBmQ0hZM0NWWVM1VQ?oc=5"
     }
    ],
-   "n": 2,
+   "n": 3,
    "first": "2026-12-28"
   },
   {
@@ -5141,9 +5223,14 @@
      "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
      "source": "Yahoo Finance",
      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPODRNZk0xRmpuTERpM0lHeHN3My1MeG1YX0xJeW1KVTVQMEdjOEIxZDZKdjJfMGJxenduXzdvQjJDSy1nS2ZqZ0JXMHNnNFl1N0xfcFlzS0twZGNhMXJ1LUlQdnlMM1c3LXMzRzMyTG9aNlBteG9reENaMVk5SmRfSTlHT29UWno0VkxTVGlXX0VQMFp4QllNRkpjODE?oc=5"
+    },
+    {
+     "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
+     "source": "Forbes",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWpSMWgwWGRXYVN2Vk5CdDZOQnhyS2tPbzNQSGNqcGNnTmpKc1pFN25kaVVtZ3FmeUhGcnhWUTRMOGwzeWR2SzZzZFB2Y0NXNmRWTU1WcmZMWWFvMGI3dHRTWkdFZjZmS1Z6RTNWYUxFakp0UkR3UU9PVy0xSUNWSXRBU0U3b2tVSVNyazMtOHJuQkxpYW5yazFXZ3NFX0EzWF9FLURnYjhVOUlzMEIxbENVdnpaSnpHd0VjZUVMRzJ4MGpGMkhWYm9OcnU2X1pGUy1laEo4M2JETVFqMmc?oc=5"
     }
    ],
-   "n": 1,
+   "n": 2,
    "first": "2026-12-23"
   },
   {
@@ -5247,20 +5334,30 @@
    "first": "2026-12-21"
   },
   {
-   "id": "613c71187427",
+   "id": "435131cd2c8b",
    "co": "Amazon",
    "type": "算力合約",
-   "zh": "Amazon 與X-Energy合作在賓州部署960MW小型模組反應爐供電。",
+   "zh": "Amazon、X-Energy、Vistra合作在賓州部署1GW小型模組反應爐供電。",
    "date": "2026-12-23",
    "links": [
     {
      "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
      "source": "Utility Dive",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcTJ1SXdDNEFvYy1KM2ZpVFlKZks0bUhQaW95TEVWVUlmNktXYkt1NDBTdi1lNTdjQzdDOUdvRzVwN05nWUgxUGtzVTNwejlPZWN3amtyMkpuY09uUjhEM1d4V0xqbU5NWkVPbnhPQkZaS01GSmVOUlVTSzhucFhFMEJTc3lSSG1aa2dkU1AwMEJuSVVTVjBtYm1DUk1jVXhyMWxrZmp3SGc?oc=5"
+    },
+    {
+     "title": "Amazon Signs 20-Year Nuclear PPA for Pennsylvania’s Beaver Valley, Backs 960-MW Xe-100 Project",
+     "source": "POWER Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeGxKcUV3WTlLOE4yQnRUM2lzNmZUeTdXSm9Ud2haNW53VlY0VG5JSzY4V0J3eWI5LVpkU01OcVR6ZUZPZTlQT2tHb3FLWUllS1d5Vmdja0c2TEpad1JJb2hLUklTTGJ3UW1VTjAtbVdHY1pDRUN2Z1JNclgwWFRQZmprWmc0OTZDVjREa29vck5acklVVHFlR29mSkVGbnc3eGppbENodzU?oc=5"
+    },
+    {
+     "title": "X-energy, Amazon, Vistra Announce 1 GW Advanced SMR Project in Pennsylvania",
+     "source": "X-energy",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUDFrU2VrMk5aaHk1YjM3eUVsaVdMLTBZaURoV3FMQXVyMXB1b0FPblRmc0c0Q2RNSVN0VVRlWk8yRjgtNEtxUzNkTWdXS1lnTm1sSDdCNFkxOWM5ZXBlNl9XdmtNNUVsUVRDa1UtNlowdnl2MmlXTkR0a0FPdHY0TzB5ZEttNkcyenBSazV5THBObm5GeV82VWFuR3AzeEJWSEE?oc=5"
     }
    ],
-   "n": 1,
-   "first": "2026-12-23"
+   "n": 2,
+   "first": "2026-12-21"
   },
   {
    "id": "85b36a0dc858",
@@ -5624,16 +5721,16 @@
    "text": "OpenAI融資與發債規模龐大，偏向增加公司債供給；高額算力支出與現金燒耗需求，若融資進度延遲則可能推升長端利率。員工股份轉售與IPO啟動反映市場對AI前景信心，偏向提振AI投資熱度；但營收未達目標與晶片合約延遲，若持續惡化則可能抑制股市表現。"
   },
   "Amazon": {
-   "hash": "43b3d7118bfa",
-   "text": "Amazon 近期資本支出創歷史新高至2,200億美元，並密集簽署多項能源供應協議支撐AI數據中心擴張，偏向增加公司債供給——龐大資本需求可能推升企業融資需求。若 Amazon 債券發行增加，則長端利率面臨上行壓力。同時AI算力投資熱度明顯升溫，偏向吸引科技股資金流入，對股市科技板塊構成支撐。"
+   "hash": "8af620dcd49c",
+   "text": "Amazon近期資本支出創歷史新高達2,200億美元，並密集簽署核能與能源供應協議支撐AI數據中心擴張。此舉偏向增加公司債供給——龐大資本投資需求可能推升融資規模；同時偏向推高長端利率——長期基建投資增加經濟增長預期。若Amazon算力投資成功轉化為AI營收，則偏向提振科技股與AI投資熱度；但短期高資本支出壓力偏向對股市估值形成挑戰。"
   },
   "Nvidia": {
-   "hash": "2781772fc640",
-   "text": "Nvidia 近期簽訂大額晶片合約，偏向強化AI算力需求預期。若企業資本支出承諾兌現，則公司債供給可能增加以融資擴產；同時AI投資熱度偏向升溫，帶動科技股需求。長端利率則面臨雙向壓力：企業融資需求推升，但AI產業景氣預期可能吸引風險資產配置，偏向溫和上升。"
+   "hash": "585456d22fd2",
+   "text": "Nvidia 近期連續簽訂大額AI晶片合約，偏向強化其現金流與資產負債表。若這些合約順利執行，將增加公司債供給需求下降的可能性，同時長端利率面臨來自科技業資本支出加速的上升壓力。此舉偏向提振AI投資熱度，強化市場對Nvidia盈利前景的預期，進而支撐科技股表現。"
   },
   "SpaceX": {
-   "hash": "ba4a576ce0f2",
-   "text": "SpaceX近期大額融資與政府合約偏向提升公司債供給壓力。IPO上市與320億美元新債籌資增加市場供給；Anthropic與Google等算力合約雖強化營收預期，但2,500億美元晶片採購計畫與高資本支出需求，偏向推升長端利率。AI算力需求旺盛支撐股市情緒，惟債務規模擴張若持續，則可能對長端利率形成上行壓力。"
+   "hash": "70b71b58db09",
+   "text": "SpaceX近期大額政府合約與算力協議偏向增加資本支出需求，推高公司債供給壓力；IPO上市與高利率融資反映市場對其償債能力的謹慎態度，長端利率偏向承壓。若AI晶片採購與算力合約如期執行，則資本密集特性將強化對高收益債需求，但融資成本上升可能抑制AI投資熱度的邊際擴張。"
   },
   "Intel": {
    "hash": "951fa144f24d",
@@ -5664,7 +5761,7 @@
    "text": "Apple 近期資本支出與供應鏈投資大幅增加，包括 85 億美元晶片協議與資料中心擴建，偏向拉高公司債供給需求；同時向股東返還 1021 億美元，反映現金流充裕。AI 算力外包協議顯示對生成式 AI 的投資轉向輕資產模式。整體而言，大規模資本支出與股東回報並行，偏向支撐長端利率上行壓力，同時 AI 投資熱度維持高檔。"
   }
  },
- "at": "2027-01-02 05:29（台北）",
+ "at": "2027-01-02 10:29（台北）",
  "ipo2": {
   "name": "OpenAI",
   "steps": [],

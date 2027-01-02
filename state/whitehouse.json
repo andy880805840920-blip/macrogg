@@ -898,7 +898,27 @@
   "p:us_china_truce:a9b0f5b84d91": "2026-12-27",
   "p:us_china_truce:54efb08e9cd8": "2026-12-27",
   "p:us_china_truce:0c5382eabb87": "2026-12-26",
-  "p:us_china_truce:f4a142c3fad5": "2026-12-26"
+  "p:us_china_truce:f4a142c3fad5": "2026-12-26",
+  "b2373a653c52": "2027-01-01",
+  "b24669f24f89": "2026-12-31",
+  "153e009d7ece": "2027-01-01",
+  "daa9ffb9ded7": "2027-01-01",
+  "56fc543246e3": "2027-01-01",
+  "fbc4ea6fb080": "2026-12-31",
+  "p:fiscal_cr:e91a43d99b0d": "2027-01-01",
+  "p:debt_limit:9314d1f33419": "2027-01-01",
+  "p:debt_limit:d1b829c4f67c": "2026-12-30",
+  "p:h200_china:5e83a7ceaa35": "2026-12-31",
+  "p:h200_china:8d0cea9664ae": "2026-12-29",
+  "p:h200_china:4bcf46249bb3": "2026-12-29",
+  "p:h200_china:0dc735e8f397": "2026-12-26",
+  "p:ai_preempt:89ecc1e19b30": "2026-12-30",
+  "p:us_china_truce:b63e3048135f": "2027-01-01",
+  "p:us_china_truce:47e8d21f2547": "2027-01-01",
+  "p:us_china_truce:1015a991c378": "2027-01-01",
+  "p:us_china_truce:ca42144f16f9": "2026-12-30",
+  "p:us_china_truce:7e1e6eff54f2": "2026-12-26",
+  "p:us_china_truce:956dfbedd39b": "2026-12-26"
  },
  "items": [
   {
@@ -1046,27 +1066,29 @@
    ]
   },
   "debt_limit": {
-   "date": "2027-01-01",
-   "note": "Money Crashers 報導債務上限僵局可能延遲社會保障和聯邦薪資，顯示已接近上限階段，時間點提前至 2026 年底而非 2027 年。",
+   "date": "2027-01-02",
+   "note": "TheStreet 報導美國已用盡 99% 的 41 兆美元舉債額度，顯示已進入「非常措施」階段，觸及上限時間提前至 2027 年初而非預估的 2027 年中後期。",
    "links": [
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLWVkNUVUYkZjMWRsdWRaeUpYYnQtYWhjM2hFQnBjRnZjSnFvWnY4VHR6NUdLVzgydUtPeTVvLXhWZWphdDA5M2tmVndvcTQ5U0VIR3lIODlSc05KbUtTR3RCOFJDenZNZEN2YXRFWExXU1ZjTXBlYkt0RTZWRkxHRnhKejV0MHFlSG9BeklnRlZDbk5rLUoxVHNDMzVqYVRvSHc?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OcVI1d0FPSjExdmdZVmNXNzVPQkhMRmdaRG1KckdyQ01iOV9lNmFHTm5zb1hGMW5teG1Mczh0YzhNQTJ5TEZENzJrZDZ4Y3U2ZGJJVTBmaXRlS3NtRFYzWC1SSTdGN3JXLWc?oc=5"
    ]
   },
   "h200_china": {
    "date": "2027-01-02",
-   "note": "12月28日新聞顯示川普允許對中出口管制法案生效，表示國會限制法案已通過並成為法律，政策可能已進入「國會限制」階段。",
+   "note": "12月31日新聞顯示國會已通過AI晶片出口管制法案並送交川普，政策可能已進入「國會限制」階段的最後審批。",
    "links": [
-    "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckhKN1poR3cxV0VhU2lZTDBvMC1URWdaaFljM1AyakZXYXJxeUg3RGxGUmprQVZBS3FWVGwzSVFqYmVQUXlSZW40NENTbDc3TmFtYzU4aU1Zcy1MYjMyd3c1X2FaVGUzMHo3anFFWkd0MjR2R05aYzZKalBVSWV1Q2tIVkpJd1VJU1RYcGRR?oc=5",
-    "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZkZUaVBOUFlnT25TNzQ2aTEyWW9ycGsxQ1UzN0EzOFBtdmxzdTU2bmpNc18teUxzVUk2Z3dXVzV2STFQMmlnQm9LSFU1MXZTYjNzdlBLVUFTM2NxYk9FcmdpdWZWVjBIaG5lck5wU2l0aXRXbmcxel9oejJadGRlVGF2ZEFCMDFISi1ZTGdjYThRdkU5YXcxQTJfVlZvZXc3NjNSczVldnN6ZjdBWlhZQTh4bDhWby02VlA1ck8zdERaWDFLZkVOVVFPTmpqQjhUZkY4UVphMEJicDNaTU9LV0tR?oc=5"
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVGZuYTdtQVFrMEF3blpsZzBqSzlNeHhuZXRGZjlFeWRscUtXZUxvQlhCbndCV2ZhdjZfVWxXeFc3VUZiUllGRWI3dnJMMXdjVlVDV1hUTGtja2lYdGFJY1cwbk95WENqeXBmZXdXWk1QazRGc1lhSEE2cUVJRUJVSERuUENvX0Y2ZDlEM1NFeldQb213d0E?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVlp2QjNfUWxGaUtyVV9ZWEdmRThTNHZidGdTTk5xQlhGa3BUdXhEV0FPdUJjeVRJVlRvLURnWDVnNWtCX2tFWkw4aGczLTYydlVRaUtZVDE3OUw2cktxS3BlVFhvdHBXRlZPY2pheUJ2VHhsTUlzY3lWVlU3eENjMmkzNTI?oc=5",
+    "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1UYUJxSHp4a0NzWmpVOU9NZV83M1RXWnE2QVJCdm5CNktIazBRby1fRmRPNGlqRTZpZG10ektuS2tGYlk3M1MzNTRRTkdFQzJaUW5iWVFUTlRRZw?oc=5"
    ]
   },
   "us_china_truce": {
    "date": "2027-01-02",
-   "note": "12月28日index.vn報導美中6個月貿易休戰延長，可能表示休戰已延期至2027年中旬左右，而非原定2027年1月10日到期。",
+   "note": "AFP和scanx報導美中貿易休戰已延長，可能進入「延長」階段而非框架談判，休戰到期日期應往後推移。",
    "links": [
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb2g1bXgxSTg5Z25jVkw4T2V0Rl9uTFRLWk1EREFqaHNiclFWdEhPWnhGbGo3Vkt4TUlCRDA1UlpTNjZ3QnVDLWFvbnFNcVJRaEF4Z3dvN0FHZDZXOGRFanl3RTlueG5Ic1ZRX0pzc2FZZnhOcHNPTjFOVUVESUxNUk83ckZ1c0RXVVE?oc=5",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcHNEVnZmNVJCM0wwVDFOOGx6cEliNGVSVWxrSkxiRW51dUJ4TnlFakRVOWcwb194RXpOZUtYSVBITXNlNGRMbkJ6ak1HaUJOOEtOMEVDSTg4TG56a3dJSkRCQUtmM043STdZTlBCQnREcnVqSjFZakFlMXFaNUZqUmFBYXFaWXQ3SEUtSA?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wTjkxaV9MbkVpaVZKY3pJU05xM0RKLWw4TzBXcUpZTmFjT0hTbi10N0ZJVWZQci1zWTU0TVpsUFhndDVqZk9OSmRLUzVqaklBOGpXaFJMRm9kX3VXQ3pFdmdOd0k0Skl4djBlRFpkOFNUbGEwbGhlaWtZbw?oc=5"
+    "https://news.google.com/rss/articles/CBMiS0FVX3lxTE41dzdyOTVlVnJ2R0JYYkZiM2QxMy1RS2E2LVhBOTd4RDFxVndaMUE5OVpUdmhvbzFxRExyYm9LaWlvWnpTeW9nMkh6UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVnZTTXM1eEI1WWI3c2UwSUo0Y3VzOWFaMG5hWk1CQ2RWc1RSYUdHNkxJeFZMVHQ4VWJic2pHeHJkNWMtcF9BaXVQY2JzYnZpTlZDQ1I0OXRXR19ZU2hNNG9vTnRJc2Vjc2dJSENPYTFwZGE5aURkdWRua2FMWGhIbTFQUnN1eks2LTVhazdUTjcxWEpyMUVuT1JqQUdlMlRFcTh2dg?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU3h3ZWl2amFKd1Q1S0hOZFhoWGdFZGEzRTlhb196TklzRVY1d2hQb1hCVmliM2FPYmNjTDNSVDFmSWM3bHdEYTFxZzBrQnNfZXJIU1ZJVTBkOHNUTU9FTWh4ZDd4ajVDUHNmd1hIRm94alY0em1Xdk9WNlkydkIzdzRIbUFWeEttWFJkWmk3QkxRa3NlT3dsS2ZHb0taZWJtM0g5LXByZnZ0Y1U?oc=5"
    ]
   },
   "dc_grid": {
@@ -1096,5 +1118,5 @@
    ]
   }
  },
- "at": "2027-01-02 05:29（台北）"
+ "at": "2027-01-02 10:30（台北）"
 }
